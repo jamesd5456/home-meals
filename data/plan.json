@@ -203,15 +203,21 @@
     {
       "date": "2026-12-07",
       "breakfast": "berry-peanut-almond-overnight-oats",
-      "dinner": null,
-      "note": "Breakfast only today.",
-      "jamesMeal": "Frozen meal from the freezer. Take it out the night before."
+      "dinner": "smoky-chicken-chickpea-traybake",
+      "note": "Night shift dinner for two nights: eat half tonight, half tomorrow.",
+      "jamesMeal": "Frozen meal from the freezer. Take it out the night before.",
+      "prep": [
+        {
+          "when": "after-dinner",
+          "text": "Cool tomorrow's half and refrigerate within 2 hours, yoghurt in its own container."
+        }
+      ]
     },
     {
       "date": "2026-12-08",
       "breakfast": "cumin-egg-edamame-avocado-toast",
-      "dinner": null,
-      "note": "Breakfast only today.",
+      "dinner": "smoky-chicken-chickpea-traybake",
+      "note": "Last night's traybake. Reheat until steaming hot all the way through.",
       "jamesMeal": "Frozen meal from the freezer. Take it out the night before.",
       "prep": [
         {
@@ -223,15 +229,21 @@
     {
       "date": "2026-12-09",
       "breakfast": "spiced-sweet-potato-pancakes",
-      "dinner": null,
-      "note": "Breakfast only today.",
-      "jamesMeal": "Frozen meal from the freezer. Take it out the night before."
+      "dinner": "beef-keema-peas-spinach",
+      "note": "Night shift dinner for two nights: eat half tonight, half tomorrow.",
+      "jamesMeal": "Frozen meal from the freezer. Take it out the night before.",
+      "prep": [
+        {
+          "when": "after-dinner",
+          "text": "Cool tomorrow's keema and rice quickly and refrigerate within an hour."
+        }
+      ]
     },
     {
       "date": "2026-12-10",
       "breakfast": "smoky-salmon-avocado-lime-toast",
-      "dinner": null,
-      "note": "Breakfast only today.",
+      "dinner": "beef-keema-peas-spinach",
+      "note": "Last night's keema. Reheat until steaming hot all the way through.",
       "jamesMeal": "Frozen meal from the freezer. Take it out the night before.",
       "prep": [
         {

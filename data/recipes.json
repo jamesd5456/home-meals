@@ -1438,5 +1438,91 @@
     "baby": "Omelette and toast strips.",
     "notes": "",
     "short": "Salmon omelette"
+  },
+  {
+    "id": "smoky-chicken-chickpea-traybake",
+    "title": "Smoky chicken, chickpea and sweet potato traybake with lime-tahini yoghurt",
+    "short": "Chicken traybake",
+    "type": "dinner",
+    "cuisine": "Middle Eastern-style",
+    "time": "10 min prep, 35 min in the oven",
+    "serves": "2 adult serves (one tonight, one tomorrow night), plus a couple of spoonfuls for the baby each night",
+    "allergens": [
+      "dairy",
+      "sesame"
+    ],
+    "iron": "Chicken thigh, chickpeas and spinach carry the iron; capsicum and lime add vitamin C.",
+    "ingredients": [
+      "500 g chicken thigh fillets",
+      "400 g can chickpeas (no added salt)",
+      "400 g sweet potato",
+      "1 red capsicum",
+      "1 zucchini",
+      "1 red onion",
+      "3 garlic cloves",
+      "2 tsp smoked paprika",
+      "1.5 tsp ground cumin",
+      "1 tsp ground coriander",
+      "1.5 tbsp oil",
+      "1 lime",
+      "60 g baby spinach",
+      "0.5 cup Greek yoghurt",
+      "1 tbsp tahini"
+    ],
+    "steps": [
+      "Heat the oven to 220 C (200 C fan) and line a large tray (use two if it's crowded).",
+      "Cut the chicken into large chunks and the sweet potato into 2 cm cubes. Cut the capsicum and zucchini into chunks and the onion into wedges. Drain and rinse the chickpeas and crush the garlic.",
+      "Toss everything on the tray with the oil, garlic and spices. Roast for 30 to 35 minutes, turning once, until the chicken is cooked through and the sweet potato is soft and catching at the edges.",
+      "Meanwhile, mix the yoghurt, tahini, the lime zest and half the juice, and 1 tbsp water.",
+      "Stir the spinach through the hot tray to wilt, then squeeze over the rest of the lime.",
+      "Serve half with half the yoghurt. Cool the other half and refrigerate within 2 hours, with the yoghurt in its own container, for tomorrow night. Reheat until steaming hot all the way through."
+    ],
+    "baby": "Chicken shredded finely, sweet potato and chickpeas squashed, yoghurt to dip.",
+    "notes": "Smoky rather than hot. Adults add chilli at the table. Reheat the baby's spoonfuls once only.",
+    "temp": "hot"
+  },
+  {
+    "id": "beef-keema-peas-spinach",
+    "title": "Beef keema with peas and spinach, cucumber-lime yoghurt and rice",
+    "short": "Beef keema",
+    "type": "dinner",
+    "cuisine": "Indian-style",
+    "time": "30 min",
+    "serves": "2 adult serves (one tonight, one tomorrow night), plus a couple of spoonfuls for the baby each night",
+    "allergens": [
+      "dairy"
+    ],
+    "iron": "Beef is the main iron source, with peas and spinach; tomato and lime add vitamin C.",
+    "ingredients": [
+      "500 g lean beef mince",
+      "1 brown onion",
+      "1 carrot",
+      "3 garlic cloves",
+      "20 g fresh ginger",
+      "1 mild long red chilli",
+      "2 tsp garam masala",
+      "1 tsp ground cumin",
+      "0.5 tsp ground turmeric",
+      "1 tbsp oil",
+      "400 g can crushed tomatoes",
+      "1.5 cup no-salt-added stock",
+      "1 cup frozen peas",
+      "60 g baby spinach",
+      "1 lime",
+      "0.5 cup basmati rice",
+      "0.5 cup Greek yoghurt",
+      "1 Lebanese cucumber"
+    ],
+    "steps": [
+      "Rinse the rice and cook it in 1 cup of the stock.",
+      "Dice the onion, grate the carrot, crush the garlic, grate the ginger, then deseed and slice the chilli. Soften the onion and carrot in the oil for 5 minutes, then add the garlic, ginger, chilli and spices for 1 minute.",
+      "Add the mince and brown it for 5 minutes, breaking it up.",
+      "Add the tomatoes and the rest of the stock and simmer for 10 minutes until thick. Stir in the peas for 3 minutes, then the spinach and half the lime juice.",
+      "Grate or finely dice the cucumber and stir it into the yoghurt with the rest of the lime.",
+      "Serve half with half the rice and yoghurt. Cool the rest quickly, spreading the rice in a shallow container, and refrigerate within an hour, for tomorrow night. Reheat until steaming hot all the way through."
+    ],
+    "baby": "Keema with plenty of sauce, pressed into rice clumps, peas squashed, yoghurt on the side.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table. Reheat the baby's spoonfuls once only.",
+    "temp": "hot"
   }
 ]

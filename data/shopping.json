@@ -4,7 +4,7 @@
     "title": "Shopping list",
     "covers": "Mon 7 to Sun 13 Dec",
     "shops": "Sun 6 Dec (Mon 7 to Sun 13)",
-    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $85 to $110 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show.",
+    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $120 to $150 with the two night-shift dinners (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show.",
     "items": [
       {
         "id": "w1-capsicum",
@@ -854,32 +854,32 @@
       },
       {
         "id": "d0712-01",
-        "text": "Brown onion*, 2 (Fri curry 1, Sun tacos 1)",
+        "text": "Brown onion*, 3 (Fri curry, Sun tacos, Wed keema)",
         "section": "fruit-grocer"
       },
       {
         "id": "d0712-02",
-        "text": "Garlic*, 11 cloves (Fri 3, Sat 3.5, Sun 4)",
+        "text": "Garlic*, 17 cloves (Mon 3, Wed 3, Fri 3, Sat 3.5, Sun 4)",
         "section": "fruit-grocer"
       },
       {
         "id": "d0712-03",
-        "text": "Fresh ginger, 40 g (Fri curry, Sat noodles)",
+        "text": "Fresh ginger, 60 g (Wed keema, Fri curry, Sat noodles)",
         "section": "fruit-grocer"
       },
       {
         "id": "d0712-04",
-        "text": "Mild long red chillies, 3 (1 for each dinner)",
+        "text": "Mild long red chillies, 4 (Wed keema, Fri, Sat, Sun)",
         "section": "fruit-grocer"
       },
       {
         "id": "d0712-05",
-        "text": "Limes, 4 (dinners and breakfasts)",
+        "text": "Limes, 6 (all dinners and breakfasts)",
         "section": "fruit-grocer"
       },
       {
         "id": "d0712-06",
-        "text": "Red capsicum*, 2 (Fri curry, Sat noodles)",
+        "text": "Red capsicum*, 3 (Mon traybake, Fri curry, Sat noodles)",
         "section": "fruit-grocer"
       },
       {
@@ -894,7 +894,7 @@
       },
       {
         "id": "d0712-09",
-        "text": "Carrot*, 1 (Sat noodles)",
+        "text": "Carrot*, 2 (Wed keema, Sat noodles)",
         "section": "fruit-grocer"
       },
       {
@@ -904,12 +904,12 @@
       },
       {
         "id": "d0712-11",
-        "text": "Sweet potato, 250 g (Wed pancakes)",
+        "text": "Sweet potato, 650 g (Mon traybake 400 g, Wed pancakes 250 g)",
         "section": "fruit-grocer"
       },
       {
         "id": "d0712-12",
-        "text": "Baby spinach*, 120 g (Fri curry 100 g, Sun breakfast 20 g)",
+        "text": "Baby spinach*, 240 g (Mon 60 g, Wed 60 g, Fri curry 100 g, Sun breakfast 20 g)",
         "section": "fruit-grocer"
       },
       {
@@ -944,7 +944,7 @@
       },
       {
         "id": "d0712-19",
-        "text": "Greek yoghurt*, 1.1 cup (breakfasts and Sun slaw)",
+        "text": "Greek yoghurt*, 2.1 cup (Mon and Wed dinners 1 cup, breakfasts and Sun slaw)",
         "section": "dairy"
       },
       {
@@ -984,17 +984,17 @@
       },
       {
         "id": "d0712-27",
-        "text": "Basmati rice*, 0.75 cup (Fri curry, Sun packed portion)",
+        "text": "Basmati rice*, 1.25 cup (Wed keema 0.5, Fri curry, Sun packed portion)",
         "section": "aisle-8"
       },
       {
         "id": "d0712-28",
-        "text": "No-salt-added stock*, 2.5 cup (all three dinners)",
+        "text": "No-salt-added stock*, 4 cup (Wed keema 1.5, other dinners 2.5)",
         "section": "aisle-8"
       },
       {
         "id": "d0712-29",
-        "text": "Tahini*, 4 tsp (Sat noodles, Wed breakfast)",
+        "text": "Tahini*, 7 tsp (Mon traybake 1 tbsp, Sat noodles, Wed breakfast)",
         "section": "aisle-8"
       },
       {
@@ -1004,7 +1004,7 @@
       },
       {
         "id": "d0712-31",
-        "text": "Crushed tomatoes*, 1 can (400 g, Sun tacos)",
+        "text": "Crushed tomatoes*, 2 cans (400 g each, Wed keema, Sun tacos)",
         "section": "aisle-9"
       },
       {
@@ -1019,7 +1019,7 @@
       },
       {
         "id": "d0712-34",
-        "text": "Cooking oil*, 3.5 tbsp (dinners and breakfasts)",
+        "text": "Cooking oil*, 6 tbsp (all dinners and breakfasts)",
         "section": "aisle-9"
       },
       {
@@ -1029,22 +1029,22 @@
       },
       {
         "id": "d0712-36",
-        "text": "Ground cumin*, 3.5 tsp (dinners and breakfasts)",
+        "text": "Ground cumin*, 6 tsp (Mon 1.5, Wed 1, other dinners and breakfasts)",
         "section": "aisle-10"
       },
       {
         "id": "d0712-37",
-        "text": "Ground coriander*, 3.25 tsp (dinners and breakfasts)",
+        "text": "Ground coriander*, 4.25 tsp (Mon 1, other dinners and breakfasts)",
         "section": "aisle-10"
       },
       {
         "id": "d0712-38",
-        "text": "Smoked paprika*, 2.5 tsp (Sun tacos and breakfasts)",
+        "text": "Smoked paprika*, 4.5 tsp (Mon traybake 2, Sun tacos and breakfasts)",
         "section": "aisle-10"
       },
       {
         "id": "d0712-39",
-        "text": "Ground turmeric*, 1 tsp (Fri curry)",
+        "text": "Ground turmeric*, 1.5 tsp (Wed keema 0.5, Fri curry 1)",
         "section": "aisle-10"
       },
       {
@@ -1070,6 +1070,46 @@
       {
         "id": "d0712-44",
         "text": "Frozen berries*, 2 tbsp (Mon breakfast)",
+        "section": "frozen"
+      },
+      {
+        "id": "d0712-45",
+        "text": "Red onion, 1 (Mon traybake)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-46",
+        "text": "Zucchini, 1 (Mon traybake)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-47",
+        "text": "Lebanese cucumber, 1 (Wed keema yoghurt)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-48",
+        "text": "Chicken thigh fillets, 500 g (Mon traybake)",
+        "section": "meat"
+      },
+      {
+        "id": "d0712-49",
+        "text": "Lean beef mince, 500 g (Wed keema)",
+        "section": "meat"
+      },
+      {
+        "id": "d0712-50",
+        "text": "Canned chickpeas*, 1 can (400 g, no added salt, Mon traybake)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0712-51",
+        "text": "Garam masala*, 2 tsp (Wed keema)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-52",
+        "text": "Frozen peas*, 1 cup (Wed keema)",
         "section": "frozen"
       }
     ]
