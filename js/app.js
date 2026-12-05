@@ -9,6 +9,7 @@ import {
   classifyExtra,
   compareTicked,
   diffDays,
+  firstCalendarMonday,
   fortnightFor,
   freezerSummary,
   groupPrep,
@@ -775,7 +776,8 @@ function viewCalendar() {
   const byDate = Object.fromEntries(state.plan.map((d) => [d.date, d]));
   const lastMonday = mondayOf(dates[dates.length - 1]);
   const weeks = [];
-  for (let w = mondayOf(dates[0]); w <= lastMonday; w = addDays(w, 7)) {
+  // Finished weeks (Sunday already passed) are left off the calendar.
+  for (let w = parseISO(firstCalendarMonday(dates[0], today)); w <= lastMonday; w = addDays(w, 7)) {
     const cells = [];
     for (let i = 0; i < 7; i++) {
       const dt = addDays(w, i);
@@ -822,7 +824,7 @@ function viewCalendar() {
     null,
     h("h2", null, "Calendar"),
     hint ? h("p", { class: "muted" }, hint) : null,
-    weeks,
+    weeks.length ? weeks : h("p", { class: "muted" }, "No current or upcoming weeks on the calendar yet."),
     h("p", { class: "note" }, "Shifts: Day, Eve (evening), Night, On call, ADO (accrued day off). +T means teaching.")
   );
 }

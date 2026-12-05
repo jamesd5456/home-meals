@@ -4,6 +4,7 @@ import {
   freezerSummary, ageDays, shiftAdvice, groupPrep,
   classifyNight, parseForecast, suggestSwap,
   parseQty, currentListIndex, classifyExtra, sectionForAisle, buildGroups, isDoubleTap, compareTicked,
+  mondayOfISO, firstCalendarMonday,
 } from "../js/logic.js";
 
 // dates
@@ -179,3 +180,11 @@ assert.equal(suggestSwap(wp, wr, "2026-11-23", "hot"), null); // an either dish 
 assert.equal(suggestSwap(wp, wr, "2026-11-24", "cold"), null); // no hot dish ahead
 assert.equal(suggestSwap(wp, wr, "2026-11-21", "cold").date, "2026-11-22"); // cool dish on a cold night
 console.log("weather tests passed");
+
+// calendar: finished Mon-Sun weeks drop off
+assert.equal(mondayOfISO("2026-12-06"), "2026-11-30"); // Sunday belongs to the week before
+assert.equal(mondayOfISO("2026-12-07"), "2026-12-07");
+assert.equal(firstCalendarMonday("2026-11-19", "2026-12-06"), "2026-11-30"); // current week still shows on its Sunday
+assert.equal(firstCalendarMonday("2026-11-19", "2026-12-07"), "2026-12-07"); // week of 30 Nov gone on Monday
+assert.equal(firstCalendarMonday("2026-12-14", "2026-12-07"), "2026-12-14"); // plan starting later is untouched
+console.log("calendar tests passed");

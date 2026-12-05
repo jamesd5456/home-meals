@@ -301,3 +301,18 @@ export function suggestSwap(plan, byId, iso, kind, horizon = 7) {
   });
   return cands.length ? cands[0] : null;
 }
+
+/* ---------- calendar ---------- */
+
+// Monday (ISO) of the Mon-to-Sun week containing `iso`.
+export function mondayOfISO(iso) {
+  const dow = new Date(toUTC(iso)).getUTCDay(); // 0 = Sun
+  return addDaysISO(iso, -((dow + 6) % 7));
+}
+
+// First week the calendar shows: weeks that have fully finished (their Sunday is before today) are dropped.
+export function firstCalendarMonday(firstDateISO, todayISO) {
+  const a = mondayOfISO(firstDateISO);
+  const b = mondayOfISO(todayISO);
+  return a > b ? a : b;
+}
