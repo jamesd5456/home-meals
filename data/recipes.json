@@ -1100,5 +1100,343 @@
     "baby": "Smooth and soft.",
     "notes": "",
     "short": "Yoghurt + banana"
+  },
+  {
+    "id": "coconut-lime-prawn-curry",
+    "title": "Coconut, lime and turmeric prawn curry",
+    "type": "dinner",
+    "cuisine": "Thai-style",
+    "time": "25 min",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "shellfish"
+    ],
+    "iron": "Prawns and spinach add some iron; capsicum and lime add vitamin C.",
+    "ingredients": [
+      "350 g raw peeled prawns",
+      "1 brown onion",
+      "3 garlic cloves",
+      "20 g fresh ginger",
+      "1 mild long red chilli",
+      "2 tsp ground coriander",
+      "1 tsp ground cumin",
+      "1 tsp ground turmeric",
+      "400 ml coconut milk",
+      "0.5 cup no-salt-added stock",
+      "1 red capsicum",
+      "150 g green beans",
+      "100 g baby spinach",
+      "1 lime",
+      "0.5 cup basmati rice",
+      "1 tbsp oil"
+    ],
+    "steps": [
+      "Thaw the prawns. Cook the rice with 1 cup of water.",
+      "Slice the onion and capsicum, trim the beans, crush the garlic, grate the ginger, then deseed and slice the chilli.",
+      "Soften the onion in the oil for 3 minutes. Add the garlic, ginger, chilli and spices for 1 minute.",
+      "Add the coconut milk and stock and simmer for 5 minutes. Add the capsicum and beans for 5 minutes.",
+      "Add the prawns for 3 to 4 minutes until cooked through, then the spinach. Finish with the zest and juice of the lime."
+    ],
+    "baby": "Prawn finely chopped, soft veg and rice clumps with sauce.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "short": "Prawn curry",
+    "temp": "either"
+  },
+  {
+    "id": "peanut-ginger-lime-tofu-noodles",
+    "title": "Saucy peanut, ginger and lime tofu noodles",
+    "type": "dinner",
+    "cuisine": "Asian",
+    "time": "30 min",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "soy",
+      "peanut",
+      "sesame",
+      "wheat"
+    ],
+    "iron": "Tofu is the main iron source; capsicum, broccoli and lime add vitamin C.",
+    "ingredients": [
+      "450 g firm tofu",
+      "200 g dried wheat noodles",
+      "1 red capsicum",
+      "250 g broccoli",
+      "1 carrot",
+      "3 garlic cloves",
+      "20 g fresh ginger",
+      "1 mild long red chilli",
+      "0.33 cup smooth peanut butter",
+      "1 tbsp tahini",
+      "1 cup no-salt-added stock",
+      "1 lime",
+      "1 tbsp oil",
+      "1 tbsp low-salt soy sauce (adults only)"
+    ],
+    "steps": [
+      "Press the tofu, cut it into cubes, toss with half the oil and air fry at 200 C for 12 to 15 minutes.",
+      "Whisk the peanut butter, tahini, stock and the juice of the lime. Crush the garlic, grate the ginger, then deseed and slice the chilli.",
+      "Cook the noodles and keep half a cup of the cooking water (no salt in it). Slice the capsicum and carrot and cut the broccoli small.",
+      "Stir fry the vegetables in the rest of the oil for 4 minutes, adding the garlic, ginger and chilli for the last minute.",
+      "Add the sauce, simmer for 2 minutes, then toss through the noodles and tofu. Loosen with the saved water until glossy and saucy.",
+      "Take the baby's portion out, then add soy sauce to the adults' bowls."
+    ],
+    "baby": "Noodles cut short, tofu squashed, soft broccoli and plenty of sauce.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "short": "Peanut tofu noodles",
+    "temp": "either"
+  },
+  {
+    "id": "slow-cooker-birria-beef-tacos",
+    "title": "Slow cooker birria-style beef tacos with dipping sauce",
+    "type": "dinner",
+    "cuisine": "Mexican-style",
+    "time": "15 min prep, 8 h low or 4 to 5 h high",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "wheat",
+      "dairy"
+    ],
+    "iron": "Beef is a good iron source; tomato, cabbage and lime add vitamin C.",
+    "ingredients": [
+      "700 g beef chuck",
+      "1 brown onion",
+      "4 garlic cloves",
+      "1 mild long red chilli",
+      "400 g can crushed tomatoes",
+      "1 cup no-salt-added stock",
+      "2 tsp ground cumin",
+      "2 tsp smoked paprika",
+      "1 tsp ground coriander",
+      "1 tsp dried mixed herbs",
+      "6 small flour tortillas",
+      "200 g red cabbage",
+      "0.5 cup Greek yoghurt",
+      "1 lime",
+      "1 avocado",
+      "1 cup frozen corn",
+      "0.25 cup basmati rice"
+    ],
+    "steps": [
+      "Slice the onion, crush the garlic and deseed the chilli. Put them in the slow cooker with the beef, tomatoes, stock, spices and herbs.",
+      "Cook on low for 8 hours or high for 4 to 5 hours. Shred the beef back into the sauce.",
+      "Shred the cabbage and mix with the yoghurt and the juice of the lime. Heat the corn, slice the avocado and warm the tortillas.",
+      "Serve with a small bowl of the sauce for dipping.",
+      "Cook the rice. Pack a portion of beef, sauce, corn and rice and refrigerate within 2 hours."
+    ],
+    "baby": "Shredded beef with sauce, tortilla strips for dipping, avocado and corn off the cob.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "short": "Birria tacos",
+    "temp": "hot"
+  },
+  {
+    "id": "berry-peanut-almond-overnight-oats",
+    "title": "Berry, peanut and almond overnight oats",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min, made the night before",
+    "serves": "1 baby serve",
+    "allergens": [
+      "peanut",
+      "tree-nut",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Weet-Bix is iron-fortified; berries add vitamin C.",
+    "ingredients": [
+      "0.33 cup rolled oats",
+      "1 Weet-Bix",
+      "0.33 cup Greek yoghurt",
+      "1 tsp smooth peanut butter",
+      "1 tsp almond meal",
+      "2 tbsp frozen berries"
+    ],
+    "steps": [
+      "Thaw and mash the berries and crush the Weet-Bix.",
+      "Mix everything, loosen with breast milk and leave in the fridge overnight."
+    ],
+    "baby": "Soft and thick enough to scoop.",
+    "notes": "",
+    "short": "Overnight oats"
+  },
+  {
+    "id": "cumin-egg-edamame-avocado-toast",
+    "title": "Cumin scrambled egg with edamame-avocado smash",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat"
+    ],
+    "iron": "Egg and edamame add iron; lime adds vitamin C.",
+    "ingredients": [
+      "0.5 cup shelled edamame",
+      "0.25 avocado",
+      "0.25 lime",
+      "1 egg",
+      "0.25 tsp ground cumin",
+      "1 tsp oil",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Thaw the edamame and mash with the avocado and a squeeze of lime.",
+      "Beat the egg with the cumin and scramble in the oil until fully cooked.",
+      "Toast the sourdough and cut into fingers."
+    ],
+    "baby": "Soft egg, smash spread on toast fingers.",
+    "notes": "",
+    "short": "Egg + edamame"
+  },
+  {
+    "id": "spiced-sweet-potato-pancakes",
+    "title": "Spiced sweet potato pancakes with tahini-lime yoghurt",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min (sweet potato cooked ahead)",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "dairy",
+      "sesame"
+    ],
+    "iron": "Egg and iron-fortified infant cereal; lime adds vitamin C.",
+    "ingredients": [
+      "250 g sweet potato",
+      "1 egg",
+      "0.25 tsp ground cumin",
+      "0.25 tsp ground coriander",
+      "1 tsp oil",
+      "3 tbsp Greek yoghurt",
+      "1 tsp tahini",
+      "0.25 lime",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Microwave the sweet potato until soft, then cool and mash.",
+      "Mix with the egg and spices. Cook small pancakes in the oil until set through.",
+      "Stir the tahini, a squeeze of lime and the cereal through the yoghurt for dipping."
+    ],
+    "baby": "Soft pancake strips.",
+    "notes": "",
+    "short": "Sweet potato pancakes"
+  },
+  {
+    "id": "smoky-salmon-avocado-lime-toast",
+    "title": "Smoky salmon, avocado and lime toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "fish",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Salmon adds some iron; lime adds vitamin C.",
+    "ingredients": [
+      "105 g can red salmon",
+      "1 tbsp Greek yoghurt",
+      "1 pinch smoked paprika",
+      "0.25 lime",
+      "0.25 avocado",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Drain the salmon, check for bones and mash with the yoghurt, paprika and a squeeze of lime.",
+      "Toast the sourdough, spread with avocado and salmon and cut into fingers."
+    ],
+    "baby": "Toast fingers with a soft topping.",
+    "notes": "",
+    "short": "Smoky salmon toast"
+  },
+  {
+    "id": "weetbix-banana-peanut-almond",
+    "title": "Weet-Bix with banana, peanut butter and almond meal",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "peanut",
+      "tree-nut",
+      "wheat"
+    ],
+    "iron": "Weet-Bix is iron-fortified.",
+    "ingredients": [
+      "1 Weet-Bix",
+      "0.5 banana",
+      "1 tbsp smooth peanut butter",
+      "1 tsp almond meal"
+    ],
+    "steps": [
+      "Soften the Weet-Bix in breast milk.",
+      "Mash the banana and stir through with the peanut butter and almond meal."
+    ],
+    "baby": "Soft and smooth.",
+    "notes": "",
+    "short": "Weet-Bix + banana"
+  },
+  {
+    "id": "garlic-lime-prawn-avocado-toast",
+    "title": "Garlic-lime prawn and avocado toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "shellfish",
+      "wheat"
+    ],
+    "iron": "A lower-iron breakfast.",
+    "ingredients": [
+      "3 raw peeled prawns",
+      "1 tsp oil",
+      "0.5 garlic clove",
+      "0.25 lime",
+      "0.25 avocado",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Thaw the prawns and crush the garlic. Cook both in the oil until the prawns are cooked through.",
+      "Mince the prawns finely and add a squeeze of lime.",
+      "Toast the sourdough, top with avocado and prawn and cut into fingers."
+    ],
+    "baby": "Prawn finely minced.",
+    "notes": "",
+    "short": "Garlic prawn toast"
+  },
+  {
+    "id": "salmon-spinach-paprika-omelette",
+    "title": "Salmon, spinach and paprika omelette strips",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "fish",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg and salmon add iron.",
+    "ingredients": [
+      "2 eggs",
+      "105 g can red salmon",
+      "20 g baby spinach",
+      "2 tbsp grated tasty cheese",
+      "1 pinch smoked paprika",
+      "1 tsp oil",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Chop the spinach, and drain the salmon and check for bones.",
+      "Beat the eggs with the paprika, spinach, salmon and cheese.",
+      "Cook in the oil until set through. Toast the sourdough and cut both into strips."
+    ],
+    "baby": "Omelette and toast strips.",
+    "notes": "",
+    "short": "Salmon omelette"
   }
 ]

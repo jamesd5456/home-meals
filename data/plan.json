@@ -1,5 +1,5 @@
 {
-  "note": "Plan runs to Sun 6 Dec. More days are added as each week is planned.",
+  "note": "Plan runs to Sun 13 Dec. Each week is added once it is approved.",
   "days": [
     {
       "date": "2026-11-18",
@@ -193,6 +193,78 @@
         {
           "when": "morning",
           "text": "Then start the slow cooker (6 hours on low or 4 hours on high)."
+        },
+        {
+          "when": "evening",
+          "text": "Make tomorrow's overnight oats."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "breakfast": "berry-peanut-almond-overnight-oats",
+      "dinner": null,
+      "note": "Breakfast only today.",
+      "jamesMeal": "Frozen meal from the freezer. Take it out the night before."
+    },
+    {
+      "date": "2026-12-08",
+      "breakfast": "cumin-egg-edamame-avocado-toast",
+      "dinner": null,
+      "note": "Breakfast only today.",
+      "jamesMeal": "Frozen meal from the freezer. Take it out the night before.",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Microwave the sweet potato for tomorrow's pancakes, cool and fridge it."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "breakfast": "spiced-sweet-potato-pancakes",
+      "dinner": null,
+      "note": "Breakfast only today.",
+      "jamesMeal": "Frozen meal from the freezer. Take it out the night before."
+    },
+    {
+      "date": "2026-12-10",
+      "breakfast": "smoky-salmon-avocado-lime-toast",
+      "dinner": null,
+      "note": "Breakfast only today.",
+      "jamesMeal": "Frozen meal from the freezer. Take it out the night before.",
+      "prep": [
+        {
+          "when": "evening",
+          "text": "Move the prawns from the freezer to the fridge to thaw."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "breakfast": "weetbix-banana-peanut-almond",
+      "dinner": "coconut-lime-prawn-curry",
+      "note": "Quick curry, about 25 minutes."
+    },
+    {
+      "date": "2026-12-12",
+      "breakfast": "garlic-lime-prawn-avocado-toast",
+      "dinner": "peanut-ginger-lime-tofu-noodles",
+      "note": "Keep the noodles saucy. Soy sauce goes in the adults' bowls only."
+    },
+    {
+      "date": "2026-12-13",
+      "breakfast": "salmon-spinach-paprika-omelette",
+      "dinner": "slow-cooker-birria-beef-tacos",
+      "note": "Start the slow cooker in the morning. Shop for next week.",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Start the slow cooker (8 hours on low or 4 to 5 on high)."
+        },
+        {
+          "when": "after-dinner",
+          "text": "Pack the spare beef, corn and rice portion for tomorrow and refrigerate."
         }
       ]
     }

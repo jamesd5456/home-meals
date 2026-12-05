@@ -2,9 +2,9 @@
   {
     "id": "shop",
     "title": "Shopping list",
-    "covers": "Mon 30 Nov to Sun 6 Dec",
-    "shops": "Sun 29 Nov (Mon 30 Nov to Sun 6 Dec), Sun 6 Dec (Mon 7 to Sun 13), Sun 13 Dec (Mon 14 to Wed 16)",
-    "estimate": "Everything the meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Mon 30 Nov to Wed 2 Dec were shopped on 24 and 25 Nov. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Anything still unticked from the old lists 1 and 2 is at the end of each aisle.",
+    "covers": "Mon 7 to Sun 13 Dec",
+    "shops": "Sun 6 Dec (Mon 7 to Sun 13)",
+    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $85 to $110 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show.",
     "items": [
       {
         "id": "w1-capsicum",
@@ -851,6 +851,226 @@
         "text": "Oil*, 5 tbsp (fried rice 1, dahl 1, satay 1, linguine 2) plus 1 tsp for the omelette",
         "section": "aisle-9",
         "list": "list-2"
+      },
+      {
+        "id": "d0712-01",
+        "text": "Brown onion*, 2 (Fri curry 1, Sun tacos 1)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-02",
+        "text": "Garlic*, 11 cloves (Fri 3, Sat 3.5, Sun 4)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-03",
+        "text": "Fresh ginger, 40 g (Fri curry, Sat noodles)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-04",
+        "text": "Mild long red chillies, 3 (1 for each dinner)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-05",
+        "text": "Limes, 4 (dinners and breakfasts)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-06",
+        "text": "Red capsicum*, 2 (Fri curry, Sat noodles)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-07",
+        "text": "Broccoli, 250 g (Sat noodles)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-08",
+        "text": "Green beans, 150 g (Fri curry)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-09",
+        "text": "Carrot*, 1 (Sat noodles)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-10",
+        "text": "Red cabbage, 200 g (Sun slaw)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-11",
+        "text": "Sweet potato, 250 g (Wed pancakes)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-12",
+        "text": "Baby spinach*, 120 g (Fri curry 100 g, Sun breakfast 20 g)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-13",
+        "text": "Avocados*, 2 (Tue, Thu, Sat breakfasts, Sun tacos)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-14",
+        "text": "Banana*, 1 (half for Fri breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0712-15",
+        "text": "Sourdough*, 4 slices (Tue, Thu, Sat, Sun breakfasts)",
+        "section": "bakery"
+      },
+      {
+        "id": "d0712-16",
+        "text": "Eggs*, 4 (Tue 1, Wed 1, Sun 2)",
+        "section": "deli"
+      },
+      {
+        "id": "d0712-17",
+        "text": "Beef chuck, 700 g (Sun tacos)",
+        "section": "meat"
+      },
+      {
+        "id": "d0712-18",
+        "text": "Raw peeled prawns*, 400 g (Fri curry 350 g, 3 for Sat breakfast; frozen is fine)",
+        "section": "meat"
+      },
+      {
+        "id": "d0712-19",
+        "text": "Greek yoghurt*, 1.1 cup (breakfasts and Sun slaw)",
+        "section": "dairy"
+      },
+      {
+        "id": "d0712-20",
+        "text": "Firm tofu, 450 g (Sat noodles)",
+        "section": "dairy"
+      },
+      {
+        "id": "d0712-21",
+        "text": "Tasty cheese*, 2 tbsp (Sun breakfast)",
+        "section": "dairy"
+      },
+      {
+        "id": "d0712-22",
+        "text": "Small flour tortillas*, 6 (Sun tacos)",
+        "section": "aisle-2"
+      },
+      {
+        "id": "d0712-23",
+        "text": "Smooth peanut butter*, 0.5 cup (Sat noodles, Mon and Fri breakfasts)",
+        "section": "aisle-3"
+      },
+      {
+        "id": "d0712-24",
+        "text": "Rolled oats*, 0.33 cup (Mon breakfast)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d0712-25",
+        "text": "Weet-Bix*, 2 (Mon and Fri breakfasts)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d0712-26",
+        "text": "Dried wheat noodles, 200 g (Sat noodles)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0712-27",
+        "text": "Basmati rice*, 0.75 cup (Fri curry, Sun packed portion)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0712-28",
+        "text": "No-salt-added stock*, 2.5 cup (all three dinners)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0712-29",
+        "text": "Tahini*, 4 tsp (Sat noodles, Wed breakfast)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0712-30",
+        "text": "Coconut milk, 400 ml (Fri curry)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0712-31",
+        "text": "Crushed tomatoes*, 1 can (400 g, Sun tacos)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0712-32",
+        "text": "Red salmon cans, 2 (105 g each, Thu and Sun breakfasts)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0712-33",
+        "text": "Low-salt soy sauce*, 1 tbsp (Sat, adults only)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0712-34",
+        "text": "Cooking oil*, 3.5 tbsp (dinners and breakfasts)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0712-35",
+        "text": "Almond meal*, 2 tsp (Mon and Fri breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-36",
+        "text": "Ground cumin*, 3.5 tsp (dinners and breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-37",
+        "text": "Ground coriander*, 3.25 tsp (dinners and breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-38",
+        "text": "Smoked paprika*, 2.5 tsp (Sun tacos and breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-39",
+        "text": "Ground turmeric*, 1 tsp (Fri curry)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-40",
+        "text": "Dried mixed herbs*, 1 tsp (Sun tacos)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0712-41",
+        "text": "Iron-fortified infant cereal*, 1 tbsp (Wed breakfast)",
+        "section": "baby"
+      },
+      {
+        "id": "d0712-42",
+        "text": "Shelled edamame*, 0.5 cup (Tue breakfast)",
+        "section": "frozen"
+      },
+      {
+        "id": "d0712-43",
+        "text": "Corn kernels*, 1 cup (Sun tacos)",
+        "section": "frozen"
+      },
+      {
+        "id": "d0712-44",
+        "text": "Frozen berries*, 2 tbsp (Mon breakfast)",
+        "section": "frozen"
       }
     ]
   }
