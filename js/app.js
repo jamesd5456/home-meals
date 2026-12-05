@@ -836,7 +836,12 @@ function viewPlan(planNote) {
     viewCalendar(),
     h("h2", null, "Day by day"),
     planNote ? h("p", { class: "muted" }, planNote) : null,
-    state.plan.map(dayCard)
+    (() => {
+      // Same rule as the calendar: days in finished Mon-Sun weeks are left off.
+      const from = firstCalendarMonday(state.plan[0]?.date || localISO(), localISO());
+      const days = state.plan.filter((d) => d.date >= from);
+      return days.length ? days.map(dayCard) : h("p", { class: "muted" }, "No current or upcoming days planned yet.");
+    })()
   );
 }
 
