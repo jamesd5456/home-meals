@@ -1,5 +1,5 @@
 {
-  "note": "Plan runs to Sun 13 Dec. Each week is added once it is approved.",
+  "note": "Plan runs to Sun 20 Dec. Each week is added once it is approved.",
   "days": [
     {
       "date": "2026-11-18",
@@ -277,8 +277,104 @@
         {
           "when": "after-dinner",
           "text": "Pack the spare beef, corn and rice portion for tomorrow and refrigerate."
+        },
+        {
+          "when": "evening",
+          "text": "Make tomorrow's overnight oats (set aside 0.25 cup mashed mango first)."
+        },
+        {
+          "when": "evening",
+          "text": "Freeze the salmon and the mince straight away, and split the prawns into a 300 g bag and a 40 g bag."
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "breakfast": "mango-peanut-almond-overnight-oats",
+      "dinner": "smoky-pork-corn-mango-salsa-bowls",
+      "note": "Air fryer and bowls, about 25 minutes.",
+      "jamesMeal": "Packed birria beef, sauce, corn and rice from Sunday.",
+      "prep": [
+        {
+          "when": "after-dinner",
+          "text": "Pack tomorrow's portion (pork, corn, rice, salsa; spinach and dressing separate) and refrigerate."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "breakfast": "sweet-potato-egg-pancakes-yoghurt",
+      "dinner": "slow-cooker-chicken-chickpea-cauliflower-korma",
+      "note": "Slow cooker korma, enough for tonight, a packed portion and tomorrow night.",
+      "jamesMeal": "Packed pork, corn and rice bowl from last night.",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Start the slow cooker by 10:30 (high for 4 to 5 hours). Microwave the sweet potato for the pancakes first if not done."
+        },
+        {
+          "when": "after-dinner",
+          "text": "Cool the rest in a shallow container and refrigerate within 2 hours, yoghurt separate."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "breakfast": "edamame-avocado-lime-smash-toast",
+      "dinner": "slow-cooker-chicken-chickpea-cauliflower-korma",
+      "note": "Korma leftovers: reheat once until steaming hot all the way through.",
+      "jamesMeal": "Packed korma with a rice cup.",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Pack the korma portion and a rice cup."
+        },
+        {
+          "when": "evening",
+          "text": "Move the prawns from the freezer to the fridge to thaw."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "breakfast": "smoky-salmon-avocado-lime-toast",
+      "dinner": "garlic-prawn-chickpea-tomato-skillet",
+      "note": "Quick one-pan skillet, about 25 minutes.",
+      "prep": [
+        {
+          "when": "evening",
+          "text": "Move the mince from the freezer to the fridge for tomorrow."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "breakfast": "weetbix-banana-peanut-almond-cereal",
+      "dinner": "smoky-beef-black-bean-sweet-potato-chilli",
+      "note": "Cook the chilli in the morning and pack a portion.",
+      "jamesMeal": "Packed beef and black bean chilli (yoghurt and cheese separate).",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Cook the chilli and pack a portion."
+        },
+        {
+          "when": "evening",
+          "text": "Move the salmon and the small bag of prawns from the freezer to the fridge."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "breakfast": "prawn-spinach-omelette-strips",
+      "dinner": "lime-ginger-salmon-tray-edamame-tahini",
+      "note": "Eat the salmon fresh."
+    },
+    {
+      "date": "2026-12-20",
+      "breakfast": "corn-spinach-cheese-fritters",
+      "dinner": "chickpea-sweet-potato-burgers-slaw",
+      "note": "Burgers and chips on one tray. Shop for Christmas week."
     }
   ]
 }

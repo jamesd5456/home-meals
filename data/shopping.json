@@ -2,9 +2,9 @@
   {
     "id": "shop",
     "title": "Shopping list",
-    "covers": "Mon 7 to Sun 13 Dec",
-    "shops": "Sun 6 Dec (Mon 7 to Sun 13)",
-    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $120 to $150 with the two night-shift dinners (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show.",
+    "covers": "Mon 14 to Sun 20 Dec",
+    "shops": "Sun 13 Dec (Mon 14 to Sun 20)",
+    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $120 to $160 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the salmon and mince on Sunday.",
     "items": [
       {
         "id": "w1-capsicum",
@@ -1110,6 +1110,266 @@
       {
         "id": "d0712-52",
         "text": "Frozen peas*, 1 cup (Wed keema)",
+        "section": "frozen"
+      },
+      {
+        "id": "d1420-01",
+        "text": "Brown onion*, 3 (Tue korma, Thu skillet, Fri chilli)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-02",
+        "text": "Red onion, 0.5 (Mon salsa; buy the smallest)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-03",
+        "text": "Garlic*, 18 cloves (Mon 2, Tue 4, Thu 4, Fri 3, Sat 3, Sun 2)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-04",
+        "text": "Fresh ginger, 35 g (Tue korma 20 g, Sat salmon 15 g)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-05",
+        "text": "Mild long red chillies, 4 (Mon, Tue, Thu, Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-06",
+        "text": "Limes, 8 (dinners and breakfasts)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-07",
+        "text": "Red capsicum*, 3 (Tue korma, Thu skillet, Fri chilli)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-08",
+        "text": "Lebanese cucumber, 1 (Tue korma)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-09",
+        "text": "Cauliflower, 300 g (Tue korma)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-10",
+        "text": "Broccoli, 300 g (Sat salmon tray)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-11",
+        "text": "Carrot*, 1 (Sun slaw)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-12",
+        "text": "Red cabbage, 200 g (Sun slaw)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-13",
+        "text": "Sweet potato, 1.1 kg (Tue breakfast 150 g, Fri chilli 400 g, Sun burgers 550 g)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-14",
+        "text": "Potatoes*, 400 g (Sat salmon tray)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-15",
+        "text": "Baby spinach*, 390 g (Mon 100 g, Tue 150 g, Thu 100 g, Sat and Sun breakfasts 20 g each)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-16",
+        "text": "Avocados*, 4 (Mon, Fri, Sun dinners; Wed, Thu, Sat breakfasts)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-17",
+        "text": "Banana*, 1 (half for Fri breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-18",
+        "text": "Corn cobs, 2 (Mon bowls)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-19",
+        "text": "Mango, 1 large ripe (Mon bowls and Mon oats)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-20",
+        "text": "Tomatoes, 2 (Mon salsa)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d1420-21",
+        "text": "Sourdough*, 9 slices (Thu dinner 4, breakfasts Tue, Wed, Thu, Sat, Sun; buy the smallest loaf)",
+        "section": "bakery"
+      },
+      {
+        "id": "d1420-22",
+        "text": "Bread rolls, 2 (Sun burgers)",
+        "section": "aisle-2"
+      },
+      {
+        "id": "d1420-23",
+        "text": "Eggs*, 4 (Tue and Sat breakfasts, Sun burgers and breakfast)",
+        "section": "deli"
+      },
+      {
+        "id": "d1420-24",
+        "text": "Pork loin steaks, 450 g (Mon bowls)",
+        "section": "meat"
+      },
+      {
+        "id": "d1420-25",
+        "text": "Chicken thigh fillets, 600 g (Tue korma)",
+        "section": "meat"
+      },
+      {
+        "id": "d1420-26",
+        "text": "Lean beef mince, 400 g (Fri chilli; freeze on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d1420-27",
+        "text": "Salmon fillets, skinless, 2 (about 320 g, Sat tray; freeze on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d1420-28",
+        "text": "Raw peeled prawns*, 340 g (Thu skillet 300 g, Sat breakfast 40 g; frozen is fine, split into two bags)",
+        "section": "meat"
+      },
+      {
+        "id": "d1420-29",
+        "text": "Greek yoghurt*, 2.4 cup (dinners and breakfasts; buy the smallest tub that covers it)",
+        "section": "dairy"
+      },
+      {
+        "id": "d1420-30",
+        "text": "Tasty cheese*, 0.4 cup grated (Fri chilli, Sun breakfast)",
+        "section": "dairy"
+      },
+      {
+        "id": "d1420-31",
+        "text": "Smooth peanut butter*, 4 tsp (Mon and Fri breakfasts)",
+        "section": "aisle-3"
+      },
+      {
+        "id": "d1420-32",
+        "text": "Rolled oats*, 0.9 cup (Mon and Sun breakfasts, Sun burgers)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d1420-33",
+        "text": "Weet-Bix*, 2 (Mon and Fri breakfasts)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d1420-34",
+        "text": "Jasmine rice cups, 3 (250 g each; Mon 1, Tue 2)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d1420-35",
+        "text": "No-salt-added stock*, 2 cup (Tue korma, Thu skillet, Fri chilli)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d1420-36",
+        "text": "Tahini*, 3 tbsp (Mon bowls, Sat salmon tray)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d1420-37",
+        "text": "Coconut milk, 400 ml (Tue korma)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d1420-38",
+        "text": "Canned chickpeas*, 3 cans (Tue korma, Thu skillet, Sun burgers; no added salt)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d1420-39",
+        "text": "Canned black beans, 1 can (400 g, Fri chilli; no added salt)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d1420-40",
+        "text": "Crushed tomatoes*, 2 cans (400 g each; Thu skillet, Fri chilli)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d1420-41",
+        "text": "Red salmon, 1 can (105 g, Thu breakfast)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d1420-42",
+        "text": "Cooking oil*, 8 tbsp (dinners and breakfasts)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d1420-43",
+        "text": "Almond meal*, 0.5 cup plus 2 tsp (Tue korma, Mon and Fri breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-44",
+        "text": "Smoked paprika*, 9.5 tsp (dinners and breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-45",
+        "text": "Ground cumin*, 7.5 tsp (dinners and breakfasts)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-46",
+        "text": "Ground coriander*, 4 tsp (Tue korma, Fri chilli, Sun burgers)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-47",
+        "text": "Garam masala*, 2 tsp (Tue korma)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-48",
+        "text": "Ground turmeric*, 1 tsp (Tue korma)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-49",
+        "text": "Dried mixed herbs*, 1 tsp (Thu skillet)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d1420-50",
+        "text": "Iron-fortified infant cereal*, 5 tbsp (Mon, Tue, Wed, Fri and Sun breakfasts)",
+        "section": "baby"
+      },
+      {
+        "id": "d1420-51",
+        "text": "Corn kernels*, 1.25 cup (Fri chilli, Sun breakfast)",
+        "section": "frozen"
+      },
+      {
+        "id": "d1420-52",
+        "text": "Shelled edamame*, 1.5 cup (Wed breakfast, Sat salmon tray)",
         "section": "frozen"
       }
     ]

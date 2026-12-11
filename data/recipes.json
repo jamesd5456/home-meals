@@ -1524,5 +1524,442 @@
     "baby": "Keema with plenty of sauce, pressed into rice clumps, peas squashed, yoghurt on the side.",
     "notes": "Mild warmth for everyone; adults add more chilli at the table. Reheat the baby's spoonfuls once only.",
     "temp": "hot"
+  },
+  {
+    "id": "smoky-pork-corn-mango-salsa-bowls",
+    "title": "Smoky pork, charred corn and mango salsa bowls",
+    "type": "dinner",
+    "cuisine": "Mexican-style",
+    "time": "25 min",
+    "serves": "2 adult serves (tonight, and a packed portion tomorrow), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "dairy",
+      "sesame"
+    ],
+    "iron": "Pork is the main iron source; mango, tomato and lime add vitamin C.",
+    "ingredients": [
+      "450 g pork loin steaks",
+      "2 tsp smoked paprika",
+      "1 tsp ground cumin",
+      "2 garlic cloves",
+      "1 tbsp oil",
+      "2 corn cobs",
+      "1 large ripe mango",
+      "2 tomatoes",
+      "0.5 red onion",
+      "1 mild long red chilli",
+      "1.5 limes",
+      "1 jasmine rice cup (250 g)",
+      "100 g baby spinach",
+      "1 avocado",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp tahini"
+    ],
+    "steps": [
+      "Trim the pork. Rub with the paprika, cumin, crushed garlic and oil and leave for 10 minutes.",
+      "Air fry the corn cobs at 200 C for 12 minutes, turning once. Add the pork for the last 8 to 10 minutes until cooked through with no pink, then rest for 5 minutes.",
+      "Dice the mango (set aside 0.25 cup, mashed, for Monday's oats), tomatoes and red onion and mix with the juice of 1 lime. Deseed and finely chop the chilli and stir it into the adults' bowls only.",
+      "Whisk the yoghurt, tahini, juice of half a lime and 1 tbsp water.",
+      "Cut the kernels off the corn, slice the pork thinly against the grain and microwave the rice.",
+      "Build bowls with spinach, rice, pork, corn, salsa, avocado and the drizzle.",
+      "Pack tomorrow's portion: pork, corn, rice and salsa in a container, spinach and dressing separate. Refrigerate within 2 hours."
+    ],
+    "baby": "Pork in thin soft strips, mango, corn kernels, avocado, a little rice and tahini yoghurt on the side.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "short": "Pork mango bowls",
+    "temp": "either"
+  },
+  {
+    "id": "slow-cooker-chicken-chickpea-cauliflower-korma",
+    "title": "Slow cooker chicken, chickpea and cauliflower korma",
+    "type": "dinner",
+    "cuisine": "Indian-style",
+    "time": "15 min prep, 4 to 5 h on high",
+    "serves": "3 adult serves (tonight, a packed portion tomorrow, and tomorrow night), plus a couple of spoonfuls for the baby each night",
+    "allergens": [
+      "tree-nut",
+      "dairy"
+    ],
+    "iron": "Chicken thigh and chickpeas are the iron sources; capsicum, spinach and lime add vitamin C.",
+    "ingredients": [
+      "600 g chicken thigh fillets",
+      "400 g can chickpeas (no added salt)",
+      "1 brown onion",
+      "4 garlic cloves",
+      "20 g fresh ginger",
+      "1 mild long red chilli",
+      "2 tsp garam masala",
+      "2 tsp ground cumin",
+      "2 tsp ground coriander",
+      "1 tsp ground turmeric",
+      "1 tsp smoked paprika",
+      "400 ml coconut milk",
+      "0.5 cup no-salt-added stock",
+      "0.5 cup almond meal",
+      "1 red capsicum",
+      "300 g cauliflower",
+      "150 g baby spinach",
+      "0.5 cup Greek yoghurt",
+      "1 lime",
+      "1 Lebanese cucumber",
+      "2 jasmine rice cups (250 g)"
+    ],
+    "steps": [
+      "By 10:30: slice the onion, crush the garlic, grate the ginger, deseed the chilli, cut the chicken into large chunks, and drain and rinse the chickpeas. Put them in the slow cooker with the spices, coconut milk, stock and almond meal. Cook on high for 4 to 5 hours.",
+      "Cut the capsicum and cauliflower into bite-size pieces and add them for the last hour.",
+      "Stir in the spinach for the last 5 minutes and finish with the juice of half the lime.",
+      "Slice the cucumber and mix with the juice of the other half of the lime and 3 tbsp of the yoghurt.",
+      "Serve one portion with half a rice cup and a spoon of yoghurt. Cool the rest quickly in a shallow container and refrigerate within 2 hours, yoghurt kept separate.",
+      "Tomorrow: pack a portion with a rice cup. Reheat the rest once until steaming hot all the way through."
+    ],
+    "baby": "Chicken shredded small, chickpeas squashed, soft cauliflower, a little rice and yoghurt on the side.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table. Reheat the baby's spoonfuls once only.",
+    "short": "Chicken korma",
+    "temp": "hot"
+  },
+  {
+    "id": "garlic-prawn-chickpea-tomato-skillet",
+    "title": "One-pan garlic prawn, chickpea and tomato skillet",
+    "type": "dinner",
+    "cuisine": "Spanish-style",
+    "time": "25 min",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "shellfish",
+      "wheat"
+    ],
+    "iron": "Prawns, chickpeas and spinach add iron; tomato, capsicum and lime add vitamin C.",
+    "ingredients": [
+      "300 g raw peeled prawns",
+      "400 g can chickpeas (no added salt)",
+      "400 g can crushed tomatoes",
+      "1 brown onion",
+      "1 red capsicum",
+      "4 garlic cloves",
+      "1 mild long red chilli",
+      "2 tsp smoked paprika",
+      "1 tsp ground cumin",
+      "1 tsp dried mixed herbs",
+      "0.5 cup no-salt-added stock",
+      "100 g baby spinach",
+      "1 lime",
+      "1 tbsp oil",
+      "4 slices sourdough"
+    ],
+    "steps": [
+      "Thaw the prawns in the fridge from last night. Slice the onion and capsicum, crush the garlic, deseed and chop the chilli, and drain and rinse the chickpeas.",
+      "Soften the onion and capsicum in the oil for 5 minutes. Add the garlic, chilli, paprika, cumin and herbs for 1 minute.",
+      "Add the tomatoes, stock and chickpeas and simmer for 10 minutes, squashing some chickpeas to thicken.",
+      "Add the prawns for 3 to 4 minutes until cooked through, then the spinach. Finish with the juice of the lime.",
+      "Toast the sourdough and serve alongside."
+    ],
+    "baby": "Prawns finely chopped and cooked through, chickpeas squashed, soft veg and sourdough strips dipped in the sauce.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "short": "Prawn chickpea skillet",
+    "temp": "hot"
+  },
+  {
+    "id": "smoky-beef-black-bean-sweet-potato-chilli",
+    "title": "One-pot smoky beef, black bean and sweet potato chilli",
+    "type": "dinner",
+    "cuisine": "Tex-Mex style",
+    "time": "40 min",
+    "serves": "2 adult serves (tonight, and a packed portion), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "dairy"
+    ],
+    "iron": "Beef and black beans are the iron sources; tomato, capsicum and lime add vitamin C.",
+    "ingredients": [
+      "400 g lean beef mince",
+      "400 g sweet potato",
+      "400 g can black beans (no added salt)",
+      "400 g can crushed tomatoes",
+      "1 brown onion",
+      "3 garlic cloves",
+      "1 red capsicum",
+      "1 cup frozen corn",
+      "2 tsp smoked paprika",
+      "2 tsp ground cumin",
+      "1 tsp ground coriander",
+      "1 mild long red chilli",
+      "1 cup no-salt-added stock",
+      "1 lime",
+      "1 avocado",
+      "0.25 cup Greek yoghurt",
+      "0.25 cup grated tasty cheese",
+      "1 tbsp oil"
+    ],
+    "steps": [
+      "Thaw the mince overnight. Dice the onion, capsicum and sweet potato (1.5 cm), crush the garlic, deseed and chop the chilli, and drain and rinse the beans.",
+      "Brown the mince in the oil for 6 minutes. Add the onion and capsicum for 4 minutes, then the garlic, chilli and spices for 1 minute.",
+      "Add the tomatoes, stock, sweet potato and beans. Simmer with the lid on for 20 minutes, stirring now and then, adding the corn for the last 5 minutes. Add a splash more stock if it gets thick.",
+      "Finish with the juice of the lime and serve with avocado, yoghurt and cheese.",
+      "Pack the second portion with the yoghurt and cheese separate."
+    ],
+    "baby": "Mince and soft sweet potato squashed, beans squashed, avocado and yoghurt, no added salt.",
+    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "short": "Beef bean chilli",
+    "temp": "hot"
+  },
+  {
+    "id": "lime-ginger-salmon-tray-edamame-tahini",
+    "title": "Lime, ginger and garlic salmon tray with potatoes, broccoli and edamame",
+    "type": "dinner",
+    "cuisine": "Asian-style",
+    "time": "35 min",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "fish",
+      "soy",
+      "sesame"
+    ],
+    "iron": "Salmon and edamame add iron; broccoli and lime add vitamin C.",
+    "ingredients": [
+      "2 skinless salmon fillets (about 320 g)",
+      "400 g potatoes",
+      "300 g broccoli",
+      "1 cup frozen shelled edamame",
+      "3 garlic cloves",
+      "15 g fresh ginger",
+      "2 limes",
+      "2 tbsp oil",
+      "2 tbsp tahini"
+    ],
+    "steps": [
+      "Heat the oven to 220 C. Thaw the salmon in the fridge overnight. Cut the potatoes into 2 cm pieces, toss with 1 tbsp of the oil and roast on a large tray for 15 minutes.",
+      "Crush the garlic, grate the ginger and mix with the juice of 1 lime and the other tbsp of oil. Cut the broccoli into florets.",
+      "Add the broccoli and edamame to the tray for 8 minutes, then the salmon brushed with the marinade for 10 to 12 minutes until it flakes.",
+      "Whisk the tahini with the juice of the other lime and 2 to 3 tbsp water and drizzle over."
+    ],
+    "baby": "Salmon flaked with bones checked, soft broccoli, edamame squashed, potato and the tahini-lime drizzle.",
+    "notes": "Eat fresh, not a reheating dish.",
+    "short": "Salmon tray",
+    "temp": "hot"
+  },
+  {
+    "id": "chickpea-sweet-potato-burgers-slaw",
+    "title": "Chickpea and sweet potato burgers with sweet potato chips and red cabbage slaw",
+    "type": "dinner",
+    "cuisine": "Casual",
+    "time": "35 min",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "egg",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Chickpeas and egg add iron; slaw and lime add vitamin C.",
+    "ingredients": [
+      "420 g can chickpeas (no added salt)",
+      "550 g sweet potato",
+      "1 egg",
+      "0.5 cup rolled oats",
+      "2 tsp smoked paprika",
+      "1 tsp ground cumin",
+      "1 tsp ground coriander",
+      "2 garlic cloves",
+      "2 tbsp oil",
+      "0.5 cup Greek yoghurt",
+      "200 g red cabbage",
+      "1 carrot",
+      "1 lime",
+      "1 avocado",
+      "2 bread rolls"
+    ],
+    "steps": [
+      "Heat the oven to 200 C. Cut 300 g of the sweet potato into chips, toss with 1 tbsp of the oil and half the paprika and cumin and start them on a lined tray for 10 minutes.",
+      "Dice the other 250 g of sweet potato and microwave until soft, about 5 minutes. Drain and rinse the chickpeas. Mash them with the sweet potato, egg, oats, crushed garlic, the remaining spices and 0.25 cup of the yoghurt. Chill for 10 minutes, then shape 4 patties.",
+      "Add the patties to the tray, brush with the rest of the oil and bake for 20 minutes, turning once.",
+      "Shred the cabbage and grate the carrot. Mix with the other 0.25 cup of yoghurt and the juice of the lime.",
+      "Serve in the rolls with slaw and avocado."
+    ],
+    "baby": "A patty broken up as finger food, chips as sticks, avocado, and slaw only if finely shredded.",
+    "notes": "",
+    "short": "Chickpea burgers",
+    "temp": "either"
+  },
+  {
+    "id": "mango-peanut-almond-overnight-oats",
+    "title": "Mango, peanut and almond overnight oats",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min, made the night before",
+    "serves": "1 baby serve",
+    "allergens": [
+      "peanut",
+      "tree-nut",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Infant cereal and Weet-Bix are iron-fortified; mango adds vitamin C.",
+    "ingredients": [
+      "1 Weet-Bix",
+      "0.25 cup rolled oats",
+      "1 tbsp iron-fortified infant cereal",
+      "0.33 cup Greek yoghurt",
+      "1 tsp smooth peanut butter",
+      "1 tsp almond meal",
+      "0.25 cup ripe mango"
+    ],
+    "steps": [
+      "Crush the Weet-Bix and mash the mango.",
+      "Mix everything, loosen with breast milk and leave in the fridge overnight."
+    ],
+    "baby": "Soft and thick enough to scoop.",
+    "notes": "",
+    "short": "Mango overnight oats"
+  },
+  {
+    "id": "sweet-potato-egg-pancakes-yoghurt",
+    "title": "Sweet potato and egg pancakes with cereal yoghurt",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg and infant cereal add iron.",
+    "ingredients": [
+      "150 g sweet potato",
+      "1 egg",
+      "0.25 tsp ground cumin",
+      "1 tsp oil",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Microwave the sweet potato until soft, then mash.",
+      "Mix with the egg and cumin and cook small pancakes in the oil until set through.",
+      "Stir the cereal through the yoghurt. Toast the sourdough and cut into fingers."
+    ],
+    "baby": "Soft pancake strips and toast fingers.",
+    "notes": "",
+    "short": "Sweet potato egg pancakes"
+  },
+  {
+    "id": "edamame-avocado-lime-smash-toast",
+    "title": "Edamame, avocado and lime smash on toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "soy",
+      "wheat",
+      "dairy"
+    ],
+    "iron": "Edamame and infant cereal add iron; lime adds vitamin C.",
+    "ingredients": [
+      "0.5 cup shelled edamame",
+      "0.25 avocado",
+      "0.25 lime",
+      "0.25 tsp ground cumin",
+      "1 slice sourdough",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Thaw the edamame and mash with the avocado, a squeeze of lime and the cumin.",
+      "Toast the sourdough and cut into fingers. Stir the cereal through the yoghurt."
+    ],
+    "baby": "Smash on toast fingers, cereal yoghurt on the side.",
+    "notes": "",
+    "short": "Edamame smash toast"
+  },
+  {
+    "id": "weetbix-banana-peanut-almond-cereal",
+    "title": "Weet-Bix with banana, peanut butter, almond meal and infant cereal",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "peanut",
+      "tree-nut",
+      "wheat"
+    ],
+    "iron": "Weet-Bix and infant cereal are iron-fortified.",
+    "ingredients": [
+      "1 Weet-Bix",
+      "0.5 banana",
+      "1 tbsp smooth peanut butter",
+      "1 tsp almond meal",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Soften the Weet-Bix in breast milk.",
+      "Mash the banana and stir through with the peanut butter, almond meal and cereal."
+    ],
+    "baby": "Soft and smooth.",
+    "notes": "",
+    "short": "Weet-Bix + banana"
+  },
+  {
+    "id": "prawn-spinach-omelette-strips",
+    "title": "Prawn and spinach omelette strips",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "shellfish",
+      "wheat"
+    ],
+    "iron": "Egg and prawn add iron; spinach adds a little more.",
+    "ingredients": [
+      "1 egg",
+      "3 raw peeled prawns",
+      "20 g baby spinach",
+      "1 tsp oil",
+      "0.25 avocado",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Thaw the prawns in the fridge and mince them finely. Chop the spinach.",
+      "Beat the egg with the prawns and spinach and cook in the oil until the prawn is cooked through and the omelette is set.",
+      "Toast the sourdough and cut both into strips. Serve with avocado."
+    ],
+    "baby": "Omelette and toast strips with avocado.",
+    "notes": "",
+    "short": "Prawn omelette"
+  },
+  {
+    "id": "corn-spinach-cheese-fritters",
+    "title": "Corn, spinach and cheese fritters with yoghurt dip",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg and infant cereal add iron.",
+    "ingredients": [
+      "1 egg",
+      "0.25 cup frozen corn",
+      "20 g baby spinach",
+      "2 tbsp grated tasty cheese",
+      "2 tbsp rolled oats",
+      "1 tsp oil",
+      "3 tbsp Greek yoghurt",
+      "1 pinch smoked paprika",
+      "1 tbsp iron-fortified infant cereal",
+      "1 slice sourdough"
+    ],
+    "steps": [
+      "Thaw and mash the corn lightly and chop the spinach finely.",
+      "Mix with the egg, cheese and oats and cook small fritters in the oil until set through.",
+      "Stir the paprika and cereal through the yoghurt for dipping. Toast the sourdough and cut into fingers."
+    ],
+    "baby": "Small soft fritters, dip and toast fingers.",
+    "notes": "",
+    "short": "Corn fritters"
   }
 ]
