@@ -4,7 +4,7 @@ import {
   freezerSummary, ageDays, shiftAdvice, groupPrep,
   classifyNight, parseForecast, suggestSwap,
   parseQty, currentListIndex, classifyExtra, sectionForAisle, buildGroups, isDoubleTap, compareTicked,
-  mondayOfISO, firstCalendarMonday,
+  mondayOfISO, firstCalendarMonday, matchesSearch,
 } from "../js/logic.js";
 
 // dates
@@ -188,3 +188,11 @@ assert.equal(firstCalendarMonday("2026-11-19", "2026-12-06"), "2026-11-30"); // 
 assert.equal(firstCalendarMonday("2026-11-19", "2026-12-07"), "2026-12-07"); // week of 30 Nov gone on Monday
 assert.equal(firstCalendarMonday("2026-12-14", "2026-12-07"), "2026-12-14"); // plan starting later is untouched
 console.log("calendar tests passed");
+
+// shopping search
+assert.equal(matchesSearch("Garlic*, 6 cloves (1 each for Tue, Wed)", "garlic"), true); // case ignored
+assert.equal(matchesSearch("Garlic*, 6 cloves", "  "), true); // empty search shows everything
+assert.equal(matchesSearch("Prawns, 300 g", "prawn chicken"), false); // every word must match
+assert.equal(matchesSearch("Chicken thigh, 500 g", "chicken  thigh"), true); // extra spaces ignored
+assert.equal(matchesSearch("Tahini, 1 tsp (for the baby's yoghurt)", "yoghurt"), true); // notes are searched too
+console.log("shopping search tests passed");

@@ -14,6 +14,7 @@ import {
   freezerSummary,
   groupPrep,
   isDoubleTap,
+  matchesSearch,
   nightRunStatus,
   parseQty,
   sectionForAisle,
@@ -37,6 +38,7 @@ const state = {
   checkedAt: {},
   buyQty: {},
   buyQtyError: "",
+  shopSearch: "",
   extras: [],
   extrasReady: false,
   extrasError: "",
@@ -1189,6 +1191,7 @@ function viewShopping() {
             )
           )
         ),
+        h("p", { class: "muted shop-nomatch" }, "Nothing on the list matches that."),
         h(
           "button",
           { type: "button", class: "secondary clear-ticks", hidden: true, onclick: () => clearTickedOff(list) },
@@ -1202,6 +1205,18 @@ function viewShopping() {
     h("h2", null, "Shopping"),
     h("p", { class: "muted" }, note),
     state.layout.note ? h("p", { class: "muted" }, state.layout.note) : null,
+    h("input", {
+      type: "search",
+      id: "shop-search",
+      class: "shop-search",
+      placeholder: "Search the shopping list",
+      "aria-label": "Search the shopping list",
+      value: state.shopSearch,
+      oninput: (e) => {
+        state.shopSearch = e.target.value;
+        applyShopSearch();
+      },
+    }),
     body,
     h(
       "details",
@@ -1211,6 +1226,20 @@ function viewShopping() {
       h("div", { id: "extras-box" }, extrasContent().filter(Boolean))
     )
   );
+}
+
+// Search box above the shopping list. It only toggles classes on the rows (no redraw), so ticks and the
+// ticked-off sorting carry on as normal, and the search survives a redraw because it lives in state.
+function applyShopSearch() {
+  const box = document.getElementById("shop-search");
+  const details = box && box.parentElement.querySelector("details[data-list]:not([data-list=extras])");
+  if (!details) return;
+  const searching = state.shopSearch.trim() !== "";
+  details.classList.toggle("searching", searching);
+  details.querySelectorAll("li.tickrow").forEach((li) => {
+    const text = (li.querySelector("label") || li).textContent;
+    li.classList.toggle("nomatch", searching && !matchesSearch(text, state.shopSearch));
+  });
 }
 
 /* Freezer inventory */
@@ -1592,6 +1621,7 @@ function route(scrollTop) {
       view = viewToday();
   }
   app.replaceChildren(view);
+  if (page === "shopping") applyShopSearch();
   document.querySelectorAll("#nav a").forEach((a) => {
     const p = a.dataset.page;
     a.classList.toggle("active", p === page || (p === "recipes" && page === "recipe"));

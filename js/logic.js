@@ -316,3 +316,10 @@ export function firstCalendarMonday(firstDateISO, todayISO) {
   const b = mondayOfISO(todayISO);
   return a > b ? a : b;
 }
+
+// Shopping search: every word typed has to appear in the row (case ignored). An empty search matches everything.
+export function matchesSearch(text, query) {
+  const terms = String(query || "").toLowerCase().split(/\s+/).filter(Boolean);
+  const haystack = String(text || "").toLowerCase();
+  return terms.every((w) => haystack.includes(w));
+}

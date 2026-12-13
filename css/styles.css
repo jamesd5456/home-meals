@@ -173,3 +173,11 @@ ul.ticks li .qty .unit { max-width: none; }
   .wx-note.wx-hot { color: #ffb88a; }
   .wx-note.wx-cold { color: #9cc4f5; }
 }
+
+/* shopping search: non-matching rows hide, and so do aisles and the ticked-off box with nothing left in them */
+.shop-search { width: 100%; margin: 8px 0 12px; }
+details.searching li.tickrow.nomatch { display: none !important; }
+details.searching div.group:not(:has(li.tickrow:not(.nomatch))),
+details.searching .done-section:not(:has(li.tickrow:not(.nomatch))) { display: none !important; }
+.shop-nomatch { display: none; }
+details.searching:not(:has(li.tickrow:not(.nomatch))) .shop-nomatch { display: block; }
