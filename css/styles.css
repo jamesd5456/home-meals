@@ -181,3 +181,7 @@ details.searching div.group:not(:has(li.tickrow:not(.nomatch))),
 details.searching .done-section:not(:has(li.tickrow:not(.nomatch))) { display: none !important; }
 .shop-nomatch { display: none; }
 details.searching:not(:has(li.tickrow:not(.nomatch))) .shop-nomatch { display: block; }
+
+/* slow cooker flag: bold red so it isn't missed */
+.slowcooker { display: inline-block; color: #c4140c; border: 2px solid currentColor; border-radius: 6px; padding: 0 6px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.03em; vertical-align: middle; white-space: nowrap; }
+@media (prefers-color-scheme: dark) { .slowcooker { color: #ff5a4f; } }

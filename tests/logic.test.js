@@ -4,7 +4,7 @@ import {
   freezerSummary, ageDays, shiftAdvice, groupPrep,
   classifyNight, parseForecast, suggestSwap,
   parseQty, currentListIndex, classifyExtra, sectionForAisle, buildGroups, isDoubleTap, compareTicked,
-  mondayOfISO, firstCalendarMonday, matchesSearch,
+  mondayOfISO, firstCalendarMonday, matchesSearch, needsSlowCooker, slowCookerDay,
 } from "../js/logic.js";
 
 // dates
@@ -196,3 +196,13 @@ assert.equal(matchesSearch("Prawns, 300 g", "prawn chicken"), false); // every w
 assert.equal(matchesSearch("Chicken thigh, 500 g", "chicken  thigh"), true); // extra spaces ignored
 assert.equal(matchesSearch("Tahini, 1 tsp (for the baby's yoghurt)", "yoghurt"), true); // notes are searched too
 console.log("shopping search tests passed");
+
+// slow cooker flag
+const sc = { s: { title: "Slow-cooker tagine", time: "15 min", steps: [] }, q: { title: "Skillet", time: "25 min", steps: ["Fry."] } };
+const scPlan = [{ date: "2026-12-15", dinner: "s" }, { date: "2026-12-16", dinner: "s" }, { date: "2026-12-17", dinner: "q" }];
+assert.equal(needsSlowCooker(sc.s), true);
+assert.equal(needsSlowCooker(sc.q), false);
+assert.equal(slowCookerDay(scPlan, sc, scPlan[0]), true);
+assert.equal(slowCookerDay(scPlan, sc, scPlan[1]), false); // leftovers night
+assert.equal(slowCookerDay(scPlan, sc, scPlan[2]), false);
+console.log("slow cooker tests passed");

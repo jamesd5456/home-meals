@@ -15,10 +15,12 @@ import {
   groupPrep,
   isDoubleTap,
   matchesSearch,
+  needsSlowCooker,
   nightRunStatus,
   parseQty,
   sectionForAisle,
   shiftAdvice,
+  slowCookerDay,
   summariseSpend,
 } from "./logic.js";
 
@@ -597,6 +599,10 @@ function recipeLink(id, short) {
   return h("a", { href: `#/recipe/${id}` }, short ? r.short || r.title : r.title);
 }
 
+function slowBadge(show) {
+  return show ? h("strong", { class: "slowcooker" }, "SLOW COOKER") : null;
+}
+
 /* ---------- weather (Sydney forecast, Open-Meteo; hot above 27 C, cold below 15 C) ---------- */
 
 const FORECAST_URL =
@@ -655,7 +661,7 @@ function dayCard(day) {
     { class: "card" },
     h("h3", null, fmtDate(day.date), " ", shiftChip(day.date), " ", weatherChip(day.date)),
     day.breakfast ? h("p", null, h("span", { class: "label" }, "Baby breakfast"), recipeLink(day.breakfast)) : null,
-    day.dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner)) : null,
+    day.dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner), " ", slowBadge(slowCookerDay(state.plan, state.byId, day))) : null,
     chips(dayAllergens(day)),
     weatherNote(day.date),
     day.note ? h("p", { class: "note" }, day.note) : null
@@ -720,7 +726,7 @@ function tonightCard(day) {
     advice ? h("p", { class: "advice" }, advice) : null,
     day.jamesMeal ? h("p", null, h("span", { class: "label" }, "Your meal"), day.jamesMeal) : null,
     breakfast ? h("p", null, h("span", { class: "label" }, "Baby breakfast"), recipeLink(day.breakfast)) : null,
-    dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner)) : null,
+    dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner), " ", slowBadge(slowCookerDay(state.plan, state.byId, day))) : null,
     dinner ? h("p", { class: "note" }, `${dinner.time} | ${dinner.serves}`) : null,
     dinner && dinner.baby ? h("div", { class: "baby" }, h("strong", null, "Baby version: "), dinner.baby) : null,
     chips(dayAllergens(day)),
@@ -737,7 +743,7 @@ function tomorrowCard(day) {
     { class: "card" },
     h("h3", null, "Tomorrow: ", fmtDate(day.date), " ", shiftChip(day.date), " ", weatherChip(day.date)),
     day.breakfast ? h("p", null, h("span", { class: "label" }, "Baby breakfast"), recipeLink(day.breakfast)) : null,
-    day.dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner)) : null,
+    day.dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner), " ", slowBadge(slowCookerDay(state.plan, state.byId, day))) : null,
     weatherNote(day.date),
     prepList(setup)
   );
@@ -803,7 +809,7 @@ function viewCalendar() {
             ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Baby"), recipeLink(p.breakfast, true))
             : null,
           p && p.dinner
-            ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Dinner"), recipeLink(p.dinner, true))
+            ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Dinner"), recipeLink(p.dinner, true), " ", slowBadge(slowCookerDay(state.plan, state.byId, p)))
             : null
         )
       );
@@ -851,7 +857,7 @@ function recipeCard(r) {
   return h(
     "article",
     { class: "card" },
-    h("h3", null, h("a", { href: `#/recipe/${r.id}` }, r.title)),
+    h("h3", null, h("a", { href: `#/recipe/${r.id}` }, r.title), " ", slowBadge(needsSlowCooker(r))),
     h("p", { class: "note" }, `${r.cuisine} | ${r.time}`),
     chips(r.allergens)
   );
@@ -916,7 +922,7 @@ function viewRecipe(id) {
     "section",
     null,
     h("p", null, h("a", { href: "#/recipes" }, "< All recipes")),
-    h("h2", null, r.title),
+    h("h2", null, r.title, " ", slowBadge(needsSlowCooker(r))),
     h("p", { class: "note" }, `${r.cuisine} | ${r.time} | ${r.serves}`),
     chips(r.allergens),
     r.iron ? h("p", { class: "note" }, "Iron: " + r.iron) : null,

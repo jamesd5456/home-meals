@@ -323,3 +323,16 @@ export function matchesSearch(text, query) {
   const haystack = String(text || "").toLowerCase();
   return terms.every((w) => haystack.includes(w));
 }
+
+// True if cooking this recipe uses the slow cooker (worked out from its title, time and method).
+export function needsSlowCooker(recipe) {
+  if (!recipe) return false;
+  return /slow[- ]?cook/i.test([recipe.title, recipe.time, ...(recipe.steps || [])].join(" "));
+}
+
+// Whether a planned day needs the slow cooker put on. A second night of the same dinner is leftovers, so no.
+export function slowCookerDay(plan, byId, day) {
+  if (!day || !day.dinner || !needsSlowCooker(byId[day.dinner])) return false;
+  const before = addDaysISO(day.date, -1);
+  return !plan.some((d) => d.date === before && d.dinner === day.dinner);
+}
