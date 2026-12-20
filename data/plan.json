@@ -1,5 +1,5 @@
 {
-  "note": "Plan runs to Sun 20 Dec. Each week is added once it is approved.",
+  "note": "Plan runs to Sun 27 Dec. Each week is added once it is approved.",
   "days": [
     {
       "date": "2026-11-18",
@@ -374,7 +374,101 @@
       "date": "2026-12-20",
       "breakfast": "corn-spinach-cheese-fritters",
       "dinner": "chickpea-sweet-potato-burgers-slaw",
-      "note": "Burgers and chips on one tray. Shop for Christmas week."
+      "note": "Burgers and chips on one tray. Shop for Christmas week.",
+      "prep": [
+        {
+          "when": "evening",
+          "text": "Make tomorrow's overnight oats."
+        },
+        {
+          "when": "evening",
+          "text": "Freeze the salmon and the prawns straight away."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "note": "Meatballs and roast veg, about 45 minutes.",
+      "breakfast": "berry-peanut-almond-oats-infant-cereal",
+      "dinner": "greek-beef-meatballs-tomato-roast-veg",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Thaw the beef mince in the fridge if frozen."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Slow cooker pulled pork tacos. Extra portions go in the freezer.",
+      "breakfast": "egg-spinach-goats-cheese-avocado-toast",
+      "dinner": "slow-cooker-pulled-pork-tacos-freezer-portions",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Start the slow cooker by 09:30 (6 to 7 hours on low or 4 to 5 on high)."
+        },
+        {
+          "when": "after-dinner",
+          "text": "Set aside 1.5 serves of pork in two containers (one full portion, one half), cool, refrigerate within 2 hours, then freeze."
+        },
+        {
+          "when": "evening",
+          "text": "Move 40 g of prawns from the freezer to the fridge for tomorrow's breakfast."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "note": "No dinner planned.",
+      "breakfast": "garlic-lime-prawn-goats-cheese-avocado-toast"
+    },
+    {
+      "date": "2026-12-24",
+      "note": "No dinner planned.",
+      "breakfast": "salmon-edamame-tahini-goats-cheese-toast"
+    },
+    {
+      "date": "2026-12-25",
+      "note": "No food planned.",
+      "prep": [
+        {
+          "when": "evening",
+          "text": "Move the full frozen pork portion from the freezer to the fridge."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "note": "Slow cooker Tuscan chicken orzo. Cook the full amount: a portion is packed for tomorrow.",
+      "breakfast": "banana-oat-egg-pancakes-peanut-almond",
+      "dinner": "slow-cooker-tuscan-chicken-spinach-orzo",
+      "jamesMeal": "Packed pulled pork (from the freezer, thawed in the fridge), 3 tortillas and a small slaw, all separate.",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Pack the pork, 3 tortillas and a small slaw (75 g cabbage, 2 tbsp yoghurt, squeeze of lime) separately."
+        },
+        {
+          "when": "midday",
+          "text": "Start the slow cooker after lunch (4 hours on high, then the orzo for 30 minutes)."
+        },
+        {
+          "when": "after-dinner",
+          "text": "Pack tomorrow's orzo portion and refrigerate within 2 hours."
+        },
+        {
+          "when": "evening",
+          "text": "Move the salmon from the freezer to the fridge, and 40 g of prawns for tomorrow's breakfast."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Salmon rice bowl, about 25 minutes.",
+      "breakfast": "prawn-spinach-omelette-strips",
+      "dinner": "ginger-lime-salmon-rice-bowl-edamame",
+      "jamesMeal": "Packed Tuscan chicken orzo (add a splash of stock when reheating)."
     }
   ]
 }

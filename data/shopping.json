@@ -2,9 +2,9 @@
   {
     "id": "shop",
     "title": "Shopping list",
-    "covers": "Mon 14 to Sun 20 Dec",
-    "shops": "Sun 13 Dec (Mon 14 to Sun 20)",
-    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Meals are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $120 to $160 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the salmon and mince on Sunday.",
+    "covers": "Mon 21 to Sun 27 Dec",
+    "shops": "Sun 20 Dec (Mon 21 to Sun 27)",
+    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Dinners are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $100 to $150 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the salmon and prawns on Sunday.",
     "items": [
       {
         "id": "w1-capsicum",
@@ -1370,6 +1370,261 @@
       {
         "id": "d1420-52",
         "text": "Shelled edamame*, 1.5 cup (Wed breakfast, Sat salmon tray)",
+        "section": "frozen"
+      },
+      {
+        "id": "d2127-01",
+        "text": "Brown onion*, 2 (Tue pulled pork, Sat orzo)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-02",
+        "text": "Garlic*, 12 cloves (Mon 4, Tue 2, Sat 4, Sun 1, Wed breakfast 1)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-03",
+        "text": "Fresh ginger, 10 g (Sun salmon bowl)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-04",
+        "text": "Lemons, 2 (Mon meatballs, Sat orzo)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-05",
+        "text": "Limes, 3 (Tue slaw and Sat slaw 1.5, Sun bowl 1, breakfast squeezes 0.5)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-06",
+        "text": "Red cabbage, 175 g (Tue slaw 100 g, Sat packed slaw 75 g)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-07",
+        "text": "Avocados*, 3 (Tue tacos, Sun bowl, breakfasts Tue, Wed, Thu, Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-08",
+        "text": "Banana*, 1 (Sat breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-09",
+        "text": "Lebanese cucumber, 1 (Sun bowl; use half)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-10",
+        "text": "Carrots*, 2 (Mon roast veg, Sun bowl)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-11",
+        "text": "Broccoli, 300 g (Mon roast veg)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-12",
+        "text": "Potatoes*, 300 g (Mon wedges)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-13",
+        "text": "Zucchini, 2 (Mon meatballs, Sat orzo)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-14",
+        "text": "Cherry tomatoes, 250 g (Sat orzo)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-15",
+        "text": "Baby spinach*, 190 g (Sat orzo 150 g, breakfasts Tue and Sun 20 g each)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-16",
+        "text": "Flat-leaf parsley, 20 g (Mon meatballs, Sat orzo)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2127-17",
+        "text": "Sourdough*, 4 slices (breakfasts Tue, Wed, Thu, Sun; buy the smallest loaf)",
+        "section": "bakery"
+      },
+      {
+        "id": "d2127-18",
+        "text": "Small flour tortillas, 7 (Tue tacos 4, Sat packed portion 3)",
+        "section": "aisle-2"
+      },
+      {
+        "id": "d2127-19",
+        "text": "Eggs*, 4 (Mon meatballs, breakfasts Tue, Sat, Sun)",
+        "section": "deli"
+      },
+      {
+        "id": "d2127-20",
+        "text": "Boneless pork shoulder, 875 g (Tue pulled pork; buy about 900 g)",
+        "section": "meat"
+      },
+      {
+        "id": "d2127-21",
+        "text": "Beef mince, 500 g (Mon meatballs)",
+        "section": "meat"
+      },
+      {
+        "id": "d2127-22",
+        "text": "Chicken thigh fillets, 600 g (Sat orzo)",
+        "section": "meat"
+      },
+      {
+        "id": "d2127-23",
+        "text": "Skinless salmon fillet, 1 (about 170 g, Sun bowl; freeze on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d2127-24",
+        "text": "Raw peeled prawns, 80 g (breakfasts Wed and Sun; buy the smallest frozen pack and freeze the rest)",
+        "section": "meat"
+      },
+      {
+        "id": "d2127-25",
+        "text": "Greek yoghurt*, 2.6 cup (dinners and breakfasts; buy the smallest tub that covers it)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2127-26",
+        "text": "Spreadable goat's cheese, 3 tsp (breakfasts Tue, Wed, Thu; buy the smallest tub, check the label for low salt)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2127-27",
+        "text": "Parmesan, 0.25 cup grated (Sat orzo, adults only; buy the smallest pack)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2127-28",
+        "text": "Smooth peanut butter*, 2 tsp (breakfasts Mon and Sat)",
+        "section": "aisle-3"
+      },
+      {
+        "id": "d2127-29",
+        "text": "Rolled oats*, 0.9 cup (Mon and Sat breakfasts, Mon meatballs)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d2127-30",
+        "text": "Weet-Bix*, 2 (breakfasts Mon and Sat)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d2127-31",
+        "text": "No-salt-added stock*, 4.6 cup (Mon sauce 0.5, Tue pork 0.6, Sat orzo 3.5)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2127-32",
+        "text": "Tomato paste, 2 tbsp (Mon sauce, Sat orzo; buy the smallest)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2127-33",
+        "text": "Dried orzo, 190 g (Sat orzo)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2127-34",
+        "text": "Basmati rice*, 0.33 cup (Sun bowl)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2127-35",
+        "text": "Tahini*, 2 tsp (Thu breakfast, Sun bowl)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2127-36",
+        "text": "Canned crushed tomatoes*, 1 can (400 g, Mon sauce)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2127-37",
+        "text": "Canned red salmon, 1 can (105 g, Thu breakfast)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2127-38",
+        "text": "Low-salt soy sauce*, 1 tsp (Sun bowl, adult only)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2127-39",
+        "text": "Cooking oil*, 2.5 tbsp (Mon dinner, breakfasts Tue, Wed, Sat, Sun)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2127-40",
+        "text": "Almond meal*, 2 tsp (breakfasts Mon and Sat)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-41",
+        "text": "Ground cumin*, 1.75 tsp (Tue pulled pork)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-42",
+        "text": "Smoked paprika*, 0.9 tsp (Tue pulled pork)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-43",
+        "text": "Ground coriander*, 0.9 tsp (Tue pulled pork)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-44",
+        "text": "Ground cinnamon*, 0.5 tsp (Mon meatballs)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-45",
+        "text": "Dried oregano, 2 tsp (Mon meatballs, Sat orzo; new spice)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-46",
+        "text": "Dried thyme, 1 tsp (Sat orzo; new spice)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-47",
+        "text": "Black pepper* (Mon, Tue, Sat, Sun; to taste)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2127-48",
+        "text": "Iron-fortified infant cereal*, 5 tbsp (breakfasts Mon, Tue, Wed, Thu, Sat)",
+        "section": "baby"
+      },
+      {
+        "id": "d2127-49",
+        "text": "Corn kernels*, 1 cup (Tue tacos)",
+        "section": "frozen"
+      },
+      {
+        "id": "d2127-50",
+        "text": "Shelled edamame*, 0.75 cup (Thu breakfast, Sun bowl)",
+        "section": "frozen"
+      },
+      {
+        "id": "d2127-51",
+        "text": "Berries*, 2 tbsp (Mon breakfast)",
         "section": "frozen"
       }
     ]

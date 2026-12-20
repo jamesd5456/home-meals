@@ -1961,5 +1961,339 @@
     "baby": "Small soft fritters, dip and toast fingers.",
     "notes": "",
     "short": "Corn fritters"
+  },
+  {
+    "id": "greek-beef-meatballs-tomato-roast-veg",
+    "title": "Greek-style beef meatballs in tomato sauce with roast veg and lemon yoghurt",
+    "type": "dinner",
+    "cuisine": "Greek-style",
+    "time": "45 min",
+    "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "egg",
+      "dairy"
+    ],
+    "iron": "Beef mince and egg are the iron sources; tomato, broccoli and lemon add vitamin C.",
+    "ingredients": [
+      "500 g beef mince",
+      "1 egg",
+      "0.33 cup rolled oats",
+      "1 zucchini (150 g)",
+      "1 tsp dried oregano",
+      "0.5 tsp ground cinnamon",
+      "1 lemon",
+      "4 garlic cloves",
+      "2 tbsp flat-leaf parsley",
+      "400 g can crushed tomatoes",
+      "1 tbsp tomato paste",
+      "0.5 cup no-salt-added stock",
+      "300 g potatoes",
+      "300 g broccoli",
+      "1 carrot",
+      "1 tbsp oil",
+      "0.33 cup Greek yoghurt",
+      "black pepper"
+    ],
+    "steps": [
+      "Cut the potatoes into wedges, toss with 2 tsp of the oil and air fry at 200 C for 10 minutes.",
+      "Grate the zucchini and squeeze out the water. Mix with the mince, egg, oats, oregano, cinnamon, the zest of the lemon, 2 crushed garlic cloves, half the parsley and black pepper. Shape into about 16 small balls and air fry at 190 C for 10 to 12 minutes until cooked through with no pink.",
+      "Soften 2 crushed garlic cloves in 1 tsp of the oil for 30 seconds. Add the tomatoes, tomato paste, stock and a pinch of oregano and simmer for 8 minutes.",
+      "Cut the broccoli into florets and slice the carrot. Add both to the potatoes for the last 8 minutes.",
+      "Stir the yoghurt with the juice of half the lemon, a little zest and the rest of the parsley. Toss the meatballs in the sauce and serve with the roast veg and the lemon yoghurt."
+    ],
+    "baby": "Meatballs squashed, soft broccoli, carrot and potato, a little sauce and lemon yoghurt. No salt, no chilli.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. The potatoes, broccoli and carrot are roasted for eating fresh, not for reheating.",
+    "short": "Greek meatballs",
+    "temp": "either"
+  },
+  {
+    "id": "slow-cooker-pulled-pork-tacos-freezer-portions",
+    "title": "Slow cooker pulled pork soft tacos with slaw (extra portions for the freezer)",
+    "type": "dinner",
+    "cuisine": "Mexican-inspired",
+    "time": "15 min prep, 6 to 7 h low or 4 to 5 h high",
+    "serves": "3.5 adult serves: 2 tonight (plus a couple of spoonfuls for the baby), 1 packed portion and a half portion for the freezer",
+    "allergens": [
+      "wheat",
+      "dairy"
+    ],
+    "iron": "Pork shoulder is a good iron and zinc source. Lime and avocado add vitamin C and healthy fats.",
+    "ingredients": [
+      "875 g boneless pork shoulder",
+      "1 brown onion",
+      "2 garlic cloves",
+      "1.75 tsp ground cumin",
+      "0.9 tsp smoked paprika",
+      "0.9 tsp ground coriander",
+      "0.6 cup no-salt-added stock",
+      "7 small flour tortillas (4 tonight, 3 for the packed portion)",
+      "175 g red cabbage (100 g tonight, 75 g for the packed portion)",
+      "0.6 cup Greek yoghurt",
+      "1.5 limes",
+      "1 avocado",
+      "1 cup frozen corn",
+      "black pepper"
+    ],
+    "steps": [
+      "By 09:30: slice the onion and crush the garlic. Rub the pork with the cumin, paprika, coriander and black pepper and put it in the slow cooker with the onion, garlic and stock.",
+      "Cook for 6 to 7 hours on low or 4 to 5 hours on high, until the pork shreds easily. Shred it in its juices.",
+      "Set aside 1.5 serves (about 3/7 of the pork, with some juices): one full portion in one container and a half portion in another. Cool, refrigerate within 2 hours, then freeze.",
+      "Shred 100 g of the cabbage and stir it through 0.5 cup of the yoghurt with the juice of 1 lime. Heat the corn, mash the avocado and warm 4 tortillas.",
+      "Serve as tacos, or as bowls with the tortillas on the side.",
+      "Friday night: move the full frozen portion to the fridge. Saturday morning: make a small slaw (75 g cabbage, 2 tbsp yoghurt, a squeeze of the other half lime), and pack the pork, slaw and 3 tortillas separately. Reheat the pork once, until steaming hot all the way through."
+    ],
+    "baby": "Shredded soft pork, avocado and corn off the cob, tortilla in strips to scoop, and slaw cut very fine. No salt, no chilli.",
+    "notes": "Start the slow cooker after breakfast. Scaled up from the 6 Dec recipe (500 g pork for 2 serves) to 3.5 serves: 2 tonight, 1 packed portion and a half portion for the freezer. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
+    "short": "Pulled pork tacos (extra)",
+    "temp": "hot"
+  },
+  {
+    "id": "slow-cooker-tuscan-chicken-spinach-orzo",
+    "title": "Slow cooker Tuscan chicken and spinach orzo",
+    "type": "dinner",
+    "cuisine": "Italian",
+    "time": "20 min prep, 4 h high or 6 h low, plus 30 min for the orzo",
+    "serves": "2 adult serves (tonight, and a packed portion tomorrow), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "wheat",
+      "dairy"
+    ],
+    "iron": "Chicken thigh is the iron source; tomato, zucchini and lemon add vitamin C; spinach adds a little more iron.",
+    "ingredients": [
+      "600 g chicken thigh fillets",
+      "1 brown onion",
+      "4 garlic cloves",
+      "1 tbsp tomato paste",
+      "250 g cherry tomatoes",
+      "1 zucchini",
+      "1 tsp dried oregano",
+      "1 tsp dried thyme",
+      "3.5 cups no-salt-added stock",
+      "190 g dried orzo",
+      "150 g baby spinach",
+      "0.5 cup Greek yoghurt",
+      "1 lemon",
+      "2 tbsp flat-leaf parsley",
+      "0.25 cup grated parmesan (adults only)",
+      "black pepper"
+    ],
+    "steps": [
+      "After lunch: slice the onion, crush the garlic, cut the chicken into large chunks, halve the tomatoes and grate the zucchini. Put them in the slow cooker with the tomato paste, oregano, thyme, black pepper and 2 cups of the stock. Cook for 4 hours on high or 6 hours on low.",
+      "Shred or break up the chicken. Stir in the orzo and the other 1.5 cups of stock, cook on high for 30 minutes, stirring once, until the orzo is tender.",
+      "Turn the cooker off. Stir in the spinach, yoghurt, the juice of the lemon and the chopped parsley.",
+      "Take the baby's portion out, then add the parmesan to the adults' bowls.",
+      "Pack a portion for the next day and refrigerate within 2 hours. Loosen with a splash of stock and reheat once, until steaming hot all the way through."
+    ],
+    "baby": "Chicken shredded small, orzo as it is, soft tomato and zucchini, spinach stirred in. No salt, no parmesan, no chilli.",
+    "notes": "Serves 2 adults tonight plus a packed portion for tomorrow, so cook the full amount. The orzo thickens overnight. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
+    "short": "Tuscan chicken orzo",
+    "temp": "hot"
+  },
+  {
+    "id": "ginger-lime-salmon-rice-bowl-edamame",
+    "title": "Air fryer ginger-lime salmon rice bowl with cucumber, avocado and edamame",
+    "type": "dinner",
+    "cuisine": "Asian-inspired",
+    "time": "25 min",
+    "serves": "1 adult (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "fish",
+      "soy",
+      "sesame",
+      "dairy"
+    ],
+    "iron": "Salmon and edamame add iron; lime and carrot add vitamin C.",
+    "ingredients": [
+      "1 skinless salmon fillet (about 170 g)",
+      "10 g fresh ginger",
+      "1 garlic clove",
+      "1 lime",
+      "0.33 cup basmati rice",
+      "0.5 Lebanese cucumber",
+      "0.5 avocado",
+      "0.5 cup frozen shelled edamame",
+      "1 carrot",
+      "2 tbsp Greek yoghurt",
+      "1 tsp tahini",
+      "1 tsp low-salt soy sauce (adult bowl only)",
+      "black pepper"
+    ],
+    "steps": [
+      "Thaw the salmon in the fridge overnight. Grate the ginger, crush the garlic, mix with the juice of half the lime and brush over the salmon. Cook the rice (0.33 cup rice, 0.66 cup water, about 12 minutes). Thaw the edamame.",
+      "Air fry the salmon at 190 C for 8 to 10 minutes until it flakes.",
+      "Whisk the yoghurt, tahini, the juice of the other half lime and black pepper, with a splash of water to loosen. Slice the cucumber and avocado and grate the carrot.",
+      "Build the bowl with rice, salmon, cucumber, avocado, edamame, carrot and dressing. Take the baby's portion out, then add the soy sauce to the adult bowl."
+    ],
+    "baby": "Salmon flaked with bones checked, rice clumps, avocado, squashed edamame, soft carrot and dressing on the side. No soy sauce, no salt, no chilli.",
+    "notes": "One generous adult serve plus the baby. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
+    "short": "Salmon rice bowl",
+    "temp": "either"
+  },
+  {
+    "id": "berry-peanut-almond-oats-infant-cereal",
+    "title": "Berry, peanut and almond overnight oats with infant cereal",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min, made the night before",
+    "serves": "1 baby serve",
+    "allergens": [
+      "peanut",
+      "tree-nut",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Infant cereal and Weet-Bix are iron-fortified; berries add vitamin C.",
+    "ingredients": [
+      "0.33 cup rolled oats",
+      "1 Weet-Bix",
+      "0.33 cup Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal",
+      "1 tsp smooth peanut butter",
+      "1 tsp almond meal",
+      "2 tbsp frozen berries"
+    ],
+    "steps": [
+      "Thaw and mash the berries and crush the Weet-Bix.",
+      "Mix everything, loosen with breast milk and leave in the fridge overnight."
+    ],
+    "baby": "Soft and thick enough to scoop.",
+    "notes": "The loved overnight oats with a spoon of infant cereal added for iron.",
+    "short": "Berry overnight oats + cereal"
+  },
+  {
+    "id": "egg-spinach-goats-cheese-avocado-toast",
+    "title": "Egg and spinach strips with goat's cheese and avocado toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg and infant cereal add iron; avocado adds healthy fats.",
+    "ingredients": [
+      "1 egg",
+      "20 g baby spinach",
+      "1 tsp oil",
+      "1 slice sourdough",
+      "1 tsp spreadable goat's cheese",
+      "0.25 avocado",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Beat the egg with the finely chopped spinach and cook in the oil until set through. Cut into strips.",
+      "Toast the sourdough, scrape a thin layer of goat's cheese over it, top with the mashed avocado and cut into fingers.",
+      "Stir the cereal through the yoghurt."
+    ],
+    "baby": "Egg strips and toast fingers, cereal yoghurt on the side.",
+    "notes": "Check the goat's cheese label for the lowest-salt spreadable one and use a thin scrape only.",
+    "short": "Egg strips + goat's cheese toast"
+  },
+  {
+    "id": "garlic-lime-prawn-goats-cheese-avocado-toast",
+    "title": "Garlic-lime prawn, goat's cheese and avocado toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "shellfish",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Prawns and infant cereal add iron; lime adds vitamin C.",
+    "ingredients": [
+      "3 raw peeled prawns (about 40 g)",
+      "1 garlic clove",
+      "1 tsp oil",
+      "0.25 lime",
+      "1 slice sourdough",
+      "1 tsp spreadable goat's cheese",
+      "0.25 avocado",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Thaw the prawns in the fridge overnight and mince them finely.",
+      "Cook the prawns in the oil with a little crushed garlic until cooked through, then add a squeeze of lime.",
+      "Toast the sourdough, scrape a thin layer of goat's cheese over it and top with the mashed avocado and the prawns. Cut into fingers.",
+      "Stir the cereal through the yoghurt."
+    ],
+    "baby": "Prawn finely minced and cooked through, on toast fingers, cereal yoghurt on the side.",
+    "notes": "Check the goat's cheese label for the lowest-salt spreadable one and use a thin scrape only.",
+    "short": "Prawn + goat's cheese toast"
+  },
+  {
+    "id": "salmon-edamame-tahini-goats-cheese-toast",
+    "title": "Salmon, edamame and avocado smash with tahini and goat's cheese on toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "fish",
+      "soy",
+      "sesame",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Salmon, edamame and infant cereal add iron; lime adds vitamin C.",
+    "ingredients": [
+      "105 g can red salmon",
+      "0.25 cup frozen shelled edamame",
+      "0.25 avocado",
+      "0.25 lime",
+      "1 tsp tahini",
+      "1 slice sourdough",
+      "1 tsp spreadable goat's cheese",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Thaw the edamame. Drain the salmon and check for bones. Mash the salmon, edamame and avocado with a squeeze of lime.",
+      "Thin the tahini with a little water. Toast the sourdough, scrape a thin layer of goat's cheese over it, top with the smash and drizzle with the tahini. Cut into fingers.",
+      "Stir the cereal through the yoghurt."
+    ],
+    "baby": "Smash on toast fingers, cereal yoghurt on the side.",
+    "notes": "Check the goat's cheese label for the lowest-salt spreadable one and use a thin scrape only.",
+    "short": "Salmon edamame smash toast"
+  },
+  {
+    "id": "banana-oat-egg-pancakes-peanut-almond",
+    "title": "Banana, oat and egg pancakes with peanut butter and almond meal",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "peanut",
+      "tree-nut",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg, Weet-Bix and infant cereal add iron.",
+    "ingredients": [
+      "1 banana",
+      "1 egg",
+      "0.25 cup rolled oats",
+      "1 Weet-Bix",
+      "1 tsp smooth peanut butter",
+      "1 tsp almond meal",
+      "1 tsp oil",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      "Mash the banana and crush the Weet-Bix. Mix with the egg, oats, peanut butter and almond meal.",
+      "Cook small pancakes in the oil until set through.",
+      "Stir the cereal through the yoghurt."
+    ],
+    "baby": "Soft pancake strips, cereal yoghurt on the side.",
+    "notes": "",
+    "short": "Banana oat egg pancakes"
   }
 ]
