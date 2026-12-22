@@ -159,6 +159,7 @@ label.inline { display: flex; align-items: center; gap: 8px; margin: 0; }
 .banner.warn span { color: #6b4a08; }
 
 /* before-bed jobs: the loudest thing on the page after tonight's dinner, until they're ticked */
+.bedtime:not(.all-done) { color-scheme: light; }
 .bedtime { background: #ffd36e; color: #2b1d00; }
 .bedtime.all-done { background: var(--card); color: var(--muted); }
 .job { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
