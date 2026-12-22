@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import {
   addDaysISO, diffDays, fortnightFor, summariseSpend, nightRuns, nightRunStatus,
   freezerSummary, ageDays, shiftAdvice, groupPrep,
   classifyNight, parseForecast, suggestSwap,
   parseQty, currentListIndex, classifyExtra, sectionForAisle, buildGroups, isDoubleTap, compareTicked,
   mondayOfISO, firstCalendarMonday, matchesSearch, needsSlowCooker, slowCookerDay,
+  clockBefore, cookSettings, fmtMins, startTimes, stepsFor, bedtimeJobs, nightBefore,
 } from "../js/logic.js";
 
 // dates
@@ -206,3 +208,61 @@ assert.equal(slowCookerDay(scPlan, sc, scPlan[0]), true);
 assert.equal(slowCookerDay(scPlan, sc, scPlan[1]), false); // leftovers night
 assert.equal(slowCookerDay(scPlan, sc, scPlan[2]), false);
 console.log("slow cooker tests passed");
+
+// prep jobs: midday shows in order, and an unknown time of day is never dropped
+assert.deepEqual(groupPrep([{ when: "evening", text: "a" }, { when: "midday", text: "b" }, { when: "teatime", text: "c" }]).map((g) => g.items[0].text), ["b", "a", "c"]);
+
+// recipe step times
+const timed = { title: "Slow cooker stew", steps: [
+  { at: { low: 440, high: 305 }, title: "Switch it on", on: true, text: { low: "LOW", high: "HIGH" } },
+  { at: 0, title: "Serve", text: "Eat." }, { when: "After dinner", title: "Pack", text: "Pack." },
+] };
+assert.equal(clockBefore("18:00", 290), "1:10 pm");
+assert.equal(clockBefore("18:00", 0), "6:00 pm");
+assert.equal(clockBefore("00:10", 20), "11:50 pm"); // wraps past midnight
+assert.equal(clockBefore("12:30", 0), "12:30 pm");
+assert.deepEqual(cookSettings(timed), ["low", "high"]);
+assert.equal(stepsFor(timed, "high")[0].text, "HIGH");
+assert.deepEqual(startTimes(timed, "18:00"), [{ setting: "low", time: "10:40 am" }, { setting: "high", time: "12:55 pm" }]);
+assert.deepEqual(startTimes({ steps: ["Old card."] }, "18:00"), []); // plain cards have no times
+assert.deepEqual(stepsFor({ steps: ["Old card."] })[0], { text: "Old card." });
+assert.equal(needsSlowCooker(timed), true);
+assert.equal(fmtMins(90), "1 h 30 min");
+
+// recipe data: timed steps have a title and text, and run in order from first to serve
+for (const r of JSON.parse(readFileSync(new URL("../data/recipes.json", import.meta.url)))) {
+  for (const setting of cookSettings(r).length ? cookSettings(r) : [null]) {
+    const steps = stepsFor(r, setting).filter((s) => s.title);
+    for (const s of steps) assert.ok(s.text && (s.when || typeof s.at === "number"), `${r.id}: ${s.title}`);
+    const at = steps.filter((s) => typeof s.at === "number").map((s) => s.at);
+    assert.deepEqual(at, [...at].sort((a, b) => b - a), `${r.id}: steps out of order`);
+    if (at.length) assert.equal(at[at.length - 1], 0, `${r.id}: last timed step is serving`);
+  }
+}
+console.log("recipe step tests passed");
+
+// night-before jobs: the plan's own, plus anything tomorrow's recipes need that the plan left out
+const nbRecipes = {
+  oats: { time: "5 min", steps: [{ when: "The night before", title: "Mix the oats", text: "Mix." }] },
+  prawn: { time: "10 min", steps: [{ when: "The night before", title: "Thaw the prawns", text: "Move." }] },
+  old: { time: "5 min, made the night before", steps: ["Mix."] },
+  quick: { time: "5 min", steps: ["Toast."] },
+};
+const nbPlan = [
+  { date: "2026-12-20", dinner: "quick", prep: [{ when: "evening", text: "Make tomorrow's overnight oats." }, { when: "evening", text: "Freeze the prawns." }] },
+  { date: "2026-12-21", breakfast: "oats", dinner: "prawn" },
+  { date: "2026-12-22", breakfast: "old", dinner: "prawn" },
+  { date: "2026-12-23", breakfast: "quick" },
+];
+const texts = (iso) => bedtimeJobs(nbPlan, nbRecipes, iso).map((j) => [j.text, j.recipe]);
+assert.deepEqual(texts("2026-12-20"), [
+  ["Make tomorrow's overnight oats.", "oats"], // listed once, linked to its recipe
+  ["Freeze the prawns.", undefined], // freezing isn't thawing
+  ["Thaw the prawns for tomorrow's dinner.", "prawn"],
+]);
+assert.deepEqual(texts("2026-12-21"), [["Make it for tomorrow's breakfast.", "old"]]); // no thaw for a leftovers night
+assert.deepEqual(texts("2026-12-22"), []);
+assert.equal(new Set(bedtimeJobs(nbPlan, nbRecipes, "2026-12-20").map((j) => j.key)).size, 3);
+assert.deepEqual(nightBefore(nbRecipes.prawn), { kind: "thaw", title: "Thaw the prawns" });
+assert.equal(nightBefore(nbRecipes.quick), null);
+console.log("night-before tests passed");

@@ -406,7 +406,7 @@
       "prep": [
         {
           "when": "morning",
-          "text": "Start the slow cooker by 09:30 (6 to 7 hours on low or 4 to 5 on high)."
+          "text": "Load the slow cooker. The time to switch it on is above, for low or high."
         },
         {
           "when": "after-dinner",
@@ -451,7 +451,7 @@
         },
         {
           "when": "midday",
-          "text": "Start the slow cooker after lunch (4 hours on high, then the orzo for 30 minutes)."
+          "text": "Load the slow cooker. The time to switch it on is above, for low or high."
         },
         {
           "when": "after-dinner",

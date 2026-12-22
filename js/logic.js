@@ -126,12 +126,13 @@ export function shiftAdvice(code) {
   }
 }
 
-const PREP_ORDER = ["morning", "day", "evening", "after-dinner", "night-before"];
+const PREP_ORDER = ["morning", "midday", "day", "evening", "after-dinner", "night-before"];
 
 export const PREP_LABELS = {
   morning: "This morning",
+  midday: "Around midday",
   day: "During the day",
-  evening: "This evening",
+  evening: "Before bed",
   "after-dinner": "After dinner",
   "night-before": "Tonight, for tomorrow",
 };
@@ -143,6 +144,9 @@ export function groupPrep(prep) {
     const items = (prep || []).filter((p) => p.when === when);
     if (items.length) groups.push({ when, label: PREP_LABELS[when], items });
   }
+  // A job with a time of day we don't know still has to show, or it gets missed on the day.
+  const rest = (prep || []).filter((p) => !PREP_ORDER.includes(p.when));
+  if (rest.length) groups.push({ when: "other", label: "Also today", items: rest });
   return groups;
 }
 
@@ -327,7 +331,7 @@ export function matchesSearch(text, query) {
 // True if cooking this recipe uses the slow cooker (worked out from its title, time and method).
 export function needsSlowCooker(recipe) {
   if (!recipe) return false;
-  return /slow[- ]?cook/i.test([recipe.title, recipe.time, ...(recipe.steps || [])].join(" "));
+  return /slow[- ]?cook/i.test([recipe.title, recipe.time, ...(recipe.steps || []).map(stepText)].join(" "));
 }
 
 // Whether a planned day needs the slow cooker put on. A second night of the same dinner is leftovers, so no.
@@ -335,4 +339,85 @@ export function slowCookerDay(plan, byId, day) {
   if (!day || !day.dinner || !needsSlowCooker(byId[day.dinner])) return false;
   const before = addDaysISO(day.date, -1);
   return !plan.some((d) => d.date === before && d.dinner === day.dinner);
+}
+
+/* ---------- recipe steps ---------- */
+
+// A step is either a plain string (older cards) or
+//   { at, title, text, mins?, on? }    at = minutes before you eat that the step starts (0 = serve)
+//   { when, title, text, mins? }       when = a label for jobs on another day or after dinner ("The night before")
+// On slow cooker cards `at` and `text` can be { low, high }, so the times match the setting you're using.
+// `on: true` marks the step where the slow cooker is switched on.
+
+export function stepText(step) {
+  if (typeof step === "string") return step;
+  const text = typeof step.text === "object" ? Object.values(step.text).join(" ") : step.text;
+  return `${step.title || ""} ${text || ""}`.trim();
+}
+
+// ["low", "high"] when the card has times for both settings, otherwise [].
+export function cookSettings(recipe) {
+  const step = (recipe.steps || []).find((s) => s.at && typeof s.at === "object");
+  return step ? Object.keys(step.at) : [];
+}
+
+// Steps with the chosen slow cooker setting filled in, all in one shape: { at, when, title, text, mins, on }.
+export function stepsFor(recipe, setting) {
+  const pick = (v) => (v && typeof v === "object" ? v[setting] ?? Object.values(v)[0] : v);
+  return (recipe.steps || []).map((s) => (typeof s === "string" ? { text: s } : { ...s, at: pick(s.at), text: pick(s.text) }));
+}
+
+// Clock time `minutesBefore` minutes ahead of an "HH:MM" meal: ("18:00", 290) is "1:10 pm".
+export function clockBefore(meal, minutesBefore) {
+  const [hh, mm] = meal.split(":").map(Number);
+  const raw = hh * 60 + mm - minutesBefore;
+  const t = ((raw % 1440) + 1440) % 1440;
+  const hour = Math.floor(t / 60);
+  return `${hour % 12 || 12}:${String(t % 60).padStart(2, "0")} ${hour < 12 ? "am" : "pm"}`;
+}
+
+export function fmtMins(mins) {
+  if (mins < 60) return `${mins} min`;
+  const m = mins % 60;
+  return `${Math.floor(mins / 60)} h${m ? ` ${m} min` : ""}`;
+}
+
+// When to get going: [{ setting, time }] for the first step on the day, or for switching the slow cooker on.
+export function startTimes(recipe, meal) {
+  const settings = cookSettings(recipe);
+  return (settings.length ? settings : [null]).flatMap((setting) => {
+    const timed = stepsFor(recipe, setting).filter((s) => typeof s.at === "number");
+    const step = timed.find((s) => s.on) || timed[0];
+    return step ? [{ setting, time: clockBefore(meal, step.at) }] : [];
+  });
+}
+
+/* ---------- jobs for the night before ---------- */
+
+// What a recipe needs done the night before: { kind: "make" | "thaw", title }, or null.
+export function nightBefore(recipe) {
+  if (!recipe) return null;
+  const step = (recipe.steps || []).find((s) => s.when === "The night before");
+  if (step) return { kind: /^thaw/i.test(step.title) ? "thaw" : "make", title: step.title };
+  return /night before/i.test(recipe.time || "") ? { kind: "make", title: "Make it" } : null; // older cards
+}
+
+// Everything to do before bed on `iso`: the plan's own evening jobs, plus anything tomorrow's recipes need
+// that the plan forgot to mention. Returns [{ key, text, recipe? }]; `key` is what its tick is saved under.
+export function bedtimeJobs(plan, byId, iso) {
+  const today = plan.find((d) => d.date === iso) || {};
+  const tomorrow = plan.find((d) => d.date === addDaysISO(iso, 1)) || {};
+  const jobs = [
+    ...(today.prep || []).filter((p) => p.when === "evening"),
+    ...(tomorrow.prep || []).filter((p) => p.when === "night-before"),
+  ].map((p) => ({ text: p.text }));
+  for (const [meal, id] of [["breakfast", tomorrow.breakfast], ["dinner", tomorrow.dinner]]) {
+    const need = nightBefore(byId[id]);
+    if (!need || (meal === "dinner" && today.dinner === id)) continue; // second night of the same dinner is leftovers
+    const food = need.kind === "make" ? "make" : need.title.split(" ").pop().toLowerCase().replace(/s$/, "");
+    const listed = jobs.find((j) => (need.kind === "make" ? /^make\b/i.test(j.text) : /thaw|fridge/i.test(j.text) && j.text.toLowerCase().includes(food)));
+    if (listed) listed.recipe = listed.recipe || id;
+    else jobs.push({ text: `${need.title} for tomorrow's ${meal}.`, recipe: id });
+  }
+  return jobs.map((j) => ({ ...j, key: `${iso}:${j.text.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60)}` }));
 }
