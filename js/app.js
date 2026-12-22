@@ -7,9 +7,12 @@ import {
   parseForecast,
   suggestSwap,
   classifyExtra,
+  clockBefore,
   compareTicked,
+  cookSettings,
   diffDays,
   firstCalendarMonday,
+  fmtMins,
   fortnightFor,
   freezerSummary,
   groupPrep,
@@ -21,8 +24,11 @@ import {
   sectionForAisle,
   shiftAdvice,
   slowCookerDay,
+  startTimes,
+  stepsFor,
   summariseSpend,
 } from "./logic.js";
+import { plateSVG } from "./plate.js";
 
 const app = document.getElementById("app");
 const statusEl = document.getElementById("status");
@@ -55,6 +61,11 @@ const state = {
   spendOffset: 0,
   recipeFilter: { type: "all", q: "" },
   weather: {},
+  syncing: true, // until the login check and first shared load finish
+  pending: {}, // ticks not yet saved to Supabase, keyed like checks
+  dinnerTime: "18:00",
+  cookSetting: "low",
+  planView: "week",
 };
 
 const ALLERGENS = {
@@ -81,6 +92,8 @@ const SHIFTS = {
 
 const LS_PREFIX = "hm:ticks:";
 const LS_AT_PREFIX = "hm:tickat:";
+const LS_PENDING = "hm:pending";
+const LS_DINNER = "hm:dinnertime";
 
 /* ---------- helpers ---------- */
 
@@ -93,7 +106,7 @@ function h(tag, attrs, ...kids) {
     else if (k === "checked" || k === "value" || k === "disabled") el[k] = v;
     else el.setAttribute(k, v === true ? "" : v);
   }
-  for (const kid of kids.flat()) {
+  for (const kid of kids.flat(Infinity)) {
     if (kid == null || kid === false) continue;
     el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
   }
@@ -171,23 +184,69 @@ function loadLocalChecks() {
   } catch (e) {
     /* storage unavailable: ticks just won't persist locally */
   }
+  try {
+    state.pending = JSON.parse(localStorage.getItem(LS_PENDING) || "{}") || {};
+    const t = localStorage.getItem(LS_DINNER);
+    if (/^\d\d:\d\d$/.test(t || "")) state.dinnerTime = t;
+  } catch (e) {
+    state.pending = {};
+  }
+}
+
+/* Ticks made with no signal, or before the login check finishes, wait here and are sent on the next load. */
+
+function savePending() {
+  try {
+    localStorage.setItem(LS_PENDING, JSON.stringify(state.pending));
+  } catch (e) {
+    /* ignore */
+  }
+}
+
+async function pushTick(key) {
+  const p = state.pending[key];
+  if (!p || !state.supabase || !state.user) return null;
+  const { error } = await state.supabase.from("meal_checks").upsert(
+    { list_key: p.list, item_key: p.item, checked: p.val, updated_at: new Date(p.t).toISOString() },
+    { onConflict: "list_key,item_key" }
+  );
+  // Only drop it if it hasn't been ticked again while this was sending.
+  if (!error && state.pending[key] === p) {
+    delete state.pending[key];
+    savePending();
+  }
+  return error;
+}
+
+async function flushPending() {
+  await Promise.all(Object.keys(state.pending).map(pushTick));
 }
 
 async function loadRemoteChecks() {
   if (!state.supabase || !state.user) return;
-  const { data, error } = await state.supabase
-    .from("meal_checks")
-    .select("list_key,item_key,checked,updated_at");
-  if (error) {
-    setStatus("Couldn't load shared ticks: " + error.message);
-    return;
+  await flushPending();
+  // Supabase returns at most 1000 rows a request, so read in pages or older ticks would silently go missing.
+  const PAGE = 1000;
+  for (let from = 0; ; from += PAGE) {
+    const { data, error } = await state.supabase
+      .from("meal_checks")
+      .select("list_key,item_key,checked,updated_at")
+      .order("list_key")
+      .order("item_key")
+      .range(from, from + PAGE - 1);
+    if (error) {
+      setStatus("Couldn't load shared ticks: " + error.message);
+      return;
+    }
+    for (const r of data) applyRemoteTick(r);
+    if (data.length < PAGE) return;
   }
-  for (const r of data) applyRemoteTick(r);
 }
 
 // A tick row from Supabase (initial load or live): its updated_at is when it was last ticked.
 function applyRemoteTick(row) {
   const key = tickKey(row.list_key, row.item_key);
+  if (state.pending[key]) return; // this phone has a newer tick still to send
   state.checks[key] = !!row.checked;
   const t = row.updated_at ? Date.parse(row.updated_at) : 0;
   if (row.checked && t) state.checkedAt[key] = t;
@@ -207,12 +266,11 @@ async function setChecked(list, item, val) {
   } catch (e) {
     /* ignore */
   }
-  if (state.supabase && state.user) {
-    const { error } = await state.supabase.from("meal_checks").upsert(
-      { list_key: list, item_key: item, checked: val, updated_at: new Date(now).toISOString() },
-      { onConflict: "list_key,item_key" }
-    );
-    if (error) setStatus("Couldn't sync that tick: " + error.message);
+  if (state.syncing || state.user) {
+    state.pending[key] = { list, item, val, t: now };
+    savePending();
+    const error = await pushTick(key);
+    if (error) setStatus("Saved on this phone. It will sync when you're back online.");
   }
 }
 
@@ -364,8 +422,12 @@ async function loadRemoteQty() {
     state.buyQtyError = error.message;
     return;
   }
+  const early = qtyBeforeSync.splice(0);
   for (const r of data) state.buyQty[tickKey(r.list_key, r.item_key)] = Number(r.qty);
+  for (const args of early) await setBuyQty(...args);
 }
+
+const qtyBeforeSync = []; // amounts changed before the login check finished
 
 async function setBuyQty(listId, item, planQty, val) {
   const key = tickKey(listId, item.id);
@@ -378,6 +440,7 @@ async function setBuyQty(listId, item, planQty, val) {
   } catch (e) {
     /* ignore */
   }
+  if (state.syncing && !state.user) qtyBeforeSync.push([listId, item, planQty, val]);
   if (state.supabase && state.user && !state.buyQtyError) {
     const q = state.supabase.from("meal_buy_qty");
     const { error } = reset
@@ -564,16 +627,50 @@ async function initSupabase() {
 }
 
 function updateNav() {
-  navAccount.textContent = state.user ? "Account" : "Log in";
+  navAccount.textContent = state.syncing || state.user ? "Account" : "Log in";
 }
 
 /* ---------- shared pieces ---------- */
 
 function chips(list) {
+  if (!list || !list.length) return null;
+  return h("div", { class: "chips" }, list.map((a) => h("span", { class: "chip" }, ALLERGENS[a] || a)));
+}
+
+function plate(id, cls) {
+  const r = state.byId[id];
+  if (!r) return null;
+  const el = h("span", { class: "plate " + (cls || "") });
+  el.innerHTML = plateSVG(r); // built from our own shapes and numbers, with no recipe text in it
+  return el;
+}
+
+function mealRow(label, id, extra) {
+  if (!state.byId[id]) return null;
+  return h(
+    "a",
+    { class: "meal-row", href: `#/recipe/${id}` },
+    plate(id),
+    h("span", { class: "meal-text" }, h("span", { class: "label" }, label), h("span", { class: "meal-name" }, state.byId[id].title), extra || null)
+  );
+}
+
+// "Start at 5:15 pm" or, for the slow cooker, the switch-on time for each setting.
+function startLine(r) {
+  if (r.type !== "dinner") return null;
+  const times = startTimes(r, state.dinnerTime);
+  if (!times.length) return null;
+  const eat = clockBefore(state.dinnerTime, 0);
+  if (times.length === 1)
+    return h("p", { class: "start" }, h("span", { class: "start-time" }, times[0].time), h("span", null, `start cooking, to eat at ${eat}`));
   return h(
     "div",
-    { class: "chips" },
-    (list || []).map((a) => h("span", { class: "chip" }, ALLERGENS[a] || a))
+    { class: "start" },
+    times.map((t, i) => [
+      i ? h("span", null, "or") : null,
+      h("span", { class: "start-pair" }, h("span", { class: "start-time" }, t.time), h("span", null, `on ${t.setting}`)),
+    ]),
+    h("span", { class: "start-note" }, `Switch the slow cooker on by then to eat at ${eat}`)
   );
 }
 
@@ -624,7 +721,7 @@ async function loadWeather() {
   } catch (e) {
     return; // no forecast: keep whatever we have, or show no weather notes
   }
-  if (state.plan.length) route(false);
+  if (state.plan.length && ["today", "plan"].includes(currentPage())) route(false);
 }
 
 function weatherChip(iso) {
@@ -655,13 +752,24 @@ function weatherNote(iso) {
   return note ? h("p", { class: `note wx-note wx-${kind}` }, note) : null;
 }
 
+function dayHeading(day, before) {
+  return h("h3", { class: "day-head" }, before || null, fmtDate(day.date), shiftChip(day.date), weatherChip(day.date));
+}
+
+function dayMeals(day) {
+  const slow = slowCookerDay(state.plan, state.byId, day);
+  return [
+    day.dinner ? mealRow("Dinner", day.dinner, slowBadge(slow)) : null,
+    day.breakfast ? mealRow("Baby breakfast", day.breakfast) : null,
+  ];
+}
+
 function dayCard(day) {
   return h(
     "article",
-    { class: "card" },
-    h("h3", null, fmtDate(day.date), " ", shiftChip(day.date), " ", weatherChip(day.date)),
-    day.breakfast ? h("p", null, h("span", { class: "label" }, "Baby breakfast"), recipeLink(day.breakfast)) : null,
-    day.dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner), " ", slowBadge(slowCookerDay(state.plan, state.byId, day))) : null,
+    { class: "card" + (day.date === localISO() ? " is-today" : "") },
+    dayHeading(day),
+    dayMeals(day),
     chips(dayAllergens(day)),
     weatherNote(day.date),
     day.note ? h("p", { class: "note" }, day.note) : null
@@ -711,41 +819,73 @@ function nightBanner(compact) {
 
 function prepList(groups) {
   return groups.map((g) =>
-    h("div", { class: "prep" }, h("div", { class: "store" }, g.label), h("ul", null, g.items.map((i) => h("li", null, i.text))))
+    h("div", { class: "prep" }, h("h4", null, g.label), h("ul", null, g.items.map((i) => h("li", null, i.text))))
   );
 }
 
-function tonightCard(day) {
-  const dinner = day.dinner ? state.byId[day.dinner] : null;
-  const breakfast = day.breakfast ? state.byId[day.breakfast] : null;
-  const advice = shiftAdvice(state.roster[day.date]);
+function hero(day, heading) {
+  const r = state.byId[day.dinner];
+  const leftovers = r && needsSlowCooker(r) && !slowCookerDay(state.plan, state.byId, day);
   return h(
     "article",
-    { class: "card" },
-    h("h3", null, fmtDate(day.date), " ", shiftChip(day.date), " ", weatherChip(day.date)),
-    advice ? h("p", { class: "advice" }, advice) : null,
-    day.jamesMeal ? h("p", null, h("span", { class: "label" }, "Your meal"), day.jamesMeal) : null,
-    breakfast ? h("p", null, h("span", { class: "label" }, "Baby breakfast"), recipeLink(day.breakfast)) : null,
-    dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner), " ", slowBadge(slowCookerDay(state.plan, state.byId, day))) : null,
-    dinner ? h("p", { class: "note" }, `${dinner.time} | ${dinner.serves}`) : null,
-    dinner && dinner.baby ? h("div", { class: "baby" }, h("strong", null, "Baby version: "), dinner.baby) : null,
-    chips(dayAllergens(day)),
-    prepList(groupPrep(day.prep).filter((g) => g.when !== "night-before")),
-    weatherNote(day.date),
-    day.note ? h("p", { class: "note" }, day.note) : null
+    { class: "hero" },
+    h("div", { class: "hero-top" }, h("span", null, heading), h("span", null, fmtDate(day.date)), shiftChip(day.date), weatherChip(day.date)),
+    r
+      ? h(
+          "div",
+          { class: "hero-body" },
+          h(
+            "div",
+            { class: "hero-text" },
+            h("h2", null, h("a", { href: `#/recipe/${r.id}` }, r.title)),
+            slowBadge(slowCookerDay(state.plan, state.byId, day)),
+            leftovers ? null : startLine(r),
+            h("a", { class: "btn hero-btn", href: `#/recipe/${r.id}` }, "Open the recipe")
+          ),
+          plate(r.id, "hero-plate")
+        )
+      : h("div", { class: "hero-body" }, h("div", { class: "hero-text" }, h("h2", null, "No dinner planned"))),
+    day.note && !(!r && /^no dinner planned\.?$/i.test(day.note)) ? h("p", { class: "hero-note" }, day.note) : null
   );
+}
+
+function todayDetails(day) {
+  const dinner = state.byId[day.dinner];
+  const advice = shiftAdvice(state.roster[day.date]);
+  const jobs = prepList(groupPrep(day.prep).filter((g) => g.when !== "night-before"));
+  return [
+    advice || day.jamesMeal
+      ? h(
+          "article",
+          { class: "card" },
+          advice ? h("p", null, advice) : null,
+          day.jamesMeal ? h("p", null, h("strong", null, "Your meal: "), day.jamesMeal) : null
+        )
+      : null,
+    jobs.length ? h("article", { class: "card" }, h("h3", null, "Jobs for the day"), jobs) : null,
+    day.breakfast || dinner
+      ? h(
+          "article",
+          { class: "card" },
+          h("h3", null, "For the baby"),
+          day.breakfast ? mealRow("Breakfast", day.breakfast) : null,
+          dinner && dinner.baby ? h("p", { class: "baby" }, h("strong", null, "At dinner: "), dinner.baby) : null,
+          chips(dayAllergens(day))
+        )
+      : null,
+    weatherNote(day.date),
+  ];
 }
 
 function tomorrowCard(day) {
-  const setup = groupPrep(day.prep).filter((g) => g.when === "night-before");
   return h(
     "article",
     { class: "card" },
-    h("h3", null, "Tomorrow: ", fmtDate(day.date), " ", shiftChip(day.date), " ", weatherChip(day.date)),
-    day.breakfast ? h("p", null, h("span", { class: "label" }, "Baby breakfast"), recipeLink(day.breakfast)) : null,
-    day.dinner ? h("p", null, h("span", { class: "label" }, "Dinner"), recipeLink(day.dinner), " ", slowBadge(slowCookerDay(state.plan, state.byId, day))) : null,
+    dayHeading(day, h("span", null, "Tomorrow,")),
+    dayMeals(day),
+    !day.dinner && day.note ? h("p", { class: "note" }, day.note) : null,
     weatherNote(day.date),
-    prepList(setup)
+    prepList(groupPrep(day.prep).filter((g) => g.when === "night-before"))
   );
 }
 
@@ -764,16 +904,15 @@ function viewToday() {
   }
   const tomorrow = day.date === today ? state.plan.find((d) => d.date === addDaysISO(today, 1)) : null;
   const hint =
-    state.supabase && !state.user ? h("p", { class: "muted" }, "Log in to see your shift and night runs here.") : null;
+    !state.syncing && state.supabase && !state.user ? h("p", { class: "note" }, "Log in to see your shift and night runs here.") : null;
   return h(
     "section",
     null,
-    h("h2", null, heading),
+    hero(day, heading),
     nightBanner(true),
-    hint,
-    tonightCard(day),
+    todayDetails(day),
     tomorrow ? tomorrowCard(tomorrow) : null,
-    h("p", { class: "muted" }, h("a", { href: "#/plan" }, "See the full plan and calendar"))
+    hint
   );
 }
 
@@ -799,18 +938,22 @@ function viewCalendar() {
           h(
             "div",
             { class: "cal-date" },
-            dt.toLocaleDateString("en-AU", { weekday: "short", day: "numeric" }),
-            " ",
+            h("span", { class: "cal-day" }, dt.toLocaleDateString("en-AU", { weekday: "short" })),
+            h("span", { class: "cal-num" }, String(dt.getDate())),
             shiftChip(iso),
-            " ",
             weatherChip(iso)
           ),
-          p && p.breakfast
-            ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Baby"), recipeLink(p.breakfast, true))
-            : null,
-          p && p.dinner
-            ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Dinner"), recipeLink(p.dinner, true), " ", slowBadge(slowCookerDay(state.plan, state.byId, p)))
-            : null
+          h(
+            "div",
+            { class: "cal-meals" },
+            p && p.dinner
+              ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Dinner"), recipeLink(p.dinner, true), " ", slowBadge(slowCookerDay(state.plan, state.byId, p)))
+              : null,
+            p && p.breakfast
+              ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Baby breakfast"), recipeLink(p.breakfast, true))
+              : null
+          ),
+          p && p.dinner ? plate(p.dinner, "cal-plate") : null
         )
       );
     }
@@ -824,47 +967,69 @@ function viewCalendar() {
     );
   }
   let hint = null;
-  if (state.supabase && !state.user) hint = "Log in to see your shifts on the calendar.";
+  if (state.syncing) hint = null;
+  else if (state.supabase && !state.user) hint = "Log in to see your shifts on the calendar.";
   else if (state.rosterError) hint = "Shifts aren't set up yet. Run the roster SQL in Supabase.";
   else if (state.supabase && state.user && !Object.keys(state.roster).length) hint = "No shifts loaded yet.";
   return h(
-    "section",
+    "div",
     null,
-    h("h2", null, "Calendar"),
     hint ? h("p", { class: "muted" }, hint) : null,
     weeks.length ? weeks : h("p", { class: "muted" }, "No current or upcoming weeks on the calendar yet."),
     h("p", { class: "note" }, "Shifts: Day, Eve (evening), Night, On call, ADO (accrued day off). +T means teaching.")
   );
 }
 
+function tabBar(options, current, pick) {
+  return h(
+    "div",
+    { class: "tabs", role: "group" },
+    options.map(([val, label]) =>
+      h("button", { type: "button", class: val === current ? "" : "off", "aria-pressed": String(val === current), onclick: () => pick(val) }, label)
+    )
+  );
+}
+
+function viewDays() {
+  // Same rule as the calendar: days in finished Mon-Sun weeks are left off.
+  const from = firstCalendarMonday(state.plan[0]?.date || localISO(), localISO());
+  const days = state.plan.filter((d) => d.date >= from);
+  return days.length ? days.map(dayCard) : h("p", { class: "muted" }, "No current or upcoming days planned yet.");
+}
+
 function viewPlan(planNote) {
   return h(
     "section",
     null,
-    viewCalendar(),
-    h("h2", null, "Day by day"),
-    planNote ? h("p", { class: "muted" }, planNote) : null,
-    (() => {
-      // Same rule as the calendar: days in finished Mon-Sun weeks are left off.
-      const from = firstCalendarMonday(state.plan[0]?.date || localISO(), localISO());
-      const days = state.plan.filter((d) => d.date >= from);
-      return days.length ? days.map(dayCard) : h("p", { class: "muted" }, "No current or upcoming days planned yet.");
-    })()
+    h("h2", null, "Plan"),
+    tabBar(
+      [
+        ["week", "Calendar"],
+        ["days", "Day by day"],
+      ],
+      state.planView,
+      (val) => {
+        state.planView = val;
+        route(false);
+      }
+    ),
+    planNote ? h("p", { class: "note" }, planNote) : null,
+    state.planView === "days" ? viewDays() : viewCalendar()
   );
 }
 
 function recipeCard(r) {
   return h(
-    "article",
-    { class: "card" },
-    h("h3", null, h("a", { href: `#/recipe/${r.id}` }, r.title), " ", slowBadge(needsSlowCooker(r))),
-    h("p", { class: "note" }, `${r.cuisine} | ${r.time}`),
-    chips(r.allergens)
+    "a",
+    { class: "card recipe-card", href: `#/recipe/${r.id}` },
+    plate(r.id),
+    h("span", { class: "meal-text" }, h("span", { class: "meal-name" }, r.title), h("span", { class: "note" }, `${r.cuisine}, ${r.time}`), slowBadge(needsSlowCooker(r)))
   );
 }
 
 function viewRecipes() {
-  const list = h("div", null);
+  const list = h("div", { class: "recipe-grid" });
+  const tabs = h("div", null);
   const draw = () => {
     const { type, q } = state.recipeFilter;
     const needle = q.trim().toLowerCase();
@@ -873,45 +1038,104 @@ function viewRecipes() {
         (type === "all" || r.type === type) &&
         (!needle || (r.title + " " + r.cuisine + " " + r.ingredients.join(" ")).toLowerCase().includes(needle))
     );
-    list.replaceChildren(...(rows.length ? rows.map(recipeCard) : [h("p", { class: "muted" }, "No recipes match.")]));
-  };
-  const tabs = h("div", { class: "tabs" });
-  const drawTabs = () => {
+    // Newest cards first: they're the ones being cooked now.
+    list.replaceChildren(...(rows.length ? rows.reverse().map(recipeCard) : [h("p", { class: "muted" }, "No recipes match.")]));
     tabs.replaceChildren(
-      ...[
-        ["all", "All"],
-        ["dinner", "Dinners"],
-        ["breakfast", "Baby breakfasts"],
-        ["basics", "Basics"],
-      ].map(([val, label]) =>
-        h(
-          "button",
-          {
-            type: "button",
-            class: state.recipeFilter.type === val ? "" : "off",
-            onclick: () => {
-              state.recipeFilter.type = val;
-              drawTabs();
-              draw();
-            },
-          },
-          label
-        )
+      tabBar(
+        [
+          ["all", "All"],
+          ["dinner", "Dinners"],
+          ["breakfast", "Baby breakfasts"],
+          ["basics", "Basics"],
+        ],
+        type,
+        (val) => {
+          state.recipeFilter.type = val;
+          draw();
+        }
       )
     );
   };
   const search = h("input", {
     type: "search",
     placeholder: "Search recipes or ingredients",
+    "aria-label": "Search recipes or ingredients",
     value: state.recipeFilter.q,
     oninput: (e) => {
       state.recipeFilter.q = e.target.value;
       draw();
     },
   });
-  drawTabs();
   draw();
   return h("section", null, h("h2", null, "Recipes"), search, tabs, list);
+}
+
+// The method as a timeline. Dinner cards show clock times worked back from when you want to eat.
+function methodSteps(r) {
+  const clock = r.type === "dinner";
+  const steps = stepsFor(r, state.cookSetting);
+  return h(
+    "ol",
+    { class: "steps" },
+    steps.map((s, i) => {
+      const timed = typeof s.at === "number";
+      const when = s.when || (timed && clock ? clockBefore(state.dinnerTime, s.at) : null);
+      return h(
+        "li",
+        { class: "step" + (s.on ? " step-on" : "") + (s.when ? " step-other" : "") },
+        h("span", { class: "step-num", "aria-hidden": "true" }, String(i + 1)),
+        h(
+          "div",
+          { class: "step-body" },
+          when || s.mins ? h("div", { class: "step-when" }, when ? h("strong", null, when) : null, s.mins ? h("span", null, `takes ${fmtMins(s.mins)}`) : null) : null,
+          s.title ? h("h4", null, s.title) : null,
+          h("p", null, s.text)
+        )
+      );
+    })
+  );
+}
+
+function methodBlock(r) {
+  const timed = r.type === "dinner" && startTimes(r, state.dinnerTime).length > 0;
+  const settings = cookSettings(r);
+  const box = h("div", null);
+  const draw = () => {
+    const time = h("input", {
+      type: "time",
+      step: "300",
+      value: state.dinnerTime,
+      "aria-label": "What time you want to eat",
+      onchange: (e) => {
+        if (!e.target.value) return;
+        state.dinnerTime = e.target.value;
+        try {
+          localStorage.setItem(LS_DINNER, state.dinnerTime);
+        } catch (err) {
+          /* ignore */
+        }
+        list.replaceWith((list = methodSteps(r)));
+      },
+    });
+    let list = methodSteps(r);
+    const nodes = [
+      timed ? h("label", { class: "eat-at" }, h("span", null, "Eating at"), time) : null,
+      settings.length ? h("span", { class: "setting-label" }, "Slow cooker on") : null,
+      settings.length
+        ? tabBar(
+            settings.map((x) => [x, x[0].toUpperCase() + x.slice(1)]),
+            state.cookSetting,
+            (val) => {
+              state.cookSetting = val;
+              draw();
+            }
+          )
+        : null,
+    ].filter(Boolean);
+    box.replaceChildren(...(nodes.length ? [h("div", { class: "method-controls" }, nodes)] : []), list);
+  };
+  draw();
+  return box;
 }
 
 function viewRecipe(id) {
@@ -920,23 +1144,37 @@ function viewRecipe(id) {
   const notesBox = h("div", null);
   const view = h(
     "section",
-    null,
-    h("p", null, h("a", { href: "#/recipes" }, "< All recipes")),
-    h("h2", null, r.title, " ", slowBadge(needsSlowCooker(r))),
-    h("p", { class: "note" }, `${r.cuisine} | ${r.time} | ${r.serves}`),
-    chips(r.allergens),
-    r.iron ? h("p", { class: "note" }, "Iron: " + r.iron) : null,
-    h("h3", null, "Ingredients"),
-    h("ul", null, r.ingredients.map((i) => h("li", null, i))),
-    h("h3", null, "Method"),
-    h("ol", { class: "steps" }, r.steps.map((s) => h("li", null, s))),
-    h("div", { class: "card" }, h("h3", null, "Baby version"), h("p", null, r.baby)),
-    r.notes ? h("p", { class: "note" }, r.notes) : null,
-    h("h3", null, "Notes"),
-    notesBox
+    { class: "recipe" },
+    h("p", { class: "back" }, h("a", { href: "#/recipes" }, "All recipes")),
+    h(
+      "article",
+      { class: "hero" },
+      h(
+        "div",
+        { class: "hero-body" },
+        h("div", { class: "hero-text" }, h("h2", null, r.title), slowBadge(needsSlowCooker(r)), h("p", { class: "hero-note" }, r.time), h("p", { class: "hero-note" }, r.serves)),
+        plate(r.id, "hero-plate")
+      )
+    ),
+    h(
+      "div",
+      { class: "recipe-cols" },
+      h(
+        "div",
+        { class: "recipe-side" },
+        h("div", { class: "card" }, h("h3", null, "Ingredients"), h("ul", { class: "ingredients" }, r.ingredients.map((i) => h("li", null, i)))),
+        h("div", { class: "card baby-card" }, h("h3", null, "Baby version"), h("p", { class: "baby" }, r.baby), chips(r.allergens), r.iron ? h("p", { class: "note" }, "Iron: " + r.iron) : null)
+      ),
+      h(
+        "div",
+        { class: "recipe-main" },
+        h("div", { class: "card" }, h("h3", null, "Method"), methodBlock(r), r.notes ? h("p", { class: "note" }, r.notes) : null),
+        h("div", { class: "card notes-card" }, h("h3", null, "Your notes"), notesBox)
+      )
+    )
   );
   if (state.supabase && state.user) loadNotes(id, notesBox);
-  else notesBox.append(h("p", { class: "muted" }, "Log in to see and add shared notes."));
+  else notesBox.append(h("p", { class: "muted" }, state.syncing ? "Loading notes..." : "Log in to see and add shared notes."));
   return view;
 }
 
@@ -1072,6 +1310,7 @@ function qtyEditor(listId, item, q) {
 /* Extras: household items that aren't part of the meal plan */
 
 function extrasContent() {
+  if (state.syncing) return [h("p", { class: "muted" }, "Connecting...")];
   if (!state.supabase) return [h("p", { class: "muted" }, "Extras need shared sync to be switched on.")];
   if (!state.user) return [h("p", { class: "muted" }, "Log in to add household items like cleaning supplies.")];
   if (state.extrasError) {
@@ -1169,7 +1408,9 @@ async function clearTickedOff(list) {
 }
 
 function viewShopping() {
-  const note = state.supabase
+  const note = state.syncing
+    ? "Double-tap an item to tick it off."
+    : state.supabase
     ? state.user
       ? "Double-tap an item to tick it off. Ticks sync live between your phones."
       : "Double-tap an item to tick it off. Log in so ticks sync between your phones; until then they save on this device only."
@@ -1251,6 +1492,7 @@ function applyShopSearch() {
 /* Freezer inventory */
 
 function notReady(name, ready, error, sqlName) {
+  if (state.syncing) return [h("p", { class: "muted" }, "Connecting...")];
   if (!state.supabase) return [h("p", { class: "muted" }, `${name} needs shared sync to be switched on.`)];
   if (!state.user) return [h("p", { class: "muted" }, `Log in to see and update the ${name.toLowerCase()}.`)];
   if (error) {
@@ -1411,7 +1653,7 @@ function spendContent() {
           drawSpend();
         },
       },
-      "< Earlier"
+      "Earlier"
     ),
     h("span", { class: "grow" }, `${fmtDate(fn.start)} to ${fmtDate(fn.end)}${sum.isCurrent ? " (this fortnight)" : ""}`),
     h(
@@ -1425,7 +1667,7 @@ function spendContent() {
           drawSpend();
         },
       },
-      "Later >"
+      "Later"
     )
   );
   const stores = Object.entries(sum.byStore).sort((a, b) => b[1] - a[1]);
@@ -1535,6 +1777,7 @@ function viewSpend() {
 }
 
 function viewAccount() {
+  if (state.syncing) return h("section", null, h("h2", null, "Account"), h("p", { class: "muted" }, "Connecting..."));
   if (!state.supabase) {
     return h(
       "section",
@@ -1597,9 +1840,41 @@ function viewAccount() {
 
 let planNote = "";
 
+function currentPage() {
+  return location.hash.replace(/^#\/?/, "").split("/")[0] || "today";
+}
+
+// Redraw with fresh data, but never while someone is typing in a box on the page.
+function redrawWhenIdle() {
+  const el = document.activeElement;
+  if (el && app.contains(el) && /^(INPUT|SELECT)$/.test(el.tagName) && el.type !== "checkbox") {
+    el.addEventListener("blur", () => setTimeout(redrawWhenIdle, 200), { once: true });
+    return;
+  }
+  if (currentPage() === "shopping") drawExtras();
+  else route(false);
+}
+
+let shownOn = ""; // the date the page was last drawn for
+let hiddenAt = 0;
+
+// Phones pause pages in the background, so catch up on the day and on shared changes when one comes back.
+async function onReturn() {
+  if (document.visibilityState === "hidden") {
+    hiddenAt = Date.now();
+    return;
+  }
+  const away = Date.now() - hiddenAt;
+  if (shownOn !== localISO()) redrawWhenIdle();
+  if (!state.user || away < 60000) return;
+  await loadSharedData();
+  redrawWhenIdle();
+}
+
 function route(scrollTop) {
-  const hash = location.hash.replace(/^#\/?/, "") || "today";
-  const [page, arg] = hash.split("/");
+  const page = currentPage();
+  const arg = location.hash.split("/")[2];
+  shownOn = localISO();
   let view;
   switch (page) {
     case "plan":
@@ -1628,9 +1903,12 @@ function route(scrollTop) {
   }
   app.replaceChildren(view);
   if (page === "shopping") applyShopSearch();
-  document.querySelectorAll("#nav a").forEach((a) => {
+  document.querySelectorAll("[data-page]").forEach((a) => {
     const p = a.dataset.page;
-    a.classList.toggle("active", p === page || (p === "recipes" && page === "recipe"));
+    const on = p === page || (p === "recipes" && page === "recipe");
+    a.classList.toggle("active", on);
+    if (on) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
   });
   if (scrollTop) window.scrollTo(0, 0);
   updateProgress();
@@ -1659,12 +1937,25 @@ async function init() {
   }
   loadLocalChecks();
   loadLocalQty();
-  await initSupabase();
-  await loadSharedData();
-  startRealtime();
-  updateNav();
+  // Show the plan straight away; shifts, ticks and the rest fill in once the login check is done.
   window.addEventListener("hashchange", () => route(true));
   route(false);
+  await initSupabase();
+  await loadSharedData();
+  state.syncing = false;
+  if (state.supabase && !state.user) {
+    state.pending = {}; // logged out: ticks stay on this phone only
+    savePending();
+  }
+  startRealtime();
+  updateNav();
+  redrawWhenIdle();
+  document.addEventListener("visibilitychange", onReturn);
+  window.addEventListener("online", async () => {
+    if (!state.user) return;
+    await loadSharedData();
+    redrawWhenIdle();
+  });
 }
 
 init();

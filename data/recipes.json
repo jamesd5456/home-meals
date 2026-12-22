@@ -1344,8 +1344,17 @@
       "1 slice sourdough"
     ],
     "steps": [
-      "Drain the salmon, check for bones and mash with the yoghurt, paprika and a squeeze of lime.",
-      "Toast the sourdough, spread with avocado and salmon and cut into fingers."
+      {
+        "at": 5,
+        "title": "Mash the salmon",
+        "mins": 4,
+        "text": "Put the sourdough on to toast. Drain the salmon, check for bones and mash with the yoghurt, paprika and a squeeze of lime."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Spread the toast with the avocado, then the salmon, and cut into fingers."
+      }
     ],
     "baby": "Toast fingers with a soft topping.",
     "notes": "",
@@ -1530,7 +1539,7 @@
     "title": "Smoky pork, charred corn and mango salsa bowls",
     "type": "dinner",
     "cuisine": "Mexican-style",
-    "time": "25 min",
+    "time": "35 min",
     "serves": "2 adult serves (tonight, and a packed portion tomorrow), plus a couple of spoonfuls for the baby",
     "allergens": [
       "dairy",
@@ -1556,13 +1565,46 @@
       "1 tbsp tahini"
     ],
     "steps": [
-      "Trim the pork. Rub with the paprika, cumin, crushed garlic and oil and leave for 10 minutes.",
-      "Air fry the corn cobs at 200 C for 12 minutes, turning once. Add the pork for the last 8 to 10 minutes until cooked through with no pink, then rest for 5 minutes.",
-      "Dice the mango (set aside 0.25 cup, mashed, for Monday's oats), tomatoes and red onion and mix with the juice of 1 lime. Deseed and finely chop the chilli and stir it into the adults' bowls only.",
-      "Whisk the yoghurt, tahini, juice of half a lime and 1 tbsp water.",
-      "Cut the kernels off the corn, slice the pork thinly against the grain and microwave the rice.",
-      "Build bowls with spinach, rice, pork, corn, salsa, avocado and the drizzle.",
-      "Pack tomorrow's portion: pork, corn, rice and salsa in a container, spinach and dressing separate. Refrigerate within 2 hours."
+      {
+        "at": 35,
+        "title": "Season the pork",
+        "mins": 5,
+        "text": "Trim the pork. Rub it with the paprika, cumin, crushed garlic and oil, then leave it on the bench while you do the next step."
+      },
+      {
+        "at": 30,
+        "title": "Make the salsa and dressing",
+        "mins": 10,
+        "text": "Dice the mango, tomatoes and red onion and mix with the juice of 1 lime. In another bowl, whisk the yoghurt, tahini, juice of the other half lime and 1 tbsp water."
+      },
+      {
+        "at": 20,
+        "title": "Corn into the air fryer",
+        "mins": 4,
+        "text": "Air fry the corn cobs on their own at 200 C."
+      },
+      {
+        "at": 16,
+        "title": "Add the pork",
+        "mins": 10,
+        "text": "Turn the corn, add the pork beside it and cook both for 8 to 10 minutes, until the pork has no pink in the middle."
+      },
+      {
+        "at": 6,
+        "title": "Rest and slice",
+        "mins": 6,
+        "text": "Rest the pork for 5 minutes. While it rests, microwave the rice, cut the kernels off the corn and slice the avocado. Then slice the pork thinly across the grain."
+      },
+      {
+        "at": 0,
+        "title": "Build the bowls",
+        "text": "Layer the spinach, rice, pork, corn, salsa, avocado and dressing. Take the baby's portion out, then deseed and chop the chilli and add it to the adults' bowls only."
+      },
+      {
+        "when": "After dinner",
+        "title": "Pack tomorrow's portion",
+        "text": "Put the pork, corn, rice and salsa in one container, with the spinach and dressing kept separate. Refrigerate within 2 hours."
+      }
     ],
     "baby": "Pork in thin soft strips, mango, corn kernels, avocado, a little rice and tahini yoghurt on the side.",
     "notes": "Mild warmth for everyone; adults add more chilli at the table.",
@@ -1574,7 +1616,7 @@
     "title": "Slow cooker chicken, chickpea and cauliflower korma",
     "type": "dinner",
     "cuisine": "Indian-style",
-    "time": "15 min prep, 7 to 8 h on low or 4 to 5 h on high",
+    "time": "15 min prep, then 7 to 8 h on low or 4 to 5 h on high",
     "serves": "3 adult serves (tonight, a packed portion tomorrow, and tomorrow night), plus a couple of spoonfuls for the baby each night",
     "allergens": [
       "tree-nut",
@@ -1605,15 +1647,68 @@
       "2 jasmine rice cups (250 g)"
     ],
     "steps": [
-      "For low, start by about 10:30; for high, by about 1:30 pm (times suit a 6:30 pm dinner). Slice the onion, crush the garlic, grate the ginger, deseed the chilli, cut the chicken into large chunks, and drain and rinse the chickpeas. Put them in the slow cooker with the spices, coconut milk, stock and almond meal. Cook in the slow cooker on low for 7 to 8 hours, or on high for 4 to 5 hours.",
-      "Cut the capsicum and cauliflower into bite-size pieces and add them for the last hour on high, or the last 1.5 hours on low.",
-      "Stir in the spinach for the last 5 minutes and finish with the juice of half the lime.",
-      "Slice the cucumber and mix with the juice of the other half of the lime and 3 tbsp of the yoghurt.",
-      "Serve one portion with half a rice cup and a spoon of yoghurt. Cool the rest quickly in a shallow container and refrigerate within 2 hours, yoghurt kept separate.",
-      "Tomorrow: pack a portion with a rice cup. Reheat the rest once until steaming hot all the way through."
+      {
+        "at": {
+          "low": 485,
+          "high": 305
+        },
+        "title": "Load the slow cooker",
+        "mins": 15,
+        "text": "Slice the onion, crush the garlic, grate the ginger, cut the chicken into large chunks, and drain and rinse the chickpeas. Put them in the slow cooker with all the spices, the coconut milk, stock and almond meal, and stir."
+      },
+      {
+        "at": {
+          "low": 470,
+          "high": 290
+        },
+        "title": "Switch it on",
+        "text": {
+          "low": "Cook on LOW for 7 to 8 hours with the lid on.",
+          "high": "Cook on HIGH for 4 to 5 hours with the lid on."
+        },
+        "on": true
+      },
+      {
+        "at": {
+          "low": 100,
+          "high": 70
+        },
+        "title": "Add the capsicum and cauliflower",
+        "text": {
+          "low": "Cut both into bite-size pieces, stir them in and put the lid back on. They need the last 1.5 hours on low.",
+          "high": "Cut both into bite-size pieces, stir them in and put the lid back on. They need the last hour on high."
+        }
+      },
+      {
+        "at": 10,
+        "title": "Finish the curry",
+        "mins": 5,
+        "text": "Stir in the spinach and put the lid back on for 5 minutes. Turn the cooker off and stir in the juice of half the lime."
+      },
+      {
+        "at": 5,
+        "title": "Make the cucumber yoghurt",
+        "mins": 5,
+        "text": "Slice the cucumber and mix it with the juice of the other half lime and 3 tbsp of the yoghurt. Microwave half a rice cup for each serve."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Serve one portion with the rice, cucumber yoghurt and a spoon of plain yoghurt. Take the baby's portion out first. Adults can add the chopped chilli to their own bowl."
+      },
+      {
+        "when": "After dinner",
+        "title": "Cool and refrigerate",
+        "text": "Spread the rest in a shallow container and refrigerate within 2 hours, with the yoghurt kept separate."
+      },
+      {
+        "when": "The next day",
+        "title": "Pack one, reheat one",
+        "text": "Pack one portion with a rice cup. Reheat the other for dinner once, until steaming hot all the way through."
+      }
     ],
     "baby": "Chicken shredded small, chickpeas squashed, soft cauliflower, a little rice and yoghurt on the side.",
-    "notes": "Mild warmth for everyone; adults add more chilli at the table. Reheat the baby's spoonfuls once only.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Reheat the baby's spoonfuls once only.",
     "short": "Chicken korma",
     "temp": "hot"
   },
@@ -1622,7 +1717,7 @@
     "title": "One-pan garlic prawn, chickpea and tomato skillet",
     "type": "dinner",
     "cuisine": "Spanish-style",
-    "time": "25 min",
+    "time": "30 min",
     "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
     "allergens": [
       "shellfish",
@@ -1647,14 +1742,49 @@
       "4 slices sourdough"
     ],
     "steps": [
-      "Thaw the prawns in the fridge from last night. Slice the onion and capsicum, crush the garlic, deseed and chop the chilli, and drain and rinse the chickpeas.",
-      "Soften the onion and capsicum in the oil for 5 minutes. Add the garlic, chilli, paprika, cumin and herbs for 1 minute.",
-      "Add the tomatoes, stock and chickpeas and simmer for 10 minutes, squashing some chickpeas to thicken.",
-      "Add the prawns for 3 to 4 minutes until cooked through, then the spinach. Finish with the juice of the lime.",
-      "Toast the sourdough and serve alongside."
+      {
+        "when": "The night before",
+        "title": "Thaw the prawns",
+        "text": "Move the prawns from the freezer to the fridge."
+      },
+      {
+        "at": 30,
+        "title": "Prep the vegetables",
+        "mins": 8,
+        "text": "Slice the onion and capsicum, crush the garlic, and drain and rinse the chickpeas."
+      },
+      {
+        "at": 22,
+        "title": "Soften",
+        "mins": 6,
+        "text": "Heat the oil in a large pan over medium heat. Cook the onion and capsicum for 5 minutes, then add the garlic, paprika, cumin and herbs and stir for 1 minute."
+      },
+      {
+        "at": 16,
+        "title": "Simmer the sauce",
+        "mins": 10,
+        "text": "Add the tomatoes, stock and chickpeas and simmer for 10 minutes. Squash some of the chickpeas with the spoon to thicken it."
+      },
+      {
+        "at": 6,
+        "title": "Cook the prawns",
+        "mins": 4,
+        "text": "Stir in the prawns and cook for 3 to 4 minutes until pink and cooked through. Toast the sourdough while they cook."
+      },
+      {
+        "at": 2,
+        "title": "Finish",
+        "mins": 2,
+        "text": "Stir in the spinach until it wilts, then take off the heat and add the juice of the lime."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then add the deseeded, chopped chilli to the adults' bowls. Serve with the sourdough."
+      }
     ],
     "baby": "Prawns finely chopped and cooked through, chickpeas squashed, soft veg and sourdough strips dipped in the sauce.",
-    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table.",
     "short": "Prawn chickpea skillet",
     "temp": "hot"
   },
@@ -1663,7 +1793,7 @@
     "title": "One-pot smoky beef, black bean and sweet potato chilli",
     "type": "dinner",
     "cuisine": "Tex-Mex style",
-    "time": "40 min",
+    "time": "45 min",
     "serves": "2 adult serves (tonight, and a packed portion), plus a couple of spoonfuls for the baby",
     "allergens": [
       "dairy"
@@ -1690,14 +1820,60 @@
       "1 tbsp oil"
     ],
     "steps": [
-      "Thaw the mince overnight. Dice the onion, capsicum and sweet potato (1.5 cm), crush the garlic, deseed and chop the chilli, and drain and rinse the beans.",
-      "Brown the mince in the oil for 6 minutes. Add the onion and capsicum for 4 minutes, then the garlic, chilli and spices for 1 minute.",
-      "Add the tomatoes, stock, sweet potato and beans. Simmer with the lid on for 20 minutes, stirring now and then, adding the corn for the last 5 minutes. Add a splash more stock if it gets thick.",
-      "Finish with the juice of the lime and serve with avocado, yoghurt and cheese.",
-      "Pack the second portion with the yoghurt and cheese separate."
+      {
+        "when": "The night before",
+        "title": "Thaw the mince",
+        "text": "Move the mince from the freezer to the fridge."
+      },
+      {
+        "at": 45,
+        "title": "Prep the vegetables",
+        "mins": 10,
+        "text": "Dice the onion and capsicum, cut the sweet potato into 1.5 cm cubes, crush the garlic, and drain and rinse the beans."
+      },
+      {
+        "at": 35,
+        "title": "Brown the mince",
+        "mins": 6,
+        "text": "Heat the oil in a large pot over medium-high heat and brown the mince for 6 minutes, breaking it up."
+      },
+      {
+        "at": 29,
+        "title": "Add the aromatics",
+        "mins": 5,
+        "text": "Add the onion and capsicum and cook for 4 minutes. Add the garlic, paprika, cumin and ground coriander and stir for 1 minute."
+      },
+      {
+        "at": 24,
+        "title": "Simmer with the lid on",
+        "mins": 15,
+        "text": "Add the tomatoes, stock, sweet potato and beans. Simmer with the lid on for 15 minutes, stirring now and then. Add a splash more stock if it gets thick."
+      },
+      {
+        "at": 9,
+        "title": "Add the corn",
+        "mins": 5,
+        "text": "Stir in the corn and simmer for 5 more minutes, until the sweet potato is soft."
+      },
+      {
+        "at": 4,
+        "title": "Finish",
+        "mins": 4,
+        "text": "Take off the heat, stir in the juice of the lime and slice the avocado."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then top the adults' bowls with avocado, yoghurt, cheese and the deseeded, chopped chilli."
+      },
+      {
+        "when": "After dinner",
+        "title": "Pack the second portion",
+        "text": "Put it in a container with the yoghurt and cheese separate, and refrigerate within 2 hours."
+      }
     ],
     "baby": "Mince and soft sweet potato squashed, beans squashed, avocado and yoghurt, no added salt.",
-    "notes": "Mild warmth for everyone; adults add more chilli at the table.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table.",
     "short": "Beef bean chilli",
     "temp": "hot"
   },
@@ -1706,7 +1882,7 @@
     "title": "Lime, ginger and garlic salmon tray with potatoes, broccoli and edamame",
     "type": "dinner",
     "cuisine": "Asian-style",
-    "time": "35 min",
+    "time": "50 min",
     "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
     "allergens": [
       "fish",
@@ -1726,10 +1902,46 @@
       "2 tbsp tahini"
     ],
     "steps": [
-      "Heat the oven to 220 C. Thaw the salmon in the fridge overnight. Cut the potatoes into 2 cm pieces, toss with 1 tbsp of the oil and roast on a large tray for 15 minutes.",
-      "Crush the garlic, grate the ginger and mix with the juice of 1 lime and the other tbsp of oil. Cut the broccoli into florets.",
-      "Add the broccoli and edamame to the tray for 8 minutes, then the salmon brushed with the marinade for 10 to 12 minutes until it flakes.",
-      "Whisk the tahini with the juice of the other lime and 2 to 3 tbsp water and drizzle over."
+      {
+        "when": "The night before",
+        "title": "Thaw the salmon",
+        "text": "Move the salmon from the freezer to the fridge."
+      },
+      {
+        "at": 50,
+        "title": "Heat the oven",
+        "mins": 12,
+        "text": "Heat the oven to 220 C. While it heats, cut the potatoes into 2 cm pieces and toss with 1 tbsp of the oil on a large tray."
+      },
+      {
+        "at": 38,
+        "title": "Potatoes in",
+        "mins": 15,
+        "text": "Roast the potatoes on their own for 15 minutes."
+      },
+      {
+        "at": 36,
+        "title": "Make the marinade and dressing",
+        "mins": 10,
+        "text": "While the potatoes roast, crush the garlic, grate the ginger and mix with the juice of 1 lime and the other 1 tbsp of oil. Whisk the tahini with the juice of the other lime and 2 to 3 tbsp water. Cut the broccoli into florets."
+      },
+      {
+        "at": 23,
+        "title": "Add the broccoli and edamame",
+        "mins": 8,
+        "text": "Add both to the same tray and roast for 8 minutes."
+      },
+      {
+        "at": 15,
+        "title": "Add the salmon",
+        "mins": 12,
+        "text": "Make room on the tray for the salmon, brush it with the marinade and roast everything for 10 to 12 minutes, until the salmon flakes easily."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Drizzle the tahini dressing over the tray. Flake the baby's salmon and check it for bones."
+      }
     ],
     "baby": "Salmon flaked with bones checked, soft broccoli, edamame squashed, potato and the tahini-lime drizzle.",
     "notes": "Eat fresh, not a reheating dish.",
@@ -1741,7 +1953,7 @@
     "title": "Chickpea and sweet potato burgers with sweet potato chips and red cabbage slaw",
     "type": "dinner",
     "cuisine": "Casual",
-    "time": "35 min",
+    "time": "50 min",
     "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
     "allergens": [
       "egg",
@@ -1767,11 +1979,53 @@
       "2 bread rolls"
     ],
     "steps": [
-      "Heat the oven to 200 C. Cut 300 g of the sweet potato into chips, toss with 1 tbsp of the oil and half the paprika and cumin and start them on a lined tray for 10 minutes.",
-      "Dice the other 250 g of sweet potato and microwave until soft, about 5 minutes. Drain and rinse the chickpeas. Mash them with the sweet potato, egg, oats, crushed garlic, the remaining spices and 0.25 cup of the yoghurt. Chill for 10 minutes, then shape 4 patties.",
-      "Add the patties to the tray, brush with the rest of the oil and bake for 20 minutes, turning once.",
-      "Shred the cabbage and grate the carrot. Mix with the other 0.25 cup of yoghurt and the juice of the lime.",
-      "Serve in the rolls with slaw and avocado."
+      {
+        "at": 50,
+        "title": "Heat the oven and cook the mash",
+        "mins": 6,
+        "text": "Heat the oven to 200 C. Dice 250 g of the sweet potato and microwave until soft, about 5 minutes. Drain and rinse the chickpeas while it cooks."
+      },
+      {
+        "at": 44,
+        "title": "Make the patty mix",
+        "mins": 6,
+        "text": "Mash the chickpeas and cooked sweet potato with the egg, oats, crushed garlic, ground coriander, half the paprika, half the cumin and 0.25 cup of the yoghurt. Put the bowl in the fridge to firm up."
+      },
+      {
+        "at": 38,
+        "title": "Cut the chips",
+        "mins": 5,
+        "text": "Cut the other 300 g of sweet potato into chips. Toss with 1 tbsp of the oil and the rest of the paprika and cumin on a large lined tray."
+      },
+      {
+        "at": 33,
+        "title": "Chips in",
+        "mins": 10,
+        "text": "Bake the chips on their own for 10 minutes."
+      },
+      {
+        "at": 26,
+        "title": "Shape the patties",
+        "mins": 3,
+        "text": "While the chips bake, take the mix out of the fridge and shape it into 4 patties."
+      },
+      {
+        "at": 23,
+        "title": "Add the patties",
+        "mins": 20,
+        "text": "Add the patties to the same tray, brush with the rest of the oil and bake for 20 minutes. Turn the patties and chips after 10 minutes."
+      },
+      {
+        "at": 20,
+        "title": "Make the slaw",
+        "mins": 8,
+        "text": "While the tray bakes, shred the cabbage, grate the carrot and mix with the other 0.25 cup of yoghurt and the juice of the lime."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Slice the avocado and build the burgers in the rolls with the slaw. Chips on the side."
+      }
     ],
     "baby": "A patty broken up as finger food, chips as sticks, avocado, and slaw only if finely shredded.",
     "notes": "",
@@ -1802,8 +2056,22 @@
       "0.25 cup ripe mango"
     ],
     "steps": [
-      "Crush the Weet-Bix and mash the mango.",
-      "Mix everything, loosen with breast milk and leave in the fridge overnight."
+      {
+        "when": "The night before",
+        "title": "Mix the oats",
+        "mins": 5,
+        "text": "Crush the Weet-Bix and mash the mango. Mix with everything else and loosen with breast milk until soft and thick."
+      },
+      {
+        "when": "The night before",
+        "title": "Chill",
+        "text": "Cover and leave in the fridge overnight."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Stir and add a splash more breast milk if it has set too thick."
+      }
     ],
     "baby": "Soft and thick enough to scoop.",
     "notes": "",
@@ -1814,7 +2082,7 @@
     "title": "Sweet potato and egg pancakes with cereal yoghurt",
     "type": "breakfast",
     "cuisine": "Baby breakfast",
-    "time": "10 min",
+    "time": "15 min",
     "serves": "1 baby serve",
     "allergens": [
       "egg",
@@ -1832,9 +2100,29 @@
       "1 slice sourdough"
     ],
     "steps": [
-      "Microwave the sweet potato until soft, then mash.",
-      "Mix with the egg and cumin and cook small pancakes in the oil until set through.",
-      "Stir the cereal through the yoghurt. Toast the sourdough and cut into fingers."
+      {
+        "at": 15,
+        "title": "Soften the sweet potato",
+        "mins": 7,
+        "text": "Dice the sweet potato and microwave until soft, about 5 minutes. Mash it and let it cool for a couple of minutes."
+      },
+      {
+        "at": 8,
+        "title": "Cook the pancakes",
+        "mins": 6,
+        "text": "Mix the mash with the egg and cumin. Cook small pancakes in the oil over medium heat until set all the way through, turning once."
+      },
+      {
+        "at": 4,
+        "title": "Toast and yoghurt",
+        "mins": 3,
+        "text": "While they cook, toast the sourdough and stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the pancakes into strips and the toast into fingers."
+      }
     ],
     "baby": "Soft pancake strips and toast fingers.",
     "notes": "",
@@ -1863,8 +2151,29 @@
       "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Thaw the edamame and mash with the avocado, a squeeze of lime and the cumin.",
-      "Toast the sourdough and cut into fingers. Stir the cereal through the yoghurt."
+      {
+        "at": 10,
+        "title": "Soften the edamame",
+        "mins": 5,
+        "text": "Cover the edamame with boiling water for 5 minutes, then drain."
+      },
+      {
+        "at": 5,
+        "title": "Toast and yoghurt",
+        "mins": 2,
+        "text": "Toast the sourdough and stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 3,
+        "title": "Make the smash",
+        "mins": 2,
+        "text": "Mash the edamame with the avocado, cumin and a squeeze of lime."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Spread the smash on the toast and cut into fingers."
+      }
     ],
     "baby": "Smash on toast fingers, cereal yoghurt on the side.",
     "notes": "",
@@ -1891,8 +2200,23 @@
       "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Soften the Weet-Bix in breast milk.",
-      "Mash the banana and stir through with the peanut butter, almond meal and cereal."
+      {
+        "at": 5,
+        "title": "Soften the Weet-Bix",
+        "mins": 2,
+        "text": "Crumble it into a bowl and soften with breast milk."
+      },
+      {
+        "at": 3,
+        "title": "Mix",
+        "mins": 2,
+        "text": "Mash the banana and stir it through with the peanut butter, almond meal and infant cereal."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Add a splash more breast milk if it is too thick."
+      }
     ],
     "baby": "Soft and smooth.",
     "notes": "",
@@ -1920,9 +2244,28 @@
       "1 slice sourdough"
     ],
     "steps": [
-      "Thaw the prawns in the fridge and mince them finely. Chop the spinach.",
-      "Beat the egg with the prawns and spinach and cook in the oil until the prawn is cooked through and the omelette is set.",
-      "Toast the sourdough and cut both into strips. Serve with avocado."
+      {
+        "when": "The night before",
+        "title": "Thaw the prawns",
+        "text": "Move the prawns from the freezer to the fridge."
+      },
+      {
+        "at": 10,
+        "title": "Mix",
+        "mins": 4,
+        "text": "Mince the prawns finely and chop the spinach. Beat both with the egg."
+      },
+      {
+        "at": 6,
+        "title": "Cook the omelette",
+        "mins": 5,
+        "text": "Cook in the oil over medium heat until the egg is set and the prawn is cooked through. Toast the sourdough while it cooks."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the omelette and toast into strips and serve with the avocado."
+      }
     ],
     "baby": "Omelette and toast strips with avocado.",
     "notes": "",
@@ -1933,7 +2276,7 @@
     "title": "Corn, spinach and cheese fritters with yoghurt dip",
     "type": "breakfast",
     "cuisine": "Baby breakfast",
-    "time": "10 min",
+    "time": "12 min",
     "serves": "1 baby serve",
     "allergens": [
       "egg",
@@ -1954,9 +2297,29 @@
       "1 slice sourdough"
     ],
     "steps": [
-      "Thaw and mash the corn lightly and chop the spinach finely.",
-      "Mix with the egg, cheese and oats and cook small fritters in the oil until set through.",
-      "Stir the paprika and cereal through the yoghurt for dipping. Toast the sourdough and cut into fingers."
+      {
+        "at": 12,
+        "title": "Mix the batter",
+        "mins": 5,
+        "text": "Cover the corn with boiling water for 2 minutes, drain and mash lightly. Chop the spinach finely. Mix both with the egg, cheese and oats."
+      },
+      {
+        "at": 7,
+        "title": "Cook the fritters",
+        "mins": 6,
+        "text": "Cook small fritters in the oil over medium heat until set all the way through, turning once."
+      },
+      {
+        "at": 5,
+        "title": "Toast and dip",
+        "mins": 3,
+        "text": "While they cook, toast the sourdough and stir the paprika and infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the toast into fingers and serve with the fritters and dip."
+      }
     ],
     "baby": "Small soft fritters, dip and toast fingers.",
     "notes": "",
@@ -1967,7 +2330,7 @@
     "title": "Greek-style beef meatballs in tomato sauce with roast veg and lemon yoghurt",
     "type": "dinner",
     "cuisine": "Greek-style",
-    "time": "45 min",
+    "time": "50 min",
     "serves": "2 adults (generous), plus a couple of spoonfuls for the baby",
     "allergens": [
       "egg",
@@ -1995,11 +2358,59 @@
       "black pepper"
     ],
     "steps": [
-      "Cut the potatoes into wedges, toss with 2 tsp of the oil and air fry at 200 C for 10 minutes.",
-      "Grate the zucchini and squeeze out the water. Mix with the mince, egg, oats, oregano, cinnamon, the zest of the lemon, 2 crushed garlic cloves, half the parsley and black pepper. Shape into about 16 small balls and air fry at 190 C for 10 to 12 minutes until cooked through with no pink.",
-      "Soften 2 crushed garlic cloves in 1 tsp of the oil for 30 seconds. Add the tomatoes, tomato paste, stock and a pinch of oregano and simmer for 8 minutes.",
-      "Cut the broccoli into florets and slice the carrot. Add both to the potatoes for the last 8 minutes.",
-      "Stir the yoghurt with the juice of half the lemon, a little zest and the rest of the parsley. Toss the meatballs in the sauce and serve with the roast veg and the lemon yoghurt."
+      {
+        "at": 50,
+        "title": "Mix and shape the meatballs",
+        "mins": 12,
+        "text": "Grate the zucchini and squeeze out the water. Keep a pinch of the oregano for the sauce. Mix the zucchini with the mince, egg, oats, the rest of the oregano, cinnamon, black pepper, most of the lemon zest, 2 crushed garlic cloves and half the parsley. Shape into about 16 small balls."
+      },
+      {
+        "at": 38,
+        "title": "Meatballs into the air fryer",
+        "mins": 12,
+        "text": "Air fry the meatballs at 190 C for 10 to 12 minutes, until there is no pink inside."
+      },
+      {
+        "at": 36,
+        "title": "Cut the vegetables",
+        "mins": 6,
+        "text": "While the meatballs cook, cut the potatoes into wedges and the broccoli into florets, and slice the carrot. Keep the potatoes separate and toss them with 2 tsp of the oil."
+      },
+      {
+        "at": 26,
+        "title": "Swap: potatoes in",
+        "mins": 10,
+        "text": "Take the meatballs out and set them aside. Air fry the potatoes on their own at 200 C for 10 minutes."
+      },
+      {
+        "at": 24,
+        "title": "Make the sauce",
+        "mins": 9,
+        "text": "While the potatoes cook, warm the other 1 tsp of oil in a pan and cook 2 crushed garlic cloves for 30 seconds. Add the tomatoes, tomato paste, stock and pinch of oregano and simmer for 8 minutes."
+      },
+      {
+        "at": 16,
+        "title": "Add the broccoli and carrot",
+        "mins": 8,
+        "text": "Add both to the potatoes in the air fryer and cook everything for 8 more minutes."
+      },
+      {
+        "at": 14,
+        "title": "Warm the meatballs in the sauce",
+        "mins": 10,
+        "text": "Put the meatballs in the simmering sauce and keep it on low until the vegetables are done."
+      },
+      {
+        "at": 5,
+        "title": "Mix the lemon yoghurt",
+        "mins": 3,
+        "text": "Stir the yoghurt with the juice of half the lemon, the rest of the zest and the rest of the parsley."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Serve the meatballs and sauce with the roast vegetables and lemon yoghurt."
+      }
     ],
     "baby": "Meatballs squashed, soft broccoli, carrot and potato, a little sauce and lemon yoghurt. No salt, no chilli.",
     "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. The potatoes, broccoli and carrot are roasted for eating fresh, not for reheating.",
@@ -2011,7 +2422,7 @@
     "title": "Slow cooker pulled pork soft tacos with slaw (extra portions for the freezer)",
     "type": "dinner",
     "cuisine": "Mexican-inspired",
-    "time": "15 min prep, 6 to 7 h low or 4 to 5 h high",
+    "time": "30 min hands-on, plus 6 to 7 h on low or 4 to 5 h on high",
     "serves": "3.5 adult serves: 2 tonight (plus a couple of spoonfuls for the baby), 1 packed portion and a half portion for the freezer",
     "allergens": [
       "wheat",
@@ -2035,15 +2446,62 @@
       "black pepper"
     ],
     "steps": [
-      "By 09:30: slice the onion and crush the garlic. Rub the pork with the cumin, paprika, coriander and black pepper and put it in the slow cooker with the onion, garlic and stock.",
-      "Cook for 6 to 7 hours on low or 4 to 5 hours on high, until the pork shreds easily. Shred it in its juices.",
-      "Set aside 1.5 serves (about 3/7 of the pork, with some juices): one full portion in one container and a half portion in another. Cool, refrigerate within 2 hours, then freeze.",
-      "Shred 100 g of the cabbage and stir it through 0.5 cup of the yoghurt with the juice of 1 lime. Heat the corn, mash the avocado and warm 4 tortillas.",
-      "Serve as tacos, or as bowls with the tortillas on the side.",
-      "Friday night: move the full frozen portion to the fridge. Saturday morning: make a small slaw (75 g cabbage, 2 tbsp yoghurt, a squeeze of the other half lime), and pack the pork, slaw and 3 tortillas separately. Reheat the pork once, until steaming hot all the way through."
+      {
+        "at": {
+          "low": 455,
+          "high": 320
+        },
+        "title": "Load the slow cooker",
+        "mins": 15,
+        "text": "Slice the onion and crush the garlic. Cut the pork into 2 or 3 fist-sized chunks and rub with the cumin, paprika, ground coriander and black pepper. Put it all in the slow cooker with the stock. It will look like very little liquid, but the pork makes its own."
+      },
+      {
+        "at": {
+          "low": 440,
+          "high": 305
+        },
+        "title": "Switch it on",
+        "text": {
+          "low": "Cook on LOW for 6 to 7 hours with the lid on.",
+          "high": "Cook on HIGH for 4 to 5 hours with the lid on."
+        },
+        "on": true
+      },
+      {
+        "at": 20,
+        "title": "Shred the pork",
+        "mins": 5,
+        "text": "The pork is ready when it falls apart with two forks. Turn the cooker off and shred the pork in its juices."
+      },
+      {
+        "at": 15,
+        "title": "Make the slaw and sides",
+        "mins": 12,
+        "text": "Shred 100 g of the cabbage and mix with 0.5 cup of the yoghurt and the juice of 1 lime. Heat the corn, mash the avocado and warm 4 of the tortillas."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Keep a bit over half the pork (about 4/7) for tonight. Serve as tacos, or as bowls with the tortillas on the side."
+      },
+      {
+        "when": "After dinner",
+        "title": "Freeze the rest",
+        "text": "Split the leftover pork and some juices into two containers: one full portion (about two thirds of what is left) and one half portion. Cool, refrigerate within 2 hours, then freeze."
+      },
+      {
+        "when": "The night before the packed meal",
+        "title": "Thaw the full portion",
+        "text": "Move the full portion from the freezer to the fridge."
+      },
+      {
+        "when": "The morning of the packed meal",
+        "title": "Pack it",
+        "text": "Mix the other 75 g of cabbage with 2 tbsp of yoghurt and a squeeze of lime. Pack the pork, slaw and 3 tortillas separately. Reheat the pork once, until steaming hot all the way through."
+      }
     ],
     "baby": "Shredded soft pork, avocado and corn off the cob, tortilla in strips to scoop, and slaw cut very fine. No salt, no chilli.",
-    "notes": "Start the slow cooker after breakfast. Scaled up from the 6 Dec recipe (500 g pork for 2 serves) to 3.5 serves: 2 tonight, 1 packed portion and a half portion for the freezer. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
+    "notes": "Scaled up from the 6 Dec recipe (500 g pork for 2 serves) to 3.5 serves: 2 tonight, 1 packed portion and a half portion for the freezer. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
     "short": "Pulled pork tacos (extra)",
     "temp": "hot"
   },
@@ -2052,7 +2510,7 @@
     "title": "Slow cooker Tuscan chicken and spinach orzo",
     "type": "dinner",
     "cuisine": "Italian",
-    "time": "20 min prep, 4 h high or 6 h low, plus 30 min for the orzo",
+    "time": "30 min hands-on, plus 4.5 h on high or 6.5 h on low",
     "serves": "2 adult serves (tonight, and a packed portion tomorrow), plus a couple of spoonfuls for the baby",
     "allergens": [
       "wheat",
@@ -2078,11 +2536,57 @@
       "black pepper"
     ],
     "steps": [
-      "After lunch: slice the onion, crush the garlic, cut the chicken into large chunks, halve the tomatoes and grate the zucchini. Put them in the slow cooker with the tomato paste, oregano, thyme, black pepper and 2 cups of the stock. Cook for 4 hours on high or 6 hours on low.",
-      "Shred or break up the chicken. Stir in the orzo and the other 1.5 cups of stock, cook on high for 30 minutes, stirring once, until the orzo is tender.",
-      "Turn the cooker off. Stir in the spinach, yoghurt, the juice of the lemon and the chopped parsley.",
-      "Take the baby's portion out, then add the parmesan to the adults' bowls.",
-      "Pack a portion for the next day and refrigerate within 2 hours. Loosen with a splash of stock and reheat once, until steaming hot all the way through."
+      {
+        "at": {
+          "low": 425,
+          "high": 305
+        },
+        "title": "Load the slow cooker",
+        "mins": 20,
+        "text": "Slice the onion, crush the garlic, cut the chicken into large chunks, halve the tomatoes and grate the zucchini. Put them in the slow cooker with the tomato paste, oregano, thyme, black pepper and 2 cups of the stock."
+      },
+      {
+        "at": {
+          "low": 405,
+          "high": 285
+        },
+        "title": "Switch it on",
+        "text": {
+          "low": "Cook on LOW for 6 hours with the lid on.",
+          "high": "Cook on HIGH for 4 hours with the lid on."
+        },
+        "on": true
+      },
+      {
+        "at": 45,
+        "title": "Add the orzo",
+        "mins": 30,
+        "text": {
+          "low": "Break up the chicken with two forks. Stir in the orzo and the other 1.5 cups of stock, turn the cooker up to HIGH and cook for 30 minutes, stirring once halfway.",
+          "high": "Break up the chicken with two forks. Stir in the orzo and the other 1.5 cups of stock and cook on HIGH for 30 minutes, stirring once halfway."
+        }
+      },
+      {
+        "at": 10,
+        "title": "Finish",
+        "mins": 5,
+        "text": "Check the orzo is tender, then turn the cooker off. Stir in the spinach until it wilts, then the yoghurt, the juice of the lemon and the chopped parsley."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then add the parmesan to the adults' bowls."
+      },
+      {
+        "when": "After dinner",
+        "title": "Pack tomorrow's portion",
+        "text": "Put it in a container and refrigerate within 2 hours."
+      },
+      {
+        "when": "The next day",
+        "title": "Reheat",
+        "text": "Loosen with a splash of stock and reheat once, until steaming hot all the way through."
+      }
     ],
     "baby": "Chicken shredded small, orzo as it is, soft tomato and zucchini, spinach stirred in. No salt, no parmesan, no chilli.",
     "notes": "Serves 2 adults tonight plus a packed portion for tomorrow, so cook the full amount. The orzo thickens overnight. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
@@ -2094,7 +2598,7 @@
     "title": "Air fryer ginger-lime salmon rice bowl with cucumber, avocado and edamame",
     "type": "dinner",
     "cuisine": "Asian-inspired",
-    "time": "25 min",
+    "time": "30 min",
     "serves": "1 adult (generous), plus a couple of spoonfuls for the baby",
     "allergens": [
       "fish",
@@ -2119,10 +2623,46 @@
       "black pepper"
     ],
     "steps": [
-      "Thaw the salmon in the fridge overnight. Grate the ginger, crush the garlic, mix with the juice of half the lime and brush over the salmon. Cook the rice (0.33 cup rice, 0.66 cup water, about 12 minutes). Thaw the edamame.",
-      "Air fry the salmon at 190 C for 8 to 10 minutes until it flakes.",
-      "Whisk the yoghurt, tahini, the juice of the other half lime and black pepper, with a splash of water to loosen. Slice the cucumber and avocado and grate the carrot.",
-      "Build the bowl with rice, salmon, cucumber, avocado, edamame, carrot and dressing. Take the baby's portion out, then add the soy sauce to the adult bowl."
+      {
+        "when": "The night before",
+        "title": "Thaw the salmon",
+        "text": "Move the salmon from the freezer to the fridge."
+      },
+      {
+        "at": 30,
+        "title": "Start the rice",
+        "mins": 15,
+        "text": "Put the rice in a small pot with 0.66 cup water. Bring to the boil, then cover and simmer on low for about 12 minutes. Turn off the heat and leave the lid on until serving."
+      },
+      {
+        "at": 27,
+        "title": "Glaze the salmon",
+        "mins": 5,
+        "text": "While the rice cooks, grate the ginger, crush the garlic and mix with the juice of half the lime. Brush it over the salmon."
+      },
+      {
+        "at": 20,
+        "title": "Salmon into the air fryer",
+        "mins": 10,
+        "text": "Air fry at 190 C for 8 to 10 minutes, until it flakes easily."
+      },
+      {
+        "at": 18,
+        "title": "Prep the toppings",
+        "mins": 8,
+        "text": "While the salmon cooks, cover the edamame with boiling water for 5 minutes, then drain. Slice the cucumber and avocado and grate the carrot."
+      },
+      {
+        "at": 8,
+        "title": "Mix the dressing",
+        "mins": 3,
+        "text": "Whisk the yoghurt, tahini, juice of the other half lime and black pepper with a splash of water."
+      },
+      {
+        "at": 0,
+        "title": "Build the bowl",
+        "text": "Top the rice with the salmon, cucumber, avocado, edamame, carrot and dressing. Take the baby's portion out and check it for bones, then add the soy sauce to the adult bowl."
+      }
     ],
     "baby": "Salmon flaked with bones checked, rice clumps, avocado, squashed edamame, soft carrot and dressing on the side. No soy sauce, no salt, no chilli.",
     "notes": "One generous adult serve plus the baby. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
@@ -2153,8 +2693,22 @@
       "2 tbsp frozen berries"
     ],
     "steps": [
-      "Thaw and mash the berries and crush the Weet-Bix.",
-      "Mix everything, loosen with breast milk and leave in the fridge overnight."
+      {
+        "when": "The night before",
+        "title": "Mix the oats",
+        "mins": 5,
+        "text": "Thaw and mash the berries and crush the Weet-Bix. Mix with everything else and loosen with breast milk until soft and thick."
+      },
+      {
+        "when": "The night before",
+        "title": "Chill",
+        "text": "Cover and leave in the fridge overnight."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Stir and add a splash more breast milk if it has set too thick."
+      }
     ],
     "baby": "Soft and thick enough to scoop.",
     "notes": "The loved overnight oats with a spoon of infant cereal added for iron.",
@@ -2184,9 +2738,29 @@
       "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Beat the egg with the finely chopped spinach and cook in the oil until set through. Cut into strips.",
-      "Toast the sourdough, scrape a thin layer of goat's cheese over it, top with the mashed avocado and cut into fingers.",
-      "Stir the cereal through the yoghurt."
+      {
+        "at": 10,
+        "title": "Cook the egg",
+        "mins": 5,
+        "text": "Chop the spinach finely and beat it with the egg. Cook in the oil over medium heat until set all the way through."
+      },
+      {
+        "at": 8,
+        "title": "Toast and yoghurt",
+        "mins": 3,
+        "text": "While the egg cooks, toast the sourdough and stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 4,
+        "title": "Top the toast",
+        "mins": 3,
+        "text": "Scrape a thin layer of goat's cheese over the toast, then top with the mashed avocado."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the egg into strips and the toast into fingers."
+      }
     ],
     "baby": "Egg strips and toast fingers, cereal yoghurt on the side.",
     "notes": "Check the goat's cheese label for the lowest-salt spreadable one and use a thin scrape only.",
@@ -2217,10 +2791,34 @@
       "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Thaw the prawns in the fridge overnight and mince them finely.",
-      "Cook the prawns in the oil with a little crushed garlic until cooked through, then add a squeeze of lime.",
-      "Toast the sourdough, scrape a thin layer of goat's cheese over it and top with the mashed avocado and the prawns. Cut into fingers.",
-      "Stir the cereal through the yoghurt."
+      {
+        "when": "The night before",
+        "title": "Thaw the prawns",
+        "text": "Move the prawns from the freezer to the fridge."
+      },
+      {
+        "at": 10,
+        "title": "Cook the prawns",
+        "mins": 6,
+        "text": "Mince the prawns finely. Cook in the oil with a little of the garlic, crushed, over medium heat until cooked through. Take off the heat and add a squeeze of lime."
+      },
+      {
+        "at": 5,
+        "title": "Toast and yoghurt",
+        "mins": 2,
+        "text": "Toast the sourdough and stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 3,
+        "title": "Top the toast",
+        "mins": 3,
+        "text": "Scrape a thin layer of goat's cheese over the toast, then top with the mashed avocado and the prawns."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut into fingers, with the cereal yoghurt on the side."
+      }
     ],
     "baby": "Prawn finely minced and cooked through, on toast fingers, cereal yoghurt on the side.",
     "notes": "Check the goat's cheese label for the lowest-salt spreadable one and use a thin scrape only.",
@@ -2253,9 +2851,35 @@
       "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Thaw the edamame. Drain the salmon and check for bones. Mash the salmon, edamame and avocado with a squeeze of lime.",
-      "Thin the tahini with a little water. Toast the sourdough, scrape a thin layer of goat's cheese over it, top with the smash and drizzle with the tahini. Cut into fingers.",
-      "Stir the cereal through the yoghurt."
+      {
+        "at": 10,
+        "title": "Soften the edamame",
+        "mins": 5,
+        "text": "Cover the edamame with boiling water for 5 minutes, then drain."
+      },
+      {
+        "at": 8,
+        "title": "Toast, tahini and yoghurt",
+        "mins": 3,
+        "text": "While it soaks, toast the sourdough, thin the tahini with a little water, and stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 5,
+        "title": "Make the smash",
+        "mins": 3,
+        "text": "Drain the salmon and check for bones. Mash with the edamame, avocado and a squeeze of lime."
+      },
+      {
+        "at": 2,
+        "title": "Top the toast",
+        "mins": 2,
+        "text": "Scrape a thin layer of goat's cheese over the toast, add the smash and drizzle with the tahini."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut into fingers, with the cereal yoghurt on the side."
+      }
     ],
     "baby": "Smash on toast fingers, cereal yoghurt on the side.",
     "notes": "Check the goat's cheese label for the lowest-salt spreadable one and use a thin scrape only.",
@@ -2266,7 +2890,7 @@
     "title": "Banana, oat and egg pancakes with peanut butter and almond meal",
     "type": "breakfast",
     "cuisine": "Baby breakfast",
-    "time": "10 min",
+    "time": "12 min",
     "serves": "1 baby serve",
     "allergens": [
       "egg",
@@ -2288,9 +2912,29 @@
       "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Mash the banana and crush the Weet-Bix. Mix with the egg, oats, peanut butter and almond meal.",
-      "Cook small pancakes in the oil until set through.",
-      "Stir the cereal through the yoghurt."
+      {
+        "at": 12,
+        "title": "Mix the batter",
+        "mins": 4,
+        "text": "Mash the banana and crush the Weet-Bix. Mix with the egg, oats, peanut butter and almond meal."
+      },
+      {
+        "at": 8,
+        "title": "Cook the pancakes",
+        "mins": 7,
+        "text": "Cook small pancakes in the oil over medium heat until set all the way through, turning once."
+      },
+      {
+        "at": 4,
+        "title": "Mix the cereal yoghurt",
+        "mins": 1,
+        "text": "Stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the pancakes into strips, with the cereal yoghurt on the side."
+      }
     ],
     "baby": "Soft pancake strips, cereal yoghurt on the side.",
     "notes": "",
