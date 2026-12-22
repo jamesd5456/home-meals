@@ -15,4 +15,8 @@ Recipe steps: write new dinner and breakfast cards with timed steps, not one par
 - Slow cooker cards give both settings: `at` and `text` can be `{ "low": ..., "high": ... }`, and the switch-on step has `"on": true`, which puts its time on the Today page.
 Older cards still have plain text steps and work as they are; convert one when it comes back into a plan. `npm test` checks that timed steps are complete and in order.
 
+Night-before jobs: put them in the recipe as a step with `"when": "The night before"` (title starting "Thaw ..." or "Mix/Make ..."). The site then flags the meal and lists the job under "Before bed tonight" on the evening before. Add an `evening` prep line in `data/plan.json` only for something the recipe doesn't cover (such as thawing a packed portion) or to give an amount.
+
+Likes and change notes: likes are rows in Supabase `meal_checks` with `list_key = 'liked'` and `item_key` = recipe id (`checked` true means liked). "What we'd change" notes are in `meal_notes` (`recipe_key` = recipe id). So never change a recipe's id. Read both before planning; when a liked meal is repeated, apply its notes to the card.
+
 Dish pictures are drawn by `js/plate.js` from the ingredient lines, so a new recipe needs no image. If a new ingredient should show on the plate, add it to `FOODS` there.

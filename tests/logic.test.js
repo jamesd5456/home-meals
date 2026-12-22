@@ -6,7 +6,7 @@ import {
   classifyNight, parseForecast, suggestSwap,
   parseQty, currentListIndex, classifyExtra, sectionForAisle, buildGroups, isDoubleTap, compareTicked,
   mondayOfISO, firstCalendarMonday, matchesSearch, needsSlowCooker, slowCookerDay,
-  clockBefore, cookSettings, fmtMins, startTimes, stepsFor,
+  clockBefore, cookSettings, fmtMins, startTimes, stepsFor, bedtimeJobs, nightBefore,
 } from "../js/logic.js";
 
 // dates
@@ -240,3 +240,29 @@ for (const r of JSON.parse(readFileSync(new URL("../data/recipes.json", import.m
   }
 }
 console.log("recipe step tests passed");
+
+// night-before jobs: the plan's own, plus anything tomorrow's recipes need that the plan left out
+const nbRecipes = {
+  oats: { time: "5 min", steps: [{ when: "The night before", title: "Mix the oats", text: "Mix." }] },
+  prawn: { time: "10 min", steps: [{ when: "The night before", title: "Thaw the prawns", text: "Move." }] },
+  old: { time: "5 min, made the night before", steps: ["Mix."] },
+  quick: { time: "5 min", steps: ["Toast."] },
+};
+const nbPlan = [
+  { date: "2026-12-20", dinner: "quick", prep: [{ when: "evening", text: "Make tomorrow's overnight oats." }, { when: "evening", text: "Freeze the prawns." }] },
+  { date: "2026-12-21", breakfast: "oats", dinner: "prawn" },
+  { date: "2026-12-22", breakfast: "old", dinner: "prawn" },
+  { date: "2026-12-23", breakfast: "quick" },
+];
+const texts = (iso) => bedtimeJobs(nbPlan, nbRecipes, iso).map((j) => [j.text, j.recipe]);
+assert.deepEqual(texts("2026-12-20"), [
+  ["Make tomorrow's overnight oats.", "oats"], // listed once, linked to its recipe
+  ["Freeze the prawns.", undefined], // freezing isn't thawing
+  ["Thaw the prawns for tomorrow's dinner.", "prawn"],
+]);
+assert.deepEqual(texts("2026-12-21"), [["Make it for tomorrow's breakfast.", "old"]]); // no thaw for a leftovers night
+assert.deepEqual(texts("2026-12-22"), []);
+assert.equal(new Set(bedtimeJobs(nbPlan, nbRecipes, "2026-12-20").map((j) => j.key)).size, 3);
+assert.deepEqual(nightBefore(nbRecipes.prawn), { kind: "thaw", title: "Thaw the prawns" });
+assert.equal(nightBefore(nbRecipes.quick), null);
+console.log("night-before tests passed");

@@ -2,6 +2,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY, FORTNIGHT_BUDGET } from "./config.js";
 import {
   addDaysISO,
   ageDays,
+  bedtimeJobs,
   buildGroups,
   classifyNight,
   parseForecast,
@@ -19,6 +20,7 @@ import {
   isDoubleTap,
   matchesSearch,
   needsSlowCooker,
+  nightBefore,
   nightRunStatus,
   parseQty,
   sectionForAisle,
@@ -548,6 +550,8 @@ function startRealtime() {
       if (payload.eventType === "DELETE") applyRemoteTick({ ...row, checked: false });
       else applyRemoteTick(row);
       if (row.list_key === "cleared") drawExtras(); // the other phone cleared its ticked-off items
+      else if (row.list_key === LIKED) refreshLikes();
+      else if (row.list_key === JOBS) currentPage() === "today" && redrawWhenIdle();
       else refreshTicks();
     })
     .subscribe();
@@ -696,6 +700,95 @@ function recipeLink(id, short) {
   return h("a", { href: `#/recipe/${id}` }, short ? r.short || r.title : r.title);
 }
 
+// Likes are stored as ticks under the list key "liked", so they sync between phones with no extra database setup.
+const LIKED = "liked";
+
+function isLiked(id) {
+  return isChecked(LIKED, id);
+}
+
+function likeButton(id) {
+  const label = h("span", null, "");
+  const btn = h(
+    "button",
+    {
+      type: "button",
+      class: "like",
+      "data-like": id,
+      onclick: () => {
+        const on = !isLiked(id);
+        setChecked(LIKED, id, on);
+        refreshLikes();
+        if (!state.syncing && !state.user) setStatus("Saved on this phone only. Log in to share it.");
+      },
+    },
+    heart(),
+    label
+  );
+  paintLike(btn);
+  return btn;
+}
+
+function heart() {
+  const el = h("span", { class: "heart", "aria-hidden": "true" });
+  el.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 20.5C5 15.5 3 12 3 8.8A4.8 4.8 0 0 1 12 6.5a4.8 4.8 0 0 1 9 2.3c0 3.200-2 6.700-9 11.700z"/></svg>';
+  return el;
+}
+
+function paintLike(btn) {
+  const on = isLiked(btn.dataset.like);
+  btn.setAttribute("aria-pressed", String(on));
+  btn.lastChild.textContent = on ? "Liked" : "Like";
+}
+
+function refreshLikes() {
+  document.querySelectorAll("button[data-like]").forEach(paintLike);
+}
+
+// Bold label on anything that has to be started the night before.
+function nightBadge(recipe) {
+  const need = nightBefore(recipe);
+  return need ? h("strong", { class: "nightbefore" }, need.kind === "thaw" ? "THAW NIGHT BEFORE" : "MAKE NIGHT BEFORE") : null;
+}
+
+// "Before bed tonight": one tick per job, shared between phones. It moves to the top of the page from 5 pm.
+const JOBS = "jobs";
+
+function bedtimeCard(iso) {
+  const jobs = bedtimeJobs(state.plan, state.byId, iso);
+  if (!jobs.length) return null;
+  const card = h("article", { class: "card bedtime" });
+  const draw = () => {
+    const left = jobs.filter((j) => !isChecked(JOBS, j.key)).length;
+    card.classList.toggle("all-done", !left);
+    card.replaceChildren(
+      h("h3", null, left ? "Before bed tonight" : "Before bed tonight: all done"),
+      ...jobs.map((j) =>
+        h(
+          "div",
+          { class: "job" },
+          h(
+            "label",
+            null,
+            h("input", {
+              type: "checkbox",
+              checked: isChecked(JOBS, j.key),
+              onchange: (e) => {
+                setChecked(JOBS, j.key, e.target.checked);
+                draw();
+              },
+            }),
+            h("span", null, j.text)
+          ),
+          j.recipe ? h("a", { href: `#/recipe/${j.recipe}` }, "Recipe") : null
+        )
+      )
+    );
+  };
+  draw();
+  return card;
+}
+
 function slowBadge(show) {
   return show ? h("strong", { class: "slowcooker" }, "SLOW COOKER") : null;
 }
@@ -756,12 +849,23 @@ function dayHeading(day, before) {
   return h("h3", { class: "day-head" }, before || null, fmtDate(day.date), shiftChip(day.date), weatherChip(day.date));
 }
 
+// The second night of the same dinner is leftovers, so nothing needs starting for it.
+function leftoverNight(day) {
+  return state.plan.some((d) => d.date === addDaysISO(day.date, -1) && d.dinner === day.dinner);
+}
+
 function dayMeals(day) {
   const slow = slowCookerDay(state.plan, state.byId, day);
   return [
-    day.dinner ? mealRow("Dinner", day.dinner, slowBadge(slow)) : null,
-    day.breakfast ? mealRow("Baby breakfast", day.breakfast) : null,
+    day.dinner ? mealRow("Dinner", day.dinner, [slowBadge(slow), " ", leftoverNight(day) ? null : nightBadge(state.byId[day.dinner])]) : null,
+    day.breakfast ? mealRow("Baby breakfast", day.breakfast, nightBadge(state.byId[day.breakfast])) : null,
   ];
+}
+
+// Plan pages: the before-bed jobs sit on the evening they have to be done, not on the day the food is eaten.
+function bedtimeLine(iso) {
+  const jobs = bedtimeJobs(state.plan, state.byId, iso);
+  return jobs.length ? h("div", { class: "bedline" }, h("strong", null, "Before bed: "), jobs.map((j) => j.text).join(" ")) : null;
 }
 
 function dayCard(day) {
@@ -770,6 +874,7 @@ function dayCard(day) {
     { class: "card" + (day.date === localISO() ? " is-today" : "") },
     dayHeading(day),
     dayMeals(day),
+    bedtimeLine(day.date),
     chips(dayAllergens(day)),
     weatherNote(day.date),
     day.note ? h("p", { class: "note" }, day.note) : null
@@ -840,7 +945,7 @@ function hero(day, heading) {
             h("h2", null, h("a", { href: `#/recipe/${r.id}` }, r.title)),
             slowBadge(slowCookerDay(state.plan, state.byId, day)),
             leftovers ? null : startLine(r),
-            h("a", { class: "btn hero-btn", href: `#/recipe/${r.id}` }, "Open the recipe")
+            h("div", { class: "hero-actions" }, h("a", { class: "btn", href: `#/recipe/${r.id}` }, "Open the recipe"), likeButton(r.id))
           ),
           plate(r.id, "hero-plate")
         )
@@ -852,7 +957,7 @@ function hero(day, heading) {
 function todayDetails(day) {
   const dinner = state.byId[day.dinner];
   const advice = shiftAdvice(state.roster[day.date]);
-  const jobs = prepList(groupPrep(day.prep).filter((g) => g.when !== "night-before"));
+  const jobs = prepList(groupPrep(day.prep).filter((g) => !["night-before", "evening"].includes(g.when)));
   return [
     advice || day.jamesMeal
       ? h(
@@ -884,8 +989,7 @@ function tomorrowCard(day) {
     dayHeading(day, h("span", null, "Tomorrow,")),
     dayMeals(day),
     !day.dinner && day.note ? h("p", { class: "note" }, day.note) : null,
-    weatherNote(day.date),
-    prepList(groupPrep(day.prep).filter((g) => g.when === "night-before"))
+    weatherNote(day.date)
   );
 }
 
@@ -903,12 +1007,16 @@ function viewToday() {
     }
   }
   const tomorrow = day.date === today ? state.plan.find((d) => d.date === addDaysISO(today, 1)) : null;
+  const bed = bedtimeCard(day.date);
+  const evening = day.date === today && new Date().getHours() >= 17;
   const hint =
     !state.syncing && state.supabase && !state.user ? h("p", { class: "note" }, "Log in to see your shift and night runs here.") : null;
   return h(
     "section",
     null,
+    evening ? bed : null,
     hero(day, heading),
+    evening ? null : bed,
     nightBanner(true),
     todayDetails(day),
     tomorrow ? tomorrowCard(tomorrow) : null,
@@ -951,7 +1059,8 @@ function viewCalendar() {
               : null,
             p && p.breakfast
               ? h("div", { class: "cal-meal" }, h("span", { class: "label" }, "Baby breakfast"), recipeLink(p.breakfast, true))
-              : null
+              : null,
+            bedtimeLine(iso)
           ),
           p && p.dinner ? plate(p.dinner, "cal-plate") : null
         )
@@ -1023,7 +1132,8 @@ function recipeCard(r) {
     "a",
     { class: "card recipe-card", href: `#/recipe/${r.id}` },
     plate(r.id),
-    h("span", { class: "meal-text" }, h("span", { class: "meal-name" }, r.title), h("span", { class: "note" }, `${r.cuisine}, ${r.time}`), slowBadge(needsSlowCooker(r)))
+    h("span", { class: "meal-text" }, h("span", { class: "meal-name" }, r.title), h("span", { class: "note" }, `${r.cuisine}, ${r.time}`), slowBadge(needsSlowCooker(r)), " ", nightBadge(r)),
+    isLiked(r.id) ? h("span", { class: "liked-mark", role: "img", "aria-label": "Liked" }, heart()) : null
   );
 }
 
@@ -1035,15 +1145,16 @@ function viewRecipes() {
     const needle = q.trim().toLowerCase();
     const rows = state.recipes.filter(
       (r) =>
-        (type === "all" || r.type === type) &&
+        (type === "all" || (type === "liked" ? isLiked(r.id) : r.type === type)) &&
         (!needle || (r.title + " " + r.cuisine + " " + r.ingredients.join(" ")).toLowerCase().includes(needle))
     );
     // Newest cards first: they're the ones being cooked now.
-    list.replaceChildren(...(rows.length ? rows.reverse().map(recipeCard) : [h("p", { class: "muted" }, "No recipes match.")]));
+    list.replaceChildren(...(rows.length ? rows.reverse().map(recipeCard) : [h("p", { class: "muted" }, type === "liked" && !needle ? "Nothing liked yet. Open a recipe and tap the heart." : "No recipes match.")]));
     tabs.replaceChildren(
       tabBar(
         [
           ["all", "All"],
+          ["liked", "Liked"],
           ["dinner", "Dinners"],
           ["breakfast", "Baby breakfasts"],
           ["basics", "Basics"],
@@ -1152,7 +1263,7 @@ function viewRecipe(id) {
       h(
         "div",
         { class: "hero-body" },
-        h("div", { class: "hero-text" }, h("h2", null, r.title), slowBadge(needsSlowCooker(r)), h("p", { class: "hero-note" }, r.time), h("p", { class: "hero-note" }, r.serves)),
+        h("div", { class: "hero-text" }, h("h2", null, r.title), slowBadge(needsSlowCooker(r)), " ", nightBadge(r), h("p", { class: "hero-note" }, r.time), h("p", { class: "hero-note" }, r.serves), h("div", { class: "hero-actions" }, likeButton(r.id))),
         plate(r.id, "hero-plate")
       )
     ),
@@ -1169,12 +1280,12 @@ function viewRecipe(id) {
         "div",
         { class: "recipe-main" },
         h("div", { class: "card" }, h("h3", null, "Method"), methodBlock(r), r.notes ? h("p", { class: "note" }, r.notes) : null),
-        h("div", { class: "card notes-card" }, h("h3", null, "Your notes"), notesBox)
+        h("div", { class: "card notes-card" }, h("h3", null, "What we'd change"), notesBox)
       )
     )
   );
   if (state.supabase && state.user) loadNotes(id, notesBox);
-  else notesBox.append(h("p", { class: "muted" }, state.syncing ? "Loading notes..." : "Log in to see and add shared notes."));
+  else notesBox.append(h("p", { class: "muted" }, state.syncing ? "Loading notes..." : "Log in to note changes for next time."));
   return view;
 }
 
@@ -1191,14 +1302,14 @@ async function loadNotes(recipeId, box) {
   }
   const items = data.length
     ? data.map((n) => h("p", { class: "note-item" }, n.note))
-    : [h("p", { class: "muted" }, "No notes yet.")];
+    : [h("p", { class: "muted" }, "Nothing yet. Claude reads these before planning this meal again.")];
   box.replaceChildren(...items, noteForm(recipeId, box));
 }
 
 function noteForm(recipeId, box) {
   const input = h("input", {
     type: "text",
-    placeholder: "Add a note, e.g. less chilli next time",
+    placeholder: "e.g. more lime, less rice",
     maxlength: "300",
   });
   return h(

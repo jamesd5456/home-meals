@@ -132,7 +132,7 @@ export const PREP_LABELS = {
   morning: "This morning",
   midday: "Around midday",
   day: "During the day",
-  evening: "This evening",
+  evening: "Before bed",
   "after-dinner": "After dinner",
   "night-before": "Tonight, for tomorrow",
 };
@@ -390,4 +390,34 @@ export function startTimes(recipe, meal) {
     const step = timed.find((s) => s.on) || timed[0];
     return step ? [{ setting, time: clockBefore(meal, step.at) }] : [];
   });
+}
+
+/* ---------- jobs for the night before ---------- */
+
+// What a recipe needs done the night before: { kind: "make" | "thaw", title }, or null.
+export function nightBefore(recipe) {
+  if (!recipe) return null;
+  const step = (recipe.steps || []).find((s) => s.when === "The night before");
+  if (step) return { kind: /^thaw/i.test(step.title) ? "thaw" : "make", title: step.title };
+  return /night before/i.test(recipe.time || "") ? { kind: "make", title: "Make it" } : null; // older cards
+}
+
+// Everything to do before bed on `iso`: the plan's own evening jobs, plus anything tomorrow's recipes need
+// that the plan forgot to mention. Returns [{ key, text, recipe? }]; `key` is what its tick is saved under.
+export function bedtimeJobs(plan, byId, iso) {
+  const today = plan.find((d) => d.date === iso) || {};
+  const tomorrow = plan.find((d) => d.date === addDaysISO(iso, 1)) || {};
+  const jobs = [
+    ...(today.prep || []).filter((p) => p.when === "evening"),
+    ...(tomorrow.prep || []).filter((p) => p.when === "night-before"),
+  ].map((p) => ({ text: p.text }));
+  for (const [meal, id] of [["breakfast", tomorrow.breakfast], ["dinner", tomorrow.dinner]]) {
+    const need = nightBefore(byId[id]);
+    if (!need || (meal === "dinner" && today.dinner === id)) continue; // second night of the same dinner is leftovers
+    const food = need.kind === "make" ? "make" : need.title.split(" ").pop().toLowerCase().replace(/s$/, "");
+    const listed = jobs.find((j) => (need.kind === "make" ? /^make\b/i.test(j.text) : /thaw|fridge/i.test(j.text) && j.text.toLowerCase().includes(food)));
+    if (listed) listed.recipe = listed.recipe || id;
+    else jobs.push({ text: `${need.title} for tomorrow's ${meal}.`, recipe: id });
+  }
+  return jobs.map((j) => ({ ...j, key: `${iso}:${j.text.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60)}` }));
 }
