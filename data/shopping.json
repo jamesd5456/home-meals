@@ -2,9 +2,9 @@
   {
     "id": "shop",
     "title": "Shopping list",
-    "covers": "Mon 21 to Sun 27 Dec",
-    "shops": "Sun 20 Dec (Mon 21 to Sun 27)",
-    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Dinners are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $100 to $150 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the salmon and prawns on Sunday.",
+    "covers": "Mon 28 Dec to Sun 3 Jan",
+    "shops": "Sun 27 Dec (Mon 28 Dec to Sun 3 Jan)",
+    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Dinners are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $120 to $165 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the chicken, salmon, pork and beef on Sunday, and keep the prawns frozen.",
     "items": [
       {
         "id": "w1-capsicum",
@@ -1625,6 +1625,386 @@
       {
         "id": "d2127-51",
         "text": "Berries*, 2 tbsp (Mon breakfast)",
+        "section": "frozen"
+      },
+      {
+        "id": "d2803-01",
+        "text": "Brown onions*, 4 (Mon, Wed, Sat, Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-02",
+        "text": "Red onion*, 1 (0.5 needed: Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-03",
+        "text": "Garlic*, 20 cloves (19.5 needed: Mon, Wed, Thu, Fri, Sat, Sat breakfast, Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-04",
+        "text": "Ginger, 50 g (Wed, Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-05",
+        "text": "Lemongrass, 2 stalks (Wed)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-06",
+        "text": "Makrut lime leaves, 4 leaves (Wed; smallest pack, the rest freezes)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-07",
+        "text": "Mint, 8.35 tbsp chopped (Wed, Fri, Fri breakfast, Sat; smallest bunch)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-08",
+        "text": "Dill, 2.7 tbsp chopped (Tue breakfast, Thu, Sun breakfast; smallest bunch)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-09",
+        "text": "Spring onions, 2 (Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-10",
+        "text": "Limes, 5 (4.5 needed: Mon, Wed, Fri, Fri breakfast, Sat breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-11",
+        "text": "Lemons*, 2 (Thu, Sat)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-12",
+        "text": "Orange, 1 (Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-13",
+        "text": "Mango, 1 large (Wed breakfast, Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-14",
+        "text": "Banana*, 1 (0.5 needed: Thu breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-15",
+        "text": "Avocados*, 3 (2.75 needed: Mon, Tue breakfast, Fri, Fri breakfast, Sat breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-16",
+        "text": "Red capsicums*, 1 (Mon)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-17",
+        "text": "Tomatoes, 2 (Mon, Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-18",
+        "text": "Cherry tomatoes, 200 g (Thu)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-19",
+        "text": "Lebanese cucumbers, 2 (Thu, Sat)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-20",
+        "text": "Baby cos lettuce, 1 (Mon)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-21",
+        "text": "Broccoli, 300 g (Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-22",
+        "text": "Green beans, 150 g (Wed)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-23",
+        "text": "Carrots*, 4 (3.5 needed: Thu breakfast, Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-24",
+        "text": "Zucchini, 1 (Wed)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-25",
+        "text": "Eggplant, 500 g (Sat)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-26",
+        "text": "Mushrooms, 200 g (Sun)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-27",
+        "text": "Baby spinach*, 300 g (Wed, Thu, Sat, Sun breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-28",
+        "text": "Red cabbage, 150 g (Fri; smallest piece)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-29",
+        "text": "Corn cobs, 2 (Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d2803-30",
+        "text": "Sourdough*, 8 slices (Tue breakfast, Fri breakfast, Sat, Sat breakfast, Sun breakfast)",
+        "section": "bakery"
+      },
+      {
+        "id": "d2803-31",
+        "text": "Eggs*, 3 (Tue breakfast, Thu breakfast, Sun breakfast)",
+        "section": "deli"
+      },
+      {
+        "id": "d2803-32",
+        "text": "Beef mince, 300 g (Mon)",
+        "section": "meat"
+      },
+      {
+        "id": "d2803-33",
+        "text": "Raw peeled prawns*, 40 g (Sat breakfast; buy the smallest frozen pack and keep it frozen)",
+        "section": "meat"
+      },
+      {
+        "id": "d2803-34",
+        "text": "Chicken thigh fillets, 300 g (Wed; freeze on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d2803-35",
+        "text": "Skinless salmon fillets, 300 g (Thu; freeze on Sunday, so buy fish not labelled previously frozen, or a frozen pack)",
+        "section": "meat"
+      },
+      {
+        "id": "d2803-36",
+        "text": "Pork loin steaks, 350 g (Fri; freeze on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d2803-37",
+        "text": "Beef chuck steak, 750 g (Sun; freeze flat in 4 cm chunks on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d2803-38",
+        "text": "Greek yoghurt*, 2.3 cup (Tue breakfast, Wed breakfast, Thu, Thu breakfast, Fri breakfast, Sat, Sat breakfast, Sun breakfast)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2803-39",
+        "text": "Plain unsweetened kefir, 0.75 cup (Mon breakfast, Thu breakfast, Fri; smallest bottle)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2803-40",
+        "text": "Tasty cheese*, 0.65 cup grated (Mon, Thu)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2803-41",
+        "text": "Plain tempeh, 150 g (Wed; smallest pack, lowest salt; freeze any left over)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2803-42",
+        "text": "Sauerkraut, 0.35 cup (Mon; smallest pasteurised low-salt jar)",
+        "section": "dairy"
+      },
+      {
+        "id": "d2803-43",
+        "text": "Small flour tortillas, 6 (Mon)",
+        "section": "aisle-2"
+      },
+      {
+        "id": "d2803-44",
+        "text": "Smooth peanut butter*, 2 tsp (Mon breakfast, Thu breakfast)",
+        "section": "aisle-3"
+      },
+      {
+        "id": "d2803-45",
+        "text": "Rolled oats*, 0.6 cup (Mon breakfast, Thu breakfast)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d2803-46",
+        "text": "Weet-Bix*, 3 (Mon breakfast, Wed breakfast, Thu breakfast)",
+        "section": "aisle-4"
+      },
+      {
+        "id": "d2803-47",
+        "text": "No-salt-added stock*, 6.75 cups (Mon, Wed, Thu, Sat, Sun)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-48",
+        "text": "Tomato paste*, 2 tbsp (Sat, Sun)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-49",
+        "text": "Dried short pasta*, 150 g (Thu)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-50",
+        "text": "Basmati rice*, 1.25 cup (Wed, Sun)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-51",
+        "text": "Jasmine rice cup*, 1 (Fri; 250 g cup)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-52",
+        "text": "Red lentils*, 0.35 cup (Sat)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-53",
+        "text": "Tahini*, 5 tsp (Wed breakfast, Fri breakfast, Sat)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d2803-54",
+        "text": "Coconut milk, 400 ml (Wed)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-55",
+        "text": "Black beans* no added salt, 1 can (Mon)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-56",
+        "text": "Chickpeas* no added salt, 1 can (Sat)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-57",
+        "text": "Crushed tomatoes* no added salt, 1 can (Sat)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-58",
+        "text": "Red salmon no added salt, 1 can (Sun breakfast; 105 g can)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-59",
+        "text": "Low-salt soy sauce*, 1 tbsp (Sun)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-60",
+        "text": "Cooking oil*, 6.75 tbsp (Mon, Tue breakfast, Wed, Thu, Thu breakfast, Fri, Sat, Sat breakfast, Sun breakfast)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d2803-61",
+        "text": "Almond meal*, 2 tsp (Mon breakfast, Thu breakfast)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-62",
+        "text": "Cornflour*, 1 tbsp (Sun)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-63",
+        "text": "Ground cumin*, 1.5 tsp (Mon)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-64",
+        "text": "Smoked paprika*, 2 tsp (Mon, Fri)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-65",
+        "text": "Dried oregano*, 1 tsp (Mon)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-66",
+        "text": "Dried thyme*, 1 tsp (Fri)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-67",
+        "text": "Ground turmeric*, 1 tsp (Wed)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-68",
+        "text": "Ground cinnamon*, 0.9 tsp (Thu breakfast, Fri, Sat)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-69",
+        "text": "Ground allspice, 1.5 tsp (Fri, Sat; new spice)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-70",
+        "text": "Chinese five spice, 1.5 tsp (Sun; new spice, check no added salt)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-71",
+        "text": "Sumac, 1.5 tsp (Thu, Sat; new spice, check no added salt)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-72",
+        "text": "Black pepper* (Wed, Thu, Fri, Sat, Sun; to taste)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d2803-73",
+        "text": "Iron-fortified infant cereal*, 8 tbsp (Mon breakfast, Tue breakfast, Wed breakfast, Thu breakfast, Fri breakfast, Sat breakfast, Sun breakfast)",
+        "section": "baby"
+      },
+      {
+        "id": "d2803-74",
+        "text": "Frozen peas*, 0.65 cup (Tue breakfast, Thu)",
+        "section": "frozen"
+      },
+      {
+        "id": "d2803-75",
+        "text": "Frozen shelled edamame*, 0.35 cup (Fri breakfast)",
+        "section": "frozen"
+      },
+      {
+        "id": "d2803-76",
+        "text": "Frozen berries*, 2 tbsp (Mon breakfast)",
         "section": "frozen"
       }
     ]

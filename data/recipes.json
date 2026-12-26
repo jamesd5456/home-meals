@@ -47,40 +47,77 @@
     "title": "Beef and black bean soft tacos",
     "type": "dinner",
     "cuisine": "Mexican",
-    "time": "25 min",
-    "serves": "4 to 6 serves, with some mince left over",
+    "time": "30 min",
+    "serves": "2 adults, plus a couple of spoonfuls for the baby",
     "allergens": [
       "wheat",
       "dairy"
     ],
-    "iron": "Beef mince and black beans. Capsicum and a squeeze of lemon add vitamin C.",
+    "iron": "Beef mince and black beans. Capsicum, tomato and lime add vitamin C.",
     "ingredients": [
       "1 tbsp oil",
-      "1 onion",
-      "1 capsicum",
+      "1 brown onion",
+      "1 red capsicum",
       "2 garlic cloves",
-      "2 tsp ground cumin",
-      "2 tsp smoked paprika",
-      "1 tsp ground coriander",
-      "500 g beef mince",
-      "1 x 400 g can black beans",
-      "1/2 cup water",
-      "8 small soft tortillas",
-      "1 ripe avocado",
-      "Tasty cheese (1 cup once grated)",
-      "Lettuce and lemon, to serve"
+      "1.5 tsp ground cumin",
+      "1.5 tsp smoked paprika",
+      "1 tsp dried oregano",
+      "300 g beef mince",
+      "1 x 400 g can black beans, no added salt",
+      "0.5 cup no-salt-added stock",
+      "6 small flour tortillas",
+      "1 avocado",
+      "0.5 cup grated tasty cheese",
+      "1 baby cos lettuce",
+      "1 tomato",
+      "1 lime",
+      "0.33 cup sauerkraut (mainly for the adults)"
     ],
     "steps": [
-      "Dice the onion and capsicum small. Heat the oil in a large pan and cook them for 5 minutes.",
-      "Crush the garlic. Add it with the spices and stir for 1 minute.",
-      "Add the mince, break it up, and brown for about 8 minutes.",
-      "Drain and rinse the black beans. Add them with the water and simmer 8 to 10 minutes until thick.",
-      "While it simmers, grate the cheese, shred the lettuce, cut the lemon into wedges and halve and slice the avocado.",
-      "Warm the tortillas and set out the avocado, cheese, lettuce and lemon.",
-      "Set aside about a cup of the mince for a lunch wrap."
+      {
+        "at": 30,
+        "title": "Prep the veg",
+        "mins": 5,
+        "text": "Dice the onion and capsicum small and crush the garlic. Drain and rinse the black beans."
+      },
+      {
+        "at": 25,
+        "title": "Soften the onion and capsicum",
+        "mins": 5,
+        "text": "Cook them in the oil in a large pan over medium heat."
+      },
+      {
+        "at": 20,
+        "title": "Brown the mince",
+        "mins": 7,
+        "text": "Add the garlic, cumin, paprika and oregano and stir for 30 seconds. Add the mince, break it up and brown it all over."
+      },
+      {
+        "at": 13,
+        "title": "Simmer",
+        "mins": 8,
+        "text": "Add the beans and stock, squash some of the beans, and simmer until thick and saucy."
+      },
+      {
+        "at": 12,
+        "title": "Prep the toppings",
+        "mins": 8,
+        "text": "While it simmers, shred the lettuce, dice the tomato, mash the avocado with half the lime, grate the cheese and cut the rest of the lime into wedges. Rinse and drain the sauerkraut."
+      },
+      {
+        "at": 4,
+        "title": "Warm the tortillas",
+        "mins": 3,
+        "text": "Warm them in a dry pan or the microwave."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then build the tacos with sauerkraut on top."
+      }
     ],
-    "baby": "Soft strips of mince with squashed black beans, mashed avocado on tortilla strips, and a little melted cheese. No added salt.",
-    "notes": "Leftover mince keeps in the fridge for up to 3 days.",
+    "baby": "Soft mince with squashed beans, avocado on tortilla strips and a little tomato. Offer two or three strips of rinsed sauerkraut if she's keen. No added salt.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Sized down for 2 adults, with stock instead of water and sauerkraut as a tangy topping.",
     "short": "Beef tacos",
     "temp": "either"
   },
@@ -897,7 +934,7 @@
     "title": "Creamy salmon, spinach and pea pasta with salad",
     "type": "dinner",
     "cuisine": "Italian-inspired",
-    "time": "20 min",
+    "time": "30 min",
     "serves": "2 adults, plus a couple of spoonfuls for the baby",
     "allergens": [
       "fish",
@@ -907,27 +944,71 @@
     "iron": "Salmon and spinach carry the iron here. Lemon and tomato add vitamin C.",
     "ingredients": [
       "150 g short pasta",
-      "250 g skinless salmon fillet (2 small fillets)",
-      "60 g baby spinach",
-      "1/2 cup frozen peas",
-      "1/3 cup Greek yoghurt",
+      "300 g skinless salmon fillets",
+      "80 g baby spinach",
+      "0.5 cup frozen peas",
+      "0.5 cup Greek yoghurt",
       "2 tbsp grated tasty cheese",
-      "1/3 cup no-salt-added stock",
-      "1 garlic clove",
-      "1/2 lemon",
-      "2 tsp cooking oil",
-      "150 g cherry tomatoes",
-      "1 Lebanese cucumber"
+      "0.5 cup no-salt-added stock",
+      "2 garlic cloves",
+      "1 lemon",
+      "2 tbsp dill",
+      "3 tsp oil",
+      "200 g cherry tomatoes",
+      "1 Lebanese cucumber",
+      "0.5 tsp sumac",
+      "black pepper"
     ],
     "steps": [
-      "Boil the pasta to packet time, adding the peas for the last 2 minutes. Drain.",
-      "Air fry the salmon at 190 C for 8 to 10 minutes. Flake it and check for any bones.",
-      "Crush the garlic and soften it in the oil for 30 seconds. Add the stock and simmer for 2 minutes. Take it off the heat and stir in the yoghurt, cheese and the zest and juice of the lemon half.",
-      "Fold the sauce through the pasta, peas, spinach and salmon.",
-      "Halve the tomatoes and slice the cucumber for the salad."
+      {
+        "when": "The night before",
+        "title": "Thaw the salmon",
+        "text": "Move the salmon from the freezer to the fridge."
+      },
+      {
+        "at": 30,
+        "title": "Boil the water and make the salad",
+        "mins": 8,
+        "text": "Put a large pot of water on to boil. Halve the tomatoes, slice the cucumber and toss with 1 tsp of the oil, the sumac and the juice of half the lemon. Chop the dill and crush the garlic."
+      },
+      {
+        "at": 22,
+        "title": "Pasta in",
+        "mins": 11,
+        "text": "Cook the pasta to packet time."
+      },
+      {
+        "at": 20,
+        "title": "Salmon into the air fryer",
+        "mins": 10,
+        "text": "While the pasta cooks, air fry the salmon at 190 C for 8 to 10 minutes, until it flakes easily."
+      },
+      {
+        "at": 11,
+        "title": "Add the peas",
+        "mins": 2,
+        "text": "Tip the peas in with the pasta for 2 minutes, then drain both."
+      },
+      {
+        "at": 8,
+        "title": "Make the sauce",
+        "mins": 4,
+        "text": "In the empty pasta pot, soften the garlic in the other 2 tsp of oil for 30 seconds. Add the stock and simmer for 2 minutes, then take it off the heat and stir in the yoghurt, cheese, dill, black pepper and the zest and juice of the other half lemon."
+      },
+      {
+        "at": 4,
+        "title": "Fold it together",
+        "mins": 3,
+        "text": "Fold in the pasta, peas and spinach until the spinach wilts. Flake in the salmon, checking for bones."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Serve straight away with the salad."
+      }
     ],
-    "baby": "Short pasta she can grip, salmon flaked with bones checked, peas squashed and tomato quartered.",
-    "notes": "Serve straight away.",
+    "baby": "Short pasta she can grip, salmon flaked with bones checked, peas squashed and tomato cut into quarters lengthways.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Now with dill, more lemon and a sumac salad.",
     "short": "Creamy salmon pasta",
     "temp": "either"
   },
@@ -1396,24 +1477,52 @@
     "serves": "1 baby serve",
     "allergens": [
       "shellfish",
-      "wheat"
+      "wheat",
+      "dairy"
     ],
-    "iron": "A lower-iron breakfast.",
+    "iron": "Prawns are low in iron, so the infant cereal does the work here.",
     "ingredients": [
-      "3 raw peeled prawns",
+      "40 g raw peeled prawns (about 3)",
       "1 tsp oil",
       "0.5 garlic clove",
       "0.25 lime",
       "0.25 avocado",
-      "1 slice sourdough"
+      "1 slice sourdough",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
     ],
     "steps": [
-      "Thaw the prawns and crush the garlic. Cook both in the oil until the prawns are cooked through.",
-      "Mince the prawns finely and add a squeeze of lime.",
-      "Toast the sourdough, top with avocado and prawn and cut into fingers."
+      {
+        "when": "The night before",
+        "title": "Thaw the prawns",
+        "text": "Move 40 g of prawns from the freezer to the fridge."
+      },
+      {
+        "at": 10,
+        "title": "Mince the prawns",
+        "mins": 3,
+        "text": "Mince the prawns very finely and crush the garlic."
+      },
+      {
+        "at": 7,
+        "title": "Cook the prawns",
+        "mins": 3,
+        "text": "Cook both in the oil until the prawns are pink and cooked all the way through. Add a squeeze of lime."
+      },
+      {
+        "at": 4,
+        "title": "Toast and yoghurt",
+        "mins": 3,
+        "text": "Toast the sourdough and spread with the avocado. Stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Press the prawn into the avocado and cut into fingers."
+      }
     ],
-    "baby": "Prawn finely minced.",
-    "notes": "",
+    "baby": "Prawn very finely minced and cooked through.",
+    "notes": "Now with cereal yoghurt on the side for iron.",
     "short": "Garlic prawn toast"
   },
   {
@@ -2939,5 +3048,672 @@
     "baby": "Soft pancake strips, cereal yoghurt on the side.",
     "notes": "",
     "short": "Banana oat egg pancakes"
+  },
+  {
+    "id": "lemongrass-chicken-tempeh-coconut-curry",
+    "title": "Lemongrass chicken and tempeh coconut curry with rice",
+    "type": "dinner",
+    "cuisine": "Thai-style",
+    "time": "45 min",
+    "serves": "2 adults, plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "soy"
+    ],
+    "iron": "Chicken thigh and tempeh are the iron sources; lime adds vitamin C and spinach a little more iron.",
+    "ingredients": [
+      "300 g chicken thigh fillets",
+      "150 g plain tempeh",
+      "1 brown onion",
+      "4 garlic cloves",
+      "20 g fresh ginger",
+      "2 lemongrass stalks",
+      "4 makrut lime leaves",
+      "1 tsp ground turmeric",
+      "400 ml coconut milk",
+      "1.5 cups no-salt-added stock (1 cup for the rice)",
+      "150 g green beans",
+      "1 zucchini",
+      "100 g baby spinach",
+      "1 lime",
+      "2 tbsp mint",
+      "0.5 cup basmati rice",
+      "1 tbsp oil",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "when": "The night before",
+        "title": "Thaw the chicken",
+        "text": "Move the chicken from the freezer to the fridge."
+      },
+      {
+        "at": 45,
+        "title": "Prep",
+        "mins": 12,
+        "text": "Slice the onion and zucchini, trim and cut the beans, crush the garlic and grate the ginger. Cut the chicken and tempeh into bite-size pieces. Bash the lemongrass stalks with a rolling pin and leave them whole."
+      },
+      {
+        "at": 33,
+        "title": "Brown the tempeh and onion",
+        "mins": 6,
+        "text": "Cook the tempeh and onion in the oil in a large pot until golden."
+      },
+      {
+        "at": 27,
+        "title": "Add the aromatics and chicken",
+        "mins": 4,
+        "text": "Stir in the garlic, ginger and turmeric for 30 seconds, then the chicken."
+      },
+      {
+        "at": 23,
+        "title": "Simmer the curry",
+        "mins": 10,
+        "text": "Add the coconut milk, 0.5 cup of the stock, the lemongrass and lime leaves. Simmer gently."
+      },
+      {
+        "at": 22,
+        "title": "Start the rice",
+        "mins": 15,
+        "text": "While the curry simmers, put the rice and 1 cup of stock in a small pot. Bring to the boil, cover and simmer on low for 12 minutes, then rest with the lid on."
+      },
+      {
+        "at": 13,
+        "title": "Add the veg",
+        "mins": 8,
+        "text": "Add the beans and zucchini and simmer until soft and the chicken is cooked through."
+      },
+      {
+        "at": 5,
+        "title": "Finish",
+        "mins": 3,
+        "text": "Lift out the lemongrass and every lime leaf. Stir in the spinach, the juice of the lime and black pepper."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then chop the mint and scatter it over the bowls."
+      },
+      {
+        "when": "After dinner",
+        "title": "Save the later portion",
+        "text": "If someone is eating later, cool their curry and rice in shallow containers and refrigerate (rice within about an hour, curry within 2 hours). Reheat once, until steaming hot all the way through."
+      }
+    ],
+    "baby": "Chicken and tempeh cut small, soft beans and zucchini, rice clumps with coconut sauce. Check no lemongrass or lime leaf is left in hers.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. No fish sauce needed; adults can add soy or fish sauce at the table.",
+    "short": "Lemongrass curry",
+    "temp": "either"
+  },
+  {
+    "id": "jerk-pork-corn-mango-mint-salsa-bowls",
+    "title": "Jerk-style pork, charred corn and mango-mint salsa bowls",
+    "type": "dinner",
+    "cuisine": "Caribbean-style",
+    "time": "40 min",
+    "serves": "2 adults, plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "dairy"
+    ],
+    "iron": "Pork is the main iron source; mango, cabbage, tomato and lime add vitamin C.",
+    "ingredients": [
+      "350 g pork loin steaks",
+      "1 tsp dried thyme",
+      "0.5 tsp ground allspice",
+      "0.5 tsp smoked paprika",
+      "0.25 tsp ground cinnamon",
+      "2 garlic cloves",
+      "1 tbsp oil",
+      "2 corn cobs",
+      "0.75 large mango",
+      "1 tomato",
+      "0.5 red onion",
+      "2 tbsp mint",
+      "2 limes",
+      "150 g red cabbage",
+      "0.25 cup plain kefir",
+      "1 avocado",
+      "1 jasmine rice cup (250 g)",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "when": "The night before",
+        "title": "Thaw the pork",
+        "text": "Move the pork from the freezer to the fridge."
+      },
+      {
+        "at": 40,
+        "title": "Season the pork",
+        "mins": 5,
+        "text": "Trim the pork. Rub it with the thyme, allspice, paprika, cinnamon, crushed garlic, oil and black pepper."
+      },
+      {
+        "at": 35,
+        "title": "Make the salsa and slaw",
+        "mins": 14,
+        "text": "Dice the mango, tomato and red onion, chop the mint, and mix with the juice of 1 lime. Shred the cabbage finely and toss with the kefir and the juice of the other lime."
+      },
+      {
+        "at": 20,
+        "title": "Corn into the air fryer",
+        "mins": 4,
+        "text": "Air fry the corn cobs on their own at 200 C."
+      },
+      {
+        "at": 16,
+        "title": "Add the pork",
+        "mins": 10,
+        "text": "Turn the corn, add the pork beside it and cook both for 8 to 10 minutes, until the pork has no pink in the middle."
+      },
+      {
+        "at": 6,
+        "title": "Rest and slice",
+        "mins": 6,
+        "text": "Rest the pork for 5 minutes. While it rests, microwave the rice, cut the kernels off the corn and slice the avocado. Then slice the pork thinly across the grain."
+      },
+      {
+        "at": 0,
+        "title": "Build the bowls",
+        "text": "Layer the slaw, rice, pork, corn, avocado and salsa. Take the baby's portion out first."
+      }
+    ],
+    "baby": "Pork in very thin soft strips, mango, corn kernels, avocado and a little rice. Cut her slaw very fine.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. A new spin on the smoky pork and mango salsa bowls. No sugar in the jerk rub.",
+    "short": "Jerk pork bowls",
+    "temp": "hot"
+  },
+  {
+    "id": "lebanese-eggplant-chickpea-lentil-stew",
+    "title": "Lebanese-style eggplant, chickpea and lentil stew with minty tahini yoghurt",
+    "type": "dinner",
+    "cuisine": "Lebanese-style",
+    "time": "55 min",
+    "serves": "2 adults, plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "wheat",
+      "dairy",
+      "sesame"
+    ],
+    "iron": "Chickpeas and red lentils are the iron sources; tomato and lemon add vitamin C to help absorb it.",
+    "ingredients": [
+      "500 g eggplant",
+      "1 x 400 g can chickpeas, no added salt",
+      "0.33 cup red lentils",
+      "1 x 400 g can crushed tomatoes, no added salt",
+      "1 tbsp tomato paste",
+      "1 brown onion",
+      "4 garlic cloves",
+      "1 tsp ground allspice",
+      "0.5 tsp ground cinnamon",
+      "1.5 cups no-salt-added stock",
+      "100 g baby spinach",
+      "2 tbsp oil",
+      "0.5 cup Greek yoghurt",
+      "1 tbsp tahini",
+      "4 tbsp mint",
+      "1 lemon",
+      "1 tsp sumac",
+      "1 Lebanese cucumber",
+      "4 slices sourdough",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "at": 55,
+        "title": "Prep",
+        "mins": 10,
+        "text": "Cut the eggplant into 2 cm cubes, dice the onion and crush the garlic. Drain and rinse the chickpeas and rinse the lentils."
+      },
+      {
+        "at": 45,
+        "title": "Brown the eggplant",
+        "mins": 9,
+        "text": "Cook the eggplant and onion in the oil in a large pot over medium-high heat until golden and starting to soften."
+      },
+      {
+        "at": 36,
+        "title": "Add the spices",
+        "mins": 1,
+        "text": "Stir in the garlic, allspice, cinnamon and tomato paste."
+      },
+      {
+        "at": 35,
+        "title": "Simmer",
+        "mins": 25,
+        "text": "Add the tomatoes, stock, chickpeas and lentils. Bring to the boil, then cover and simmer on low, stirring now and then, until the lentils and eggplant are very soft."
+      },
+      {
+        "at": 15,
+        "title": "Make the yoghurt and cucumber",
+        "mins": 7,
+        "text": "While it simmers, chop the mint. Mix the yoghurt and tahini with half the mint and the juice of half the lemon. Slice the cucumber."
+      },
+      {
+        "at": 6,
+        "title": "Finish",
+        "mins": 4,
+        "text": "Stir in the spinach, the juice of the other half lemon and black pepper. Toast the sourdough."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Top with the minty yoghurt, sumac and the rest of the mint, with the cucumber and toast on the side."
+      },
+      {
+        "when": "After dinner",
+        "title": "Save the later portion",
+        "text": "If someone is eating later, cool their stew and refrigerate within 2 hours, with the yoghurt kept separate. Reheat once, until steaming hot all the way through."
+      }
+    ],
+    "baby": "Soft eggplant, squashed chickpeas and lentil sauce on toast fingers, with tahini yoghurt to dip.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. It tastes even better reheated.",
+    "short": "Eggplant chickpea stew",
+    "temp": "either"
+  },
+  {
+    "id": "slow-cooker-five-spice-beef-carrot-ginger",
+    "title": "Slow cooker five-spice beef with ginger, carrots and broccoli",
+    "type": "dinner",
+    "cuisine": "Chinese-style",
+    "time": "35 min hands-on, plus 8 h on low or 5 h on high",
+    "serves": "3 adult serves (2 tonight and a packed portion tomorrow), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "soy",
+      "wheat"
+    ],
+    "iron": "Beef chuck is the best iron source of the week; broccoli and orange add vitamin C.",
+    "ingredients": [
+      "750 g beef chuck steak",
+      "1 brown onion",
+      "5 garlic cloves",
+      "30 g fresh ginger",
+      "1.5 tsp Chinese five spice",
+      "1 tbsp tomato paste",
+      "1 orange",
+      "2.75 cups no-salt-added stock (1.5 cups for the rice)",
+      "3 carrots",
+      "200 g mushrooms",
+      "1 tbsp cornflour",
+      "300 g broccoli",
+      "2 spring onions",
+      "0.75 cup basmati rice",
+      "1 tbsp low-salt soy sauce (adults only)",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "when": "The morning before",
+        "title": "Thaw the beef",
+        "text": "Move the beef from the freezer to the fridge. It must be fully thawed before it goes in the slow cooker."
+      },
+      {
+        "at": {
+          "low": 535,
+          "high": 355
+        },
+        "title": "Load the slow cooker",
+        "mins": 15,
+        "text": "Slice the onion, crush the garlic, grate the ginger, halve the mushrooms and cut the carrots into thick chunks. Put them in the slow cooker with the beef, five spice, tomato paste, black pepper, 1.25 cups of the stock, a strip of orange peel and the juice of the orange."
+      },
+      {
+        "at": {
+          "low": 520,
+          "high": 340
+        },
+        "title": "Switch it on",
+        "text": {
+          "low": "Cook on LOW for 8 hours with the lid on.",
+          "high": "Cook on HIGH for 5 hours with the lid on."
+        },
+        "on": true
+      },
+      {
+        "at": 38,
+        "title": "Thicken the sauce",
+        "mins": 3,
+        "text": "Lift out the orange peel. Mix the cornflour with 2 tbsp of cold water, stir it in and turn the cooker to HIGH with the lid off."
+      },
+      {
+        "at": 30,
+        "title": "Start the rice",
+        "mins": 18,
+        "text": "Put the rice and the other 1.5 cups of stock in a pot. Bring to the boil, cover and simmer on low for 12 minutes, then rest with the lid on."
+      },
+      {
+        "at": 10,
+        "title": "Cook the broccoli",
+        "mins": 5,
+        "text": "Cut the broccoli into florets and microwave, covered, with a splash of water until tender. Slice the spring onions."
+      },
+      {
+        "at": 3,
+        "title": "Shred the beef",
+        "mins": 3,
+        "text": "Break the beef into soft chunks with two forks."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then add the spring onions and soy sauce to the adults' bowls."
+      },
+      {
+        "when": "After dinner",
+        "title": "Pack tomorrow's portion",
+        "text": "Put a third of the beef, rice and broccoli in a container. Cool it and refrigerate (rice within about an hour, beef within 2 hours). Do the same for anyone eating later tonight."
+      },
+      {
+        "when": "The next day",
+        "title": "Reheat",
+        "text": "Reheat once, until steaming hot all the way through."
+      }
+    ],
+    "baby": "Beef shredded very soft, squashed carrot, broccoli florets and rice clumps with sauce. Out before the soy sauce.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Makes a packed portion for the next day, so cook the full amount.",
+    "short": "Five-spice beef",
+    "temp": "cold"
+  },
+  {
+    "id": "berry-kefir-peanut-almond-overnight-oats",
+    "title": "Berry, kefir, peanut and almond overnight oats",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min, made the night before",
+    "serves": "1 baby serve",
+    "allergens": [
+      "peanut",
+      "tree-nut",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Infant cereal and Weet-Bix are iron-fortified; berries add vitamin C.",
+    "ingredients": [
+      "0.33 cup rolled oats",
+      "1 Weet-Bix",
+      "0.33 cup plain kefir",
+      "1 tbsp iron-fortified infant cereal",
+      "1 tsp smooth peanut butter",
+      "1 tsp almond meal",
+      "2 tbsp frozen berries"
+    ],
+    "steps": [
+      {
+        "when": "The night before",
+        "title": "Mix the oats",
+        "mins": 5,
+        "text": "Thaw and mash the berries and crush the Weet-Bix. Mix with everything else, making sure the peanut butter is fully stirred through."
+      },
+      {
+        "when": "The night before",
+        "title": "Chill",
+        "text": "Cover and leave in the fridge overnight."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Stir, and loosen with breast milk if it has set too thick."
+      }
+    ],
+    "baby": "Soft and thick enough to scoop.",
+    "notes": "The loved overnight oats with kefir in place of the yoghurt. Use plain, unsweetened, pasteurised-milk kefir.",
+    "short": "Berry kefir oats"
+  },
+  {
+    "id": "pea-dill-egg-strips-avocado-toast",
+    "title": "Pea and dill egg strips with avocado toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg and infant cereal add iron; peas add a little vitamin C.",
+    "ingredients": [
+      "1 egg",
+      "2 tbsp frozen peas",
+      "1 tsp dill",
+      "1 tsp oil",
+      "1 slice sourdough",
+      "0.25 avocado",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      {
+        "at": 10,
+        "title": "Prep the peas",
+        "mins": 3,
+        "text": "Cover the peas with boiling water for 2 minutes, drain and squash them. Chop the dill."
+      },
+      {
+        "at": 7,
+        "title": "Cook the egg",
+        "mins": 4,
+        "text": "Beat the egg with the peas and dill. Cook in the oil over medium heat until set all the way through."
+      },
+      {
+        "at": 3,
+        "title": "Toast and yoghurt",
+        "mins": 2,
+        "text": "Toast the sourdough and spread with the avocado. Stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the egg and toast into strips, with the cereal yoghurt on the side."
+      }
+    ],
+    "baby": "Soft egg strips and toast fingers.",
+    "notes": "",
+    "short": "Pea and dill egg strips"
+  },
+  {
+    "id": "mango-tahini-yoghurt-weetbix-cereal",
+    "title": "Mango and tahini yoghurt with Weet-Bix and infant cereal",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "5 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "sesame",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Weet-Bix and a double spoon of infant cereal are iron-fortified; mango adds vitamin C.",
+    "ingredients": [
+      "0.25 large mango",
+      "0.33 cup Greek yoghurt",
+      "1 tsp tahini",
+      "1 Weet-Bix",
+      "2 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      {
+        "at": 5,
+        "title": "Mix the base",
+        "mins": 3,
+        "text": "Crush the Weet-Bix and stir it into the yoghurt with the tahini and infant cereal. Loosen with breast milk."
+      },
+      {
+        "at": 2,
+        "title": "Mash the mango",
+        "mins": 2,
+        "text": "Mash the mango and swirl it through."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Serve soft and scoopable."
+      }
+    ],
+    "baby": "Smooth, soft and thick enough to scoop.",
+    "notes": "Keep the rest of the mango covered in the fridge for the salsa later in the week.",
+    "short": "Mango tahini yoghurt"
+  },
+  {
+    "id": "carrot-cinnamon-oat-egg-pancakes-peanut-almond",
+    "title": "Carrot and cinnamon oat pancakes with peanut butter and almond meal",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "15 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "peanut",
+      "tree-nut",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg, Weet-Bix and infant cereal add iron.",
+    "ingredients": [
+      "0.5 banana",
+      "0.5 carrot",
+      "1 egg",
+      "0.25 cup rolled oats",
+      "1 Weet-Bix",
+      "2 tbsp plain kefir",
+      "1 pinch ground cinnamon",
+      "1 tsp smooth peanut butter",
+      "1 tsp almond meal",
+      "1 tsp oil",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      {
+        "at": 15,
+        "title": "Mix the batter",
+        "mins": 6,
+        "text": "Mash the banana, finely grate the carrot and crush the Weet-Bix. Mix with the egg, oats, kefir, cinnamon, peanut butter and almond meal."
+      },
+      {
+        "at": 9,
+        "title": "Cook the pancakes",
+        "mins": 8,
+        "text": "Cook small pancakes in the oil over medium-low heat until set all the way through, turning once."
+      },
+      {
+        "at": 1,
+        "title": "Mix the cereal yoghurt",
+        "mins": 1,
+        "text": "Stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut into strips, with the cereal yoghurt on the side."
+      }
+    ],
+    "baby": "Soft pancake strips with yoghurt to dip.",
+    "notes": "",
+    "short": "Carrot oat pancakes"
+  },
+  {
+    "id": "edamame-avocado-tahini-mint-toast",
+    "title": "Edamame, avocado, tahini and mint smash on toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "soy",
+      "sesame",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Edamame and infant cereal add iron; lime adds vitamin C.",
+    "ingredients": [
+      "0.33 cup frozen shelled edamame",
+      "0.25 avocado",
+      "1 tsp tahini",
+      "1 tsp mint",
+      "0.25 lime",
+      "1 slice sourdough",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      {
+        "at": 10,
+        "title": "Soften the edamame",
+        "mins": 5,
+        "text": "Cover the edamame with boiling water for 5 minutes, then drain."
+      },
+      {
+        "at": 5,
+        "title": "Toast and yoghurt",
+        "mins": 2,
+        "text": "Toast the sourdough and stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 3,
+        "title": "Make the smash",
+        "mins": 3,
+        "text": "Chop the mint. Mash or blend the edamame until no whole beans are left, then mix with the avocado, tahini, mint and a squeeze of lime."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Spread on the toast and cut into fingers."
+      }
+    ],
+    "baby": "Smash on toast fingers, no whole beans, cereal yoghurt on the side.",
+    "notes": "",
+    "short": "Edamame mint toast"
+  },
+  {
+    "id": "salmon-dill-spinach-egg-strips-toast",
+    "title": "Salmon, dill and spinach egg strips on toast",
+    "type": "breakfast",
+    "cuisine": "Baby breakfast",
+    "time": "10 min",
+    "serves": "1 baby serve",
+    "allergens": [
+      "egg",
+      "fish",
+      "dairy",
+      "wheat"
+    ],
+    "iron": "Egg, salmon and infant cereal add iron.",
+    "ingredients": [
+      "1 egg",
+      "105 g can red salmon, no added salt",
+      "20 g baby spinach",
+      "1 tsp dill",
+      "1 tsp oil",
+      "1 slice sourdough",
+      "3 tbsp Greek yoghurt",
+      "1 tbsp iron-fortified infant cereal"
+    ],
+    "steps": [
+      {
+        "at": 10,
+        "title": "Mix",
+        "mins": 3,
+        "text": "Drain the salmon, check for bones and mash it. Chop the spinach and dill finely. Beat the egg and stir everything in."
+      },
+      {
+        "at": 7,
+        "title": "Cook",
+        "mins": 5,
+        "text": "Cook in the oil over medium heat until set all the way through."
+      },
+      {
+        "at": 2,
+        "title": "Toast and yoghurt",
+        "mins": 2,
+        "text": "Toast the sourdough. Stir the infant cereal through the yoghurt."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the egg and toast into strips, with the cereal yoghurt on the side."
+      }
+    ],
+    "baby": "Soft salmon egg strips and toast fingers.",
+    "notes": "",
+    "short": "Salmon dill egg strips"
   }
 ]

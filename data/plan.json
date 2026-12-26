@@ -1,5 +1,5 @@
 {
-  "note": "Plan runs to Sun 27 Dec. Each week is added once it is approved.",
+  "note": "Plan runs to Sun 3 Jan. Each week is added once it is approved.",
   "days": [
     {
       "date": "2026-11-18",
@@ -468,7 +468,66 @@
       "note": "Salmon rice bowl, about 25 minutes.",
       "breakfast": "prawn-spinach-omelette-strips",
       "dinner": "ginger-lime-salmon-rice-bowl-edamame",
-      "jamesMeal": "Packed Tuscan chicken orzo (add a splash of stock when reheating)."
+      "jamesMeal": "Packed Tuscan chicken orzo (add a splash of stock when reheating).",
+      "prep": [
+        {
+          "when": "evening",
+          "text": "Freeze this week's chicken, salmon, pork and beef (beef cut into 4 cm chunks). Keep the prawns frozen."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "note": "Beef and black bean tacos, about 30 minutes.",
+      "breakfast": "berry-kefir-peanut-almond-overnight-oats",
+      "dinner": "beef-black-bean-tacos"
+    },
+    {
+      "date": "2026-12-29",
+      "note": "No dinner planned.",
+      "breakfast": "pea-dill-egg-strips-avocado-toast"
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Lemongrass curry, about 45 minutes. Reheats well for anyone eating later.",
+      "breakfast": "mango-tahini-yoghurt-weetbix-cereal",
+      "dinner": "lemongrass-chicken-tempeh-coconut-curry"
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Creamy salmon pasta, about 30 minutes.",
+      "breakfast": "carrot-cinnamon-oat-egg-pancakes-peanut-almond",
+      "dinner": "creamy-salmon-spinach-pea-pasta"
+    },
+    {
+      "date": "2027-01-01",
+      "note": "Jerk pork bowls, about 40 minutes.",
+      "breakfast": "edamame-avocado-tahini-mint-toast",
+      "dinner": "jerk-pork-corn-mango-mint-salsa-bowls"
+    },
+    {
+      "date": "2027-01-02",
+      "note": "One-pot eggplant and chickpea stew, about 55 minutes, mostly simmering.",
+      "breakfast": "garlic-lime-prawn-avocado-toast",
+      "dinner": "lebanese-eggplant-chickpea-lentil-stew",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Move the beef chuck from the freezer to the fridge for tomorrow's slow cooker."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "note": "Slow cooker five-spice beef. Cook the full amount: a portion is packed for tomorrow.",
+      "breakfast": "salmon-dill-spinach-egg-strips-toast",
+      "dinner": "slow-cooker-five-spice-beef-carrot-ginger",
+      "prep": [
+        {
+          "when": "after-dinner",
+          "text": "Pack tomorrow's beef, rice and broccoli and refrigerate."
+        }
+      ]
     }
   ]
 }
