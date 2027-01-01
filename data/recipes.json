@@ -84,19 +84,22 @@
         "at": 25,
         "title": "Soften the onion and capsicum",
         "mins": 5,
-        "text": "Cook them in the oil in a large pan over medium heat."
+        "cook": "Large pan, medium heat: 5 min",
+        "text": "Cook the onion and capsicum in the oil, stirring now and then, until soft."
       },
       {
         "at": 20,
         "title": "Brown the mince",
         "mins": 7,
-        "text": "Add the garlic, cumin, paprika and oregano and stir for 30 seconds. Add the mince, break it up and brown it all over."
+        "cook": "Same pan, medium-high heat: 7 min",
+        "text": "Stir in the garlic, cumin, paprika and oregano for 30 seconds. Add the mince, break it up and cook until there is no pink left."
       },
       {
         "at": 13,
         "title": "Simmer",
         "mins": 8,
-        "text": "Add the beans and stock, squash some of the beans, and simmer until thick and saucy."
+        "cook": "Same pan, medium-low heat: 8 min",
+        "text": "Add the beans and stock and squash some of the beans. It is ready when it is thick and saucy."
       },
       {
         "at": 12,
@@ -108,7 +111,8 @@
         "at": 4,
         "title": "Warm the tortillas",
         "mins": 3,
-        "text": "Warm them in a dry pan or the microwave."
+        "cook": "Dry pan: 30 seconds each side, or microwave: 30 to 40 seconds for the stack",
+        "text": "Keep them wrapped in a clean tea towel until you serve."
       },
       {
         "at": 0,
@@ -969,36 +973,42 @@
         "at": 30,
         "title": "Boil the water and make the salad",
         "mins": 8,
-        "text": "Put a large pot of water on to boil. Halve the tomatoes, slice the cucumber and toss with 1 tsp of the oil, the sumac and the juice of half the lemon. Chop the dill and crush the garlic."
+        "cook": "Large pot, high heat: about 8 min to boil",
+        "text": "Put the water on first. While it heats, halve the tomatoes, slice the cucumber and toss with 1 tsp of the oil, the sumac and the juice of half the lemon. Chop the dill and crush the garlic."
       },
       {
         "at": 22,
         "title": "Pasta in",
         "mins": 11,
-        "text": "Cook the pasta to packet time."
+        "cook": "Boiling water: packet time, about 11 min in total",
+        "text": "Add the pasta and set a timer for 2 minutes less than the packet says. The peas go in then."
       },
       {
         "at": 20,
         "title": "Salmon into the air fryer",
         "mins": 10,
-        "text": "While the pasta cooks, air fry the salmon at 190 C for 8 to 10 minutes, until it flakes easily."
+        "cook": "Air fryer, 190 C: 8 to 10 min",
+        "text": "While the pasta cooks, air fry the salmon until it flakes easily."
       },
       {
-        "at": 11,
+        "at": 13,
         "title": "Add the peas",
         "mins": 2,
-        "text": "Tip the peas in with the pasta for 2 minutes, then drain both."
+        "cook": "Same pot: the final 2 min of the pasta time",
+        "text": "Tip the peas in with the pasta. When the time is up, drain both together."
       },
       {
-        "at": 8,
+        "at": 10,
         "title": "Make the sauce",
         "mins": 4,
-        "text": "In the empty pasta pot, soften the garlic in the other 2 tsp of oil for 30 seconds. Add the stock and simmer for 2 minutes, then take it off the heat and stir in the yoghurt, cheese, dill, black pepper and the zest and juice of the other half lemon."
+        "cook": "Empty pasta pot, medium heat: about 3 min",
+        "text": "Cook the garlic in the other 2 tsp of oil for 30 seconds. Add the stock and simmer for 2 minutes. Take it off the heat and stir in the yoghurt, cheese, dill, black pepper and the zest and juice of the other half lemon."
       },
       {
         "at": 4,
         "title": "Fold it together",
         "mins": 3,
+        "cook": "Off the heat: 2 to 3 min",
         "text": "Fold in the pasta, peas and spinach until the spinach wilts. Flake in the salmon, checking for bones."
       },
       {
@@ -1429,6 +1439,7 @@
         "at": 5,
         "title": "Mash the salmon",
         "mins": 4,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Put the sourdough on to toast. Drain the salmon, check for bones and mash with the yoghurt, paprika and a squeeze of lime."
       },
       {
@@ -1507,12 +1518,14 @@
         "at": 7,
         "title": "Cook the prawns",
         "mins": 3,
-        "text": "Cook both in the oil until the prawns are pink and cooked all the way through. Add a squeeze of lime."
+        "cook": "Small pan, medium heat: 2 to 3 min",
+        "text": "Cook the prawns and garlic in the oil, stirring, until the prawns are pink all the way through. Add a squeeze of lime."
       },
       {
         "at": 4,
         "title": "Toast and yoghurt",
         "mins": 3,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Toast the sourdough and spread with the avocado. Stir the infant cereal through the yoghurt."
       },
       {
@@ -1690,19 +1703,22 @@
         "at": 20,
         "title": "Corn into the air fryer",
         "mins": 4,
-        "text": "Air fry the corn cobs on their own at 200 C."
+        "cook": "Air fryer, 200 C: 4 min alone (12 to 14 min in total)",
+        "text": "Put the corn cobs in on their own. They stay in when the pork goes in."
       },
       {
         "at": 16,
         "title": "Add the pork",
         "mins": 10,
-        "text": "Turn the corn, add the pork beside it and cook both for 8 to 10 minutes, until the pork has no pink in the middle."
+        "cook": "Air fryer, 200 C: 8 to 10 more min",
+        "text": "Turn the corn and put the pork beside it. Both come out together, when the pork has no pink in the middle."
       },
       {
         "at": 6,
         "title": "Rest and slice",
         "mins": 6,
-        "text": "Rest the pork for 5 minutes. While it rests, microwave the rice, cut the kernels off the corn and slice the avocado. Then slice the pork thinly across the grain."
+        "cook": "Microwave rice cup: packet time, usually 90 seconds",
+        "text": "Leave the pork to rest for 5 minutes. While it rests, microwave the rice, cut the kernels off the corn and slice the avocado. Then slice the pork thinly across the grain."
       },
       {
         "at": 0,
@@ -1771,10 +1787,11 @@
           "high": 290
         },
         "title": "Switch it on",
-        "text": {
-          "low": "Cook on LOW for 7 to 8 hours with the lid on.",
-          "high": "Cook on HIGH for 4 to 5 hours with the lid on."
+        "cook": {
+          "low": "LOW, lid on: 7 to 8 hours in total",
+          "high": "HIGH, lid on: 4 to 5 hours in total"
         },
+        "text": "Leave the lid on until the vegetables go in.",
         "on": true
       },
       {
@@ -1783,21 +1800,24 @@
           "high": 70
         },
         "title": "Add the capsicum and cauliflower",
-        "text": {
-          "low": "Cut both into bite-size pieces, stir them in and put the lid back on. They need the last 1.5 hours on low.",
-          "high": "Cut both into bite-size pieces, stir them in and put the lid back on. They need the last hour on high."
-        }
+        "cook": {
+          "low": "LOW, lid on: 1.5 more hours",
+          "high": "HIGH, lid on: 1 more hour"
+        },
+        "text": "Cut both into bite-size pieces, stir them in and put the lid back on."
       },
       {
         "at": 10,
         "title": "Finish the curry",
         "mins": 5,
-        "text": "Stir in the spinach and put the lid back on for 5 minutes. Turn the cooker off and stir in the juice of half the lime."
+        "cook": "Lid on: 5 more min",
+        "text": "Stir in the spinach and put the lid back on until it wilts. Turn the cooker off and stir in the juice of half the lime."
       },
       {
         "at": 5,
         "title": "Make the cucumber yoghurt",
         "mins": 5,
+        "cook": "Microwave rice cup: packet time, usually 90 seconds",
         "text": "Slice the cucumber and mix it with the juice of the other half lime and 3 tbsp of the yoghurt. Microwave half a rice cup for each serve."
       },
       {
@@ -1866,24 +1886,28 @@
         "at": 22,
         "title": "Soften",
         "mins": 6,
-        "text": "Heat the oil in a large pan over medium heat. Cook the onion and capsicum for 5 minutes, then add the garlic, paprika, cumin and herbs and stir for 1 minute."
+        "cook": "Large pan, medium heat: 6 min",
+        "text": "Cook the onion and capsicum in the oil for 5 minutes. Add the garlic, paprika, cumin and herbs and stir for 1 more minute."
       },
       {
         "at": 16,
         "title": "Simmer the sauce",
         "mins": 10,
-        "text": "Add the tomatoes, stock and chickpeas and simmer for 10 minutes. Squash some of the chickpeas with the spoon to thicken it."
+        "cook": "Same pan, medium-low heat: 10 min",
+        "text": "Add the tomatoes, stock and chickpeas. Squash some of the chickpeas with the spoon to thicken the sauce."
       },
       {
         "at": 6,
         "title": "Cook the prawns",
         "mins": 4,
-        "text": "Stir in the prawns and cook for 3 to 4 minutes until pink and cooked through. Toast the sourdough while they cook."
+        "cook": "Same pan, medium heat: 3 to 4 min",
+        "text": "Stir in the prawns and cook until pink all the way through. Toast the sourdough while they cook."
       },
       {
         "at": 2,
         "title": "Finish",
         "mins": 2,
+        "cook": "Same pan: about 1 min",
         "text": "Stir in the spinach until it wilts, then take off the heat and add the juice of the lime."
       },
       {
@@ -1944,25 +1968,29 @@
         "at": 35,
         "title": "Brown the mince",
         "mins": 6,
-        "text": "Heat the oil in a large pot over medium-high heat and brown the mince for 6 minutes, breaking it up."
+        "cook": "Large pot, medium-high heat: 6 min",
+        "text": "Cook the mince in the oil, breaking it up, until browned."
       },
       {
         "at": 29,
         "title": "Add the aromatics",
         "mins": 5,
-        "text": "Add the onion and capsicum and cook for 4 minutes. Add the garlic, paprika, cumin and ground coriander and stir for 1 minute."
+        "cook": "Same pot, medium heat: 5 min",
+        "text": "Cook the onion and capsicum for 4 minutes. Add the garlic, paprika, cumin and ground coriander and stir for 1 more minute."
       },
       {
         "at": 24,
         "title": "Simmer with the lid on",
         "mins": 15,
-        "text": "Add the tomatoes, stock, sweet potato and beans. Simmer with the lid on for 15 minutes, stirring now and then. Add a splash more stock if it gets thick."
+        "cook": "Low heat, lid on: 15 min (20 min in total)",
+        "text": "Add the tomatoes, stock, sweet potato and beans. Stir now and then, and add a splash more stock if it gets thick."
       },
       {
         "at": 9,
         "title": "Add the corn",
         "mins": 5,
-        "text": "Stir in the corn and simmer for 5 more minutes, until the sweet potato is soft."
+        "cook": "Low heat: 5 more min",
+        "text": "Stir in the corn. It is ready when the sweet potato is soft."
       },
       {
         "at": 4,
@@ -2020,13 +2048,15 @@
         "at": 50,
         "title": "Heat the oven",
         "mins": 12,
-        "text": "Heat the oven to 220 C. While it heats, cut the potatoes into 2 cm pieces and toss with 1 tbsp of the oil on a large tray."
+        "cook": "Oven, 220 C: about 12 min to heat",
+        "text": "While it heats, cut the potatoes into 2 cm pieces and toss with 1 tbsp of the oil on a large tray."
       },
       {
         "at": 38,
         "title": "Potatoes in",
         "mins": 15,
-        "text": "Roast the potatoes on their own for 15 minutes."
+        "cook": "Oven, 220 C: 15 min alone (about 35 min in total)",
+        "text": "Put the potatoes in on their own. They stay in until the end."
       },
       {
         "at": 36,
@@ -2038,13 +2068,15 @@
         "at": 23,
         "title": "Add the broccoli and edamame",
         "mins": 8,
-        "text": "Add both to the same tray and roast for 8 minutes."
+        "cook": "Oven, 220 C: 8 min before the salmon goes in (about 20 min in total)",
+        "text": "Add both to the same tray."
       },
       {
         "at": 15,
         "title": "Add the salmon",
         "mins": 12,
-        "text": "Make room on the tray for the salmon, brush it with the marinade and roast everything for 10 to 12 minutes, until the salmon flakes easily."
+        "cook": "Oven, 220 C: 10 to 12 more min",
+        "text": "Make room on the tray for the salmon and brush it with the marinade. Everything comes out together, when the salmon flakes easily."
       },
       {
         "at": 0,
@@ -2092,7 +2124,8 @@
         "at": 50,
         "title": "Heat the oven and cook the mash",
         "mins": 6,
-        "text": "Heat the oven to 200 C. Dice 250 g of the sweet potato and microwave until soft, about 5 minutes. Drain and rinse the chickpeas while it cooks."
+        "cook": "Microwave: about 5 min",
+        "text": "Turn the oven on to 200 C. Dice 250 g of the sweet potato and microwave until soft. Drain and rinse the chickpeas while it cooks."
       },
       {
         "at": 44,
@@ -2110,7 +2143,8 @@
         "at": 33,
         "title": "Chips in",
         "mins": 10,
-        "text": "Bake the chips on their own for 10 minutes."
+        "cook": "Oven, 200 C: 10 min alone (about 30 min in total)",
+        "text": "Put the chips in on their own. They stay in when the patties go in."
       },
       {
         "at": 26,
@@ -2122,7 +2156,8 @@
         "at": 23,
         "title": "Add the patties",
         "mins": 20,
-        "text": "Add the patties to the same tray, brush with the rest of the oil and bake for 20 minutes. Turn the patties and chips after 10 minutes."
+        "cook": "Oven, 200 C: 20 more min",
+        "text": "Add the patties to the same tray and brush with the rest of the oil. Turn the patties and chips after 10 minutes. Everything comes out together."
       },
       {
         "at": 20,
@@ -2213,18 +2248,21 @@
         "at": 15,
         "title": "Soften the sweet potato",
         "mins": 7,
-        "text": "Dice the sweet potato and microwave until soft, about 5 minutes. Mash it and let it cool for a couple of minutes."
+        "cook": "Microwave: about 5 min",
+        "text": "Dice the sweet potato and microwave until soft. Mash it and let it cool for a couple of minutes."
       },
       {
         "at": 8,
         "title": "Cook the pancakes",
         "mins": 6,
-        "text": "Mix the mash with the egg and cumin. Cook small pancakes in the oil over medium heat until set all the way through, turning once."
+        "cook": "Pan, medium heat: 2 to 3 min each side",
+        "text": "Mix the mash with the egg and cumin. Cook small pancakes in the oil until set all the way through."
       },
       {
         "at": 4,
         "title": "Toast and yoghurt",
         "mins": 3,
+        "cook": "Toaster: 2 to 3 min",
         "text": "While they cook, toast the sourdough and stir the infant cereal through the yoghurt."
       },
       {
@@ -2270,6 +2308,7 @@
         "at": 5,
         "title": "Toast and yoghurt",
         "mins": 2,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Toast the sourdough and stir the infant cereal through the yoghurt."
       },
       {
@@ -2368,7 +2407,8 @@
         "at": 6,
         "title": "Cook the omelette",
         "mins": 5,
-        "text": "Cook in the oil over medium heat until the egg is set and the prawn is cooked through. Toast the sourdough while it cooks."
+        "cook": "Pan, medium heat: 4 to 5 min, turning once",
+        "text": "Cook the omelette in the oil until the egg is set and the prawn is pink all the way through. Toast the sourdough while it cooks."
       },
       {
         "at": 0,
@@ -2416,12 +2456,14 @@
         "at": 7,
         "title": "Cook the fritters",
         "mins": 6,
-        "text": "Cook small fritters in the oil over medium heat until set all the way through, turning once."
+        "cook": "Pan, medium heat: 2 to 3 min each side",
+        "text": "Cook small fritters in the oil until set all the way through."
       },
       {
         "at": 5,
         "title": "Toast and dip",
         "mins": 3,
+        "cook": "Toaster: 2 to 3 min",
         "text": "While they cook, toast the sourdough and stir the paprika and infant cereal through the yoghurt."
       },
       {
@@ -2477,7 +2519,8 @@
         "at": 38,
         "title": "Meatballs into the air fryer",
         "mins": 12,
-        "text": "Air fry the meatballs at 190 C for 10 to 12 minutes, until there is no pink inside."
+        "cook": "Air fryer, 190 C: 10 to 12 min",
+        "text": "Cook the meatballs until there is no pink inside."
       },
       {
         "at": 36,
@@ -2489,25 +2532,29 @@
         "at": 26,
         "title": "Swap: potatoes in",
         "mins": 10,
-        "text": "Take the meatballs out and set them aside. Air fry the potatoes on their own at 200 C for 10 minutes."
+        "cook": "Air fryer, 200 C: 10 min alone (18 min in total)",
+        "text": "Take the meatballs out and set them aside. Put the potatoes in on their own."
       },
       {
         "at": 24,
         "title": "Make the sauce",
         "mins": 9,
-        "text": "While the potatoes cook, warm the other 1 tsp of oil in a pan and cook 2 crushed garlic cloves for 30 seconds. Add the tomatoes, tomato paste, stock and pinch of oregano and simmer for 8 minutes."
+        "cook": "Pan, medium heat: about 9 min",
+        "text": "While the potatoes cook, warm the other 1 tsp of oil and cook 2 crushed garlic cloves for 30 seconds. Add the tomatoes, tomato paste, stock and pinch of oregano and simmer for 8 minutes."
       },
       {
         "at": 16,
         "title": "Add the broccoli and carrot",
         "mins": 8,
-        "text": "Add both to the potatoes in the air fryer and cook everything for 8 more minutes."
+        "cook": "Air fryer, 200 C: 8 more min",
+        "text": "Add both to the potatoes. Everything comes out together."
       },
       {
         "at": 14,
         "title": "Warm the meatballs in the sauce",
         "mins": 10,
-        "text": "Put the meatballs in the simmering sauce and keep it on low until the vegetables are done."
+        "cook": "Same pan, low heat: 10 min",
+        "text": "Put the meatballs in the sauce and leave it on low until the vegetables are done."
       },
       {
         "at": 5,
@@ -2570,10 +2617,11 @@
           "high": 305
         },
         "title": "Switch it on",
-        "text": {
-          "low": "Cook on LOW for 6 to 7 hours with the lid on.",
-          "high": "Cook on HIGH for 4 to 5 hours with the lid on."
+        "cook": {
+          "low": "LOW, lid on: 6 to 7 hours",
+          "high": "HIGH, lid on: 4 to 5 hours"
         },
+        "text": "Leave the lid on the whole time.",
         "on": true
       },
       {
@@ -2586,7 +2634,8 @@
         "at": 15,
         "title": "Make the slaw and sides",
         "mins": 12,
-        "text": "Shred 100 g of the cabbage and mix with 0.5 cup of the yoghurt and the juice of 1 lime. Heat the corn, mash the avocado and warm 4 of the tortillas."
+        "cook": "Microwave corn: 2 min. Tortillas in a dry pan: 30 seconds each side",
+        "text": "Shred 100 g of the cabbage and mix with 0.5 cup of the yoghurt and the juice of 1 lime. Mash the avocado. Heat the corn and warm 4 of the tortillas just before serving."
       },
       {
         "at": 0,
@@ -2660,25 +2709,28 @@
           "high": 285
         },
         "title": "Switch it on",
-        "text": {
-          "low": "Cook on LOW for 6 hours with the lid on.",
-          "high": "Cook on HIGH for 4 hours with the lid on."
+        "cook": {
+          "low": "LOW, lid on: 6 hours, then 30 min with the orzo",
+          "high": "HIGH, lid on: 4 hours, then 30 min with the orzo"
         },
+        "text": "Leave the lid on until the orzo goes in.",
         "on": true
       },
       {
         "at": 45,
         "title": "Add the orzo",
         "mins": 30,
-        "text": {
-          "low": "Break up the chicken with two forks. Stir in the orzo and the other 1.5 cups of stock, turn the cooker up to HIGH and cook for 30 minutes, stirring once halfway.",
-          "high": "Break up the chicken with two forks. Stir in the orzo and the other 1.5 cups of stock and cook on HIGH for 30 minutes, stirring once halfway."
-        }
+        "cook": {
+          "low": "Turn up to HIGH, lid on: 30 min",
+          "high": "HIGH, lid on: 30 more min"
+        },
+        "text": "Break up the chicken with two forks. Stir in the orzo and the other 1.5 cups of stock. Stir once after 15 minutes."
       },
       {
         "at": 10,
         "title": "Finish",
         "mins": 5,
+        "cook": "Cooker off: 2 to 3 min",
         "text": "Check the orzo is tender, then turn the cooker off. Stir in the spinach until it wilts, then the yoghurt, the juice of the lemon and the chopped parsley."
       },
       {
@@ -2741,7 +2793,8 @@
         "at": 30,
         "title": "Start the rice",
         "mins": 15,
-        "text": "Put the rice in a small pot with 0.66 cup water. Bring to the boil, then cover and simmer on low for about 12 minutes. Turn off the heat and leave the lid on until serving."
+        "cook": "Small pot, low heat, lid on: 12 min once boiling",
+        "text": "Put the rice in with 0.66 cup water and bring it to the boil, then cover and turn it down. When the time is up, turn off the heat and leave the lid on until serving."
       },
       {
         "at": 27,
@@ -2753,7 +2806,8 @@
         "at": 20,
         "title": "Salmon into the air fryer",
         "mins": 10,
-        "text": "Air fry at 190 C for 8 to 10 minutes, until it flakes easily."
+        "cook": "Air fryer, 190 C: 8 to 10 min",
+        "text": "Cook the salmon until it flakes easily."
       },
       {
         "at": 18,
@@ -2851,12 +2905,14 @@
         "at": 10,
         "title": "Cook the egg",
         "mins": 5,
-        "text": "Chop the spinach finely and beat it with the egg. Cook in the oil over medium heat until set all the way through."
+        "cook": "Pan, medium heat: 3 to 4 min, turning once",
+        "text": "Chop the spinach finely and beat it with the egg. Cook in the oil until set all the way through."
       },
       {
         "at": 8,
         "title": "Toast and yoghurt",
         "mins": 3,
+        "cook": "Toaster: 2 to 3 min",
         "text": "While the egg cooks, toast the sourdough and stir the infant cereal through the yoghurt."
       },
       {
@@ -2909,12 +2965,14 @@
         "at": 10,
         "title": "Cook the prawns",
         "mins": 6,
-        "text": "Mince the prawns finely. Cook in the oil with a little of the garlic, crushed, over medium heat until cooked through. Take off the heat and add a squeeze of lime."
+        "cook": "Pan, medium heat: 2 to 3 min",
+        "text": "Mince the prawns finely and crush a little of the garlic. Cook both in the oil, stirring, until the prawns are pink all the way through. Take off the heat and add a squeeze of lime."
       },
       {
         "at": 5,
         "title": "Toast and yoghurt",
         "mins": 2,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Toast the sourdough and stir the infant cereal through the yoghurt."
       },
       {
@@ -2970,6 +3028,7 @@
         "at": 8,
         "title": "Toast, tahini and yoghurt",
         "mins": 3,
+        "cook": "Toaster: 2 to 3 min",
         "text": "While it soaks, toast the sourdough, thin the tahini with a little water, and stir the infant cereal through the yoghurt."
       },
       {
@@ -3031,7 +3090,8 @@
         "at": 8,
         "title": "Cook the pancakes",
         "mins": 7,
-        "text": "Cook small pancakes in the oil over medium heat until set all the way through, turning once."
+        "cook": "Pan, medium heat: about 3 min each side",
+        "text": "Cook small pancakes in the oil until set all the way through."
       },
       {
         "at": 4,
@@ -3096,37 +3156,43 @@
         "at": 33,
         "title": "Brown the tempeh and onion",
         "mins": 6,
-        "text": "Cook the tempeh and onion in the oil in a large pot until golden."
+        "cook": "Large pot, medium-high heat: 6 min",
+        "text": "Cook the tempeh and onion in the oil, stirring, until golden."
       },
       {
         "at": 27,
         "title": "Add the aromatics and chicken",
         "mins": 4,
-        "text": "Stir in the garlic, ginger and turmeric for 30 seconds, then the chicken."
+        "cook": "Same pot, medium-high heat: 4 min",
+        "text": "Stir in the garlic, ginger and turmeric for 30 seconds. Add the chicken and stir until the outside is no longer pink."
       },
       {
         "at": 23,
         "title": "Simmer the curry",
         "mins": 10,
-        "text": "Add the coconut milk, 0.5 cup of the stock, the lemongrass and lime leaves. Simmer gently."
+        "cook": "Low heat: 10 min (18 min in total)",
+        "text": "Add the coconut milk, 0.5 cup of the stock, the lemongrass and lime leaves. Keep it at a gentle bubble."
       },
       {
         "at": 22,
         "title": "Start the rice",
         "mins": 15,
-        "text": "While the curry simmers, put the rice and 1 cup of stock in a small pot. Bring to the boil, cover and simmer on low for 12 minutes, then rest with the lid on."
+        "cook": "Small pot, low heat, lid on: 12 min once boiling",
+        "text": "While the curry simmers, put the rice in with 1 cup of stock and bring it to the boil, then cover and turn it down. When the time is up, turn off the heat and leave the lid on until serving."
       },
       {
         "at": 13,
         "title": "Add the veg",
         "mins": 8,
-        "text": "Add the beans and zucchini and simmer until soft and the chicken is cooked through."
+        "cook": "Low heat: 8 more min",
+        "text": "Add the beans and zucchini. It is ready when they are soft and the chicken has no pink in the middle."
       },
       {
         "at": 5,
         "title": "Finish",
         "mins": 3,
-        "text": "Lift out the lemongrass and every lime leaf. Stir in the spinach, the juice of the lime and black pepper."
+        "cook": "Low heat: about 1 min",
+        "text": "Lift out the lemongrass and every lime leaf. Stir in the spinach until it wilts, then take off the heat and add the juice of the lime and black pepper."
       },
       {
         "at": 0,
@@ -3197,19 +3263,22 @@
         "at": 20,
         "title": "Corn into the air fryer",
         "mins": 4,
-        "text": "Air fry the corn cobs on their own at 200 C."
+        "cook": "Air fryer, 200 C: 4 min alone (12 to 14 min in total)",
+        "text": "Put the corn cobs in on their own. They stay in when the pork goes in."
       },
       {
         "at": 16,
         "title": "Add the pork",
         "mins": 10,
-        "text": "Turn the corn, add the pork beside it and cook both for 8 to 10 minutes, until the pork has no pink in the middle."
+        "cook": "Air fryer, 200 C: 8 to 10 more min",
+        "text": "Turn the corn and put the pork beside it. Both come out together, when the pork has no pink in the middle."
       },
       {
         "at": 6,
         "title": "Rest and slice",
         "mins": 6,
-        "text": "Rest the pork for 5 minutes. While it rests, microwave the rice, cut the kernels off the corn and slice the avocado. Then slice the pork thinly across the grain."
+        "cook": "Microwave rice cup: packet time, usually 90 seconds",
+        "text": "Leave the pork to rest for 5 minutes. While it rests, microwave the rice, cut the kernels off the corn and slice the avocado. Then slice the pork thinly across the grain."
       },
       {
         "at": 0,
@@ -3268,19 +3337,22 @@
         "at": 45,
         "title": "Brown the eggplant",
         "mins": 9,
-        "text": "Cook the eggplant and onion in the oil in a large pot over medium-high heat until golden and starting to soften."
+        "cook": "Large pot, medium-high heat: 9 min",
+        "text": "Cook the eggplant and onion in the oil, stirring now and then, until golden and starting to soften."
       },
       {
         "at": 36,
         "title": "Add the spices",
         "mins": 1,
+        "cook": "Same pot: 1 min",
         "text": "Stir in the garlic, allspice, cinnamon and tomato paste."
       },
       {
         "at": 35,
         "title": "Simmer",
         "mins": 25,
-        "text": "Add the tomatoes, stock, chickpeas and lentils. Bring to the boil, then cover and simmer on low, stirring now and then, until the lentils and eggplant are very soft."
+        "cook": "Low heat, lid on: about 25 min",
+        "text": "Add the tomatoes, stock, chickpeas and lentils. Bring to the boil, then cover and turn it down. Stir now and then. It is ready when the lentils and eggplant are very soft."
       },
       {
         "at": 15,
@@ -3292,7 +3364,8 @@
         "at": 6,
         "title": "Finish",
         "mins": 4,
-        "text": "Stir in the spinach, the juice of the other half lemon and black pepper. Toast the sourdough."
+        "cook": "Low heat: about 1 min. Toaster: 2 to 3 min",
+        "text": "Put the sourdough on to toast. Stir the spinach into the stew until it wilts, then take off the heat and add the juice of the other half lemon and black pepper."
       },
       {
         "at": 0,
@@ -3361,29 +3434,33 @@
           "high": 340
         },
         "title": "Switch it on",
-        "text": {
-          "low": "Cook on LOW for 8 hours with the lid on.",
-          "high": "Cook on HIGH for 5 hours with the lid on."
+        "cook": {
+          "low": "LOW, lid on: 8 hours",
+          "high": "HIGH, lid on: 5 hours"
         },
+        "text": "Leave the lid on the whole time.",
         "on": true
       },
       {
         "at": 38,
         "title": "Thicken the sauce",
-        "mins": 3,
-        "text": "Lift out the orange peel. Mix the cornflour with 2 tbsp of cold water, stir it in and turn the cooker to HIGH with the lid off."
+        "mins": 35,
+        "cook": "HIGH, lid off: about 35 min",
+        "text": "Lift out the orange peel. Mix the cornflour with 2 tbsp of cold water and stir it in. Leave it to thicken while you cook the rice and broccoli."
       },
       {
         "at": 30,
         "title": "Start the rice",
         "mins": 18,
-        "text": "Put the rice and the other 1.5 cups of stock in a pot. Bring to the boil, cover and simmer on low for 12 minutes, then rest with the lid on."
+        "cook": "Small pot, low heat, lid on: 12 min once boiling",
+        "text": "Put the rice in with the other 1.5 cups of stock and bring it to the boil, then cover and turn it down. When the time is up, turn off the heat and leave the lid on until serving."
       },
       {
         "at": 10,
         "title": "Cook the broccoli",
         "mins": 5,
-        "text": "Cut the broccoli into florets and microwave, covered, with a splash of water until tender. Slice the spring onions."
+        "cook": "Microwave, covered: 3 to 4 min",
+        "text": "Cut the broccoli into florets and microwave with a splash of water until tender. Slice the spring onions while it cooks."
       },
       {
         "at": 3,
@@ -3491,12 +3568,14 @@
         "at": 7,
         "title": "Cook the egg",
         "mins": 4,
-        "text": "Beat the egg with the peas and dill. Cook in the oil over medium heat until set all the way through."
+        "cook": "Pan, medium heat: 3 to 4 min, turning once",
+        "text": "Beat the egg with the peas and dill. Cook in the oil until set all the way through."
       },
       {
         "at": 3,
         "title": "Toast and yoghurt",
         "mins": 2,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Toast the sourdough and spread with the avocado. Stir the infant cereal through the yoghurt."
       },
       {
@@ -3592,7 +3671,8 @@
         "at": 9,
         "title": "Cook the pancakes",
         "mins": 8,
-        "text": "Cook small pancakes in the oil over medium-low heat until set all the way through, turning once."
+        "cook": "Pan, medium-low heat: 3 to 4 min each side",
+        "text": "Cook small pancakes in the oil until set all the way through."
       },
       {
         "at": 1,
@@ -3645,6 +3725,7 @@
         "at": 5,
         "title": "Toast and yoghurt",
         "mins": 2,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Toast the sourdough and stir the infant cereal through the yoghurt."
       },
       {
@@ -3698,12 +3779,14 @@
         "at": 7,
         "title": "Cook",
         "mins": 5,
-        "text": "Cook in the oil over medium heat until set all the way through."
+        "cook": "Pan, medium heat: 4 to 5 min, turning once",
+        "text": "Cook the egg mix in the oil until set all the way through."
       },
       {
         "at": 2,
         "title": "Toast and yoghurt",
         "mins": 2,
+        "cook": "Toaster: 2 to 3 min",
         "text": "Toast the sourdough. Stir the infant cereal through the yoghurt."
       },
       {

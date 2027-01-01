@@ -1198,12 +1198,80 @@ function methodSteps(r) {
         h(
           "div",
           { class: "step-body" },
-          when || s.mins ? h("div", { class: "step-when" }, when ? h("strong", null, when) : null, s.mins ? h("span", null, `takes ${fmtMins(s.mins)}`) : null) : null,
+          when || s.mins ? h("div", { class: "step-when" }, when ? h("strong", null, when) : null, s.mins ? h("span", null, timed && clock ? `to ${clockBefore(state.dinnerTime, s.at - s.mins)} (${fmtMins(s.mins)})` : fmtMins(s.mins)) : null) : null,
           s.title ? h("h4", null, s.title) : null,
+          s.cook ? h("p", { class: "cook" }, s.cook) : null,
           h("p", null, s.text)
         )
       );
     })
+  );
+}
+
+// Ingredient tick boxes, for getting everything out before you start. They stay on this phone and start fresh the
+// next day, so a repeated meal never opens half ticked.
+const GOT_PREFIX = "hm:got:";
+
+function loadGot(id) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(GOT_PREFIX + id) || "null");
+    if (saved && saved.day === localISO()) return new Set(saved.items);
+  } catch (e) {
+    /* ignore */
+  }
+  return new Set();
+}
+
+function saveGot(id, got) {
+  try {
+    if (got.size) localStorage.setItem(GOT_PREFIX + id, JSON.stringify({ day: localISO(), items: [...got] }));
+    else localStorage.removeItem(GOT_PREFIX + id);
+  } catch (e) {
+    /* ignore */
+  }
+}
+
+function ingredientsCard(r) {
+  const got = loadGot(r.id);
+  const count = h("span", { class: "got-count", role: "status" });
+  const clear = h(
+    "button",
+    {
+      type: "button",
+      class: "secondary small",
+      onclick: () => {
+        got.clear();
+        saveGot(r.id, got);
+        boxes.forEach((b) => (b.checked = false));
+        show();
+      },
+    },
+    "Clear ticks"
+  );
+  const show = () => {
+    const n = r.ingredients.filter((i) => got.has(i)).length;
+    count.textContent = n === r.ingredients.length ? "Everything's out" : `${n} of ${r.ingredients.length} out`;
+    clear.hidden = !n;
+  };
+  const boxes = r.ingredients.map((i) =>
+    h("input", {
+      type: "checkbox",
+      checked: got.has(i),
+      onchange: (e) => {
+        if (e.target.checked) got.add(i);
+        else got.delete(i);
+        saveGot(r.id, got);
+        show();
+      },
+    })
+  );
+  show();
+  return h(
+    "div",
+    { class: "card" },
+    h("div", { class: "got-head" }, h("h3", null, "Ingredients"), count),
+    h("ul", { class: "ingredients" }, r.ingredients.map((i, n) => h("li", null, h("label", null, boxes[n], h("span", null, i))))),
+    clear
   );
 }
 
@@ -1273,7 +1341,7 @@ function viewRecipe(id) {
       h(
         "div",
         { class: "recipe-side" },
-        h("div", { class: "card" }, h("h3", null, "Ingredients"), h("ul", { class: "ingredients" }, r.ingredients.map((i) => h("li", null, i)))),
+        ingredientsCard(r),
         h("div", { class: "card baby-card" }, h("h3", null, "Baby version"), h("p", { class: "baby" }, r.baby), chips(r.allergens), r.iron ? h("p", { class: "note" }, "Iron: " + r.iron) : null)
       ),
       h(

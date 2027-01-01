@@ -208,7 +208,15 @@ label.inline { display: flex; align-items: center; gap: 8px; margin: 0; }
 .back { margin-bottom: 8px; font-weight: 600; }
 .back a { display: inline-block; padding: 6px 0; }
 .ingredients { list-style: none; margin: 0; padding: 0; }
-.ingredients li { padding: 7px 0; border-bottom: 1px solid var(--border); }
+.got-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.got-count { color: var(--muted); font-size: 0.9375rem; white-space: nowrap; }
+.ingredients label { display: flex; align-items: center; gap: 12px; margin: 0; padding: 9px 0; font-weight: 400; line-height: 1.35; cursor: pointer; }
+.ingredients input { appearance: none; -webkit-appearance: none; display: grid; place-items: center; flex: none; width: 24px; height: 24px; margin: 0; border: 2px solid var(--muted); border-radius: 7px; }
+.ingredients input:checked { background: var(--accent); border-color: var(--accent); }
+.ingredients input:checked::after { content: ""; width: 6px; height: 11px; margin-top: -3px; border: solid var(--accent-text); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.ingredients input:checked + span { color: var(--muted); text-decoration: line-through; }
+.ingredients + button { margin-top: 10px; }
+.ingredients li { border-bottom: 1px solid var(--border); }
 .ingredients li:last-child { border-bottom: 0; }
 .method-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-bottom: 18px; }
 .method-controls .tabs { margin: 6px 0; }
@@ -228,6 +236,8 @@ ol.steps { list-style: none; margin: 0; padding: 0; }
 .step-other .step-when strong { font-size: 1.0625rem; color: var(--text); }
 .step-on .step-when strong { color: var(--red); }
 .step h4 { margin: 2px 0; }
+/* heat and time: the line to read from across the kitchen */
+.cook { width: fit-content; margin: 5px 0 7px; padding: 5px 11px; border-radius: 9px; background: #ffe3a6; color: #3a2600; font-weight: 700; line-height: 1.35; }
 .note-item { background: var(--chip); border-radius: 12px; padding: 10px 14px; margin: 6px 0; }
 
 /* ---------- shopping ---------- */

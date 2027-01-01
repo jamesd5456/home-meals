@@ -6,7 +6,7 @@ import {
   classifyNight, parseForecast, suggestSwap,
   parseQty, currentListIndex, classifyExtra, sectionForAisle, buildGroups, isDoubleTap, compareTicked,
   mondayOfISO, firstCalendarMonday, matchesSearch, needsSlowCooker, slowCookerDay,
-  clockBefore, cookSettings, fmtMins, startTimes, stepsFor, bedtimeJobs, nightBefore,
+  clockBefore, cookSettings, fmtMins, startTimes, stepsFor, bedtimeJobs, nightBefore, cookLineProblem,
 } from "../js/logic.js";
 
 // dates
@@ -229,8 +229,16 @@ assert.deepEqual(stepsFor({ steps: ["Old card."] })[0], { text: "Old card." });
 assert.equal(needsSlowCooker(timed), true);
 assert.equal(fmtMins(90), "1 h 30 min");
 
+// a step that heats something has to say for how long
+assert.ok(cookLineProblem({ at: 20, title: "Corn into the air fryer", mins: 4, text: "Air fry the corn cobs on their own at 200 C." }));
+assert.ok(cookLineProblem({ at: 20, title: "Corn in", cook: "Air fryer, 200 C", text: "Put the corn in." }));
+assert.ok(cookLineProblem({ at: 20, title: "On", cook: { low: "LOW: 8 hours", high: "HIGH" }, text: "Go." }));
+assert.equal(cookLineProblem({ at: 20, title: "Corn in", cook: "Air fryer, 200 C: 4 min alone (12 to 14 min in total)", text: "Put the corn in." }), null);
+assert.equal(cookLineProblem({ at: 9, title: "Slaw", text: "While the tray bakes, shred the cabbage." }), null);
+
 // recipe data: timed steps have a title and text, and run in order from first to serve
 for (const r of JSON.parse(readFileSync(new URL("../data/recipes.json", import.meta.url)))) {
+  for (const s of r.steps) assert.equal(cookLineProblem(s), null, `${r.id}, "${s.title}": ${cookLineProblem(s)}`);
   for (const setting of cookSettings(r).length ? cookSettings(r) : [null]) {
     const steps = stepsFor(r, setting).filter((s) => s.title);
     for (const s of steps) assert.ok(s.text && (s.when || typeof s.at === "number"), `${r.id}: ${s.title}`);
