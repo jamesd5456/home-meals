@@ -344,15 +344,17 @@ export function slowCookerDay(plan, byId, day) {
 /* ---------- recipe steps ---------- */
 
 // A step is either a plain string (older cards) or
-//   { at, title, text, mins?, on? }    at = minutes before you eat that the step starts (0 = serve)
+//   { at, title, text, mins?, cook?, on? }    at = minutes before you eat that the step starts (0 = serve)
 //   { when, title, text, mins? }       when = a label for jobs on another day or after dinner ("The night before")
 // On slow cooker cards `at` and `text` can be { low, high }, so the times match the setting you're using.
+// `cook` is the heat and time line ("Air fryer, 200 C: 4 min alone (12 to 14 min in total)"). It can be { low, high } too.
+// Every step that heats food needs one: see cookLineProblem.
 // `on: true` marks the step where the slow cooker is switched on.
 
 export function stepText(step) {
   if (typeof step === "string") return step;
-  const text = typeof step.text === "object" ? Object.values(step.text).join(" ") : step.text;
-  return `${step.title || ""} ${text || ""}`.trim();
+  const all = (v) => (v && typeof v === "object" ? Object.values(v).join(" ") : v || "");
+  return `${step.title || ""} ${all(step.cook)} ${all(step.text)}`.replace(/\s+/g, " ").trim();
 }
 
 // ["low", "high"] when the card has times for both settings, otherwise [].
@@ -364,7 +366,7 @@ export function cookSettings(recipe) {
 // Steps with the chosen slow cooker setting filled in, all in one shape: { at, when, title, text, mins, on }.
 export function stepsFor(recipe, setting) {
   const pick = (v) => (v && typeof v === "object" ? v[setting] ?? Object.values(v)[0] : v);
-  return (recipe.steps || []).map((s) => (typeof s === "string" ? { text: s } : { ...s, at: pick(s.at), text: pick(s.text) }));
+  return (recipe.steps || []).map((s) => (typeof s === "string" ? { text: s } : { ...s, at: pick(s.at), text: pick(s.text), ...(s.cook ? { cook: pick(s.cook) } : {}) }));
 }
 
 // Clock time `minutesBefore` minutes ahead of an "HH:MM" meal: ("18:00", 290) is "1:10 pm".
@@ -374,6 +376,22 @@ export function clockBefore(meal, minutesBefore) {
   const t = ((raw % 1440) + 1440) % 1440;
   const hour = Math.floor(t / 60);
   return `${hour % 12 || 12}:${String(t % 60).padStart(2, "0")} ${hour < 12 ? "am" : "pm"}`;
+}
+
+// Why a timed step's cooking time isn't clear, or null if it's fine. `npm test` runs this over every card, so a step
+// can't say "air fry the corn at 200 C" without saying for how long.
+export function cookLineProblem(step) {
+  if (typeof step === "string" || step.when) return null; // older cards, and jobs on another day
+  const TIME = /\d+(\.\d+)?( to \d+)?( more)? (min|seconds|hours?)\b|packet time/;
+  const lines = step.cook ? (typeof step.cook === "object" ? Object.values(step.cook) : [step.cook]) : [];
+  if (lines.some((l) => !TIME.test(l))) return "the cook line has no time";
+  if (lines.length) return null;
+  const text = stepText(step)
+    .replace(/\bwhile [^,.]*[,.]/gi, " ") // "While the potatoes cook, ..." is about another step
+    .replace(/slow cooker|cooked|boiling water|off the heat|roast veg\w*/gi, " ");
+  return /\b(air fry|air fryer|oven|roast|bake|simmer|fry|brown the|boil|microwave|toast the|cook|warm|heat|wilts?)\b/i.test(text)
+    ? "it heats something but has no cook line"
+    : null;
 }
 
 export function fmtMins(mins) {
