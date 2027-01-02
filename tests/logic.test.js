@@ -238,6 +238,7 @@ assert.equal(cookLineProblem({ at: 9, title: "Slaw", text: "While the tray bakes
 
 // recipe data: timed steps have a title and text, and run in order from first to serve
 for (const r of JSON.parse(readFileSync(new URL("../data/recipes.json", import.meta.url)))) {
+  for (const s of r.steps) assert.ok(s.title && (s.when || s.at !== undefined), `${r.id} has a step with no time`);
   for (const s of r.steps) assert.equal(cookLineProblem(s), null, `${r.id}, "${s.title}": ${cookLineProblem(s)}`);
   for (const setting of cookSettings(r).length ? cookSettings(r) : [null]) {
     const steps = stepsFor(r, setting).filter((s) => s.title);

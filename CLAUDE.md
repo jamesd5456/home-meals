@@ -16,7 +16,10 @@ Recipe steps: write new dinner and breakfast cards with timed steps, not one par
 - Never write "for the last 8 minutes". Make it its own step at the time it goes in.
 - Add up the steps honestly, including prep and oven heating, and make the card's `time` match.
 - Slow cooker cards give both settings: `at`, `cook` and `text` can be `{ "low": ..., "high": ... }`, and the switch-on step has `"on": true`, which puts its time on the Today page.
-Older cards still have plain text steps and work as they are; convert one when it comes back into a plan. `npm test` checks that timed steps are complete and in order.
+- No infant cereal in any card: use Weet-Bix where a breakfast needs a fortified cereal.
+- Prawns for a family dinner are bought fresh that day (first step `"when": "Earlier today"`). Frozen prawns are only for the baby's breakfasts, with a thaw step.
+- Cook rice in no-salt-added stock, with the time to the boil in the `cook` line: `"Small pot: high heat until it boils (about 3 min), then low heat, lid on, 12 min"`.
+Every card has timed steps (the last plain text ones were converted on 2 Jan 2027). `npm test` checks that they are complete and in order.
 
 Night-before jobs: put them in the recipe as a step with `"when": "The night before"` (title starting "Thaw ..." or "Mix/Make ..."). The site then flags the meal and lists the job under "Before bed tonight" on the evening before. Add an `evening` prep line in `data/plan.json` only for something the recipe doesn't cover (such as thawing a packed portion) or to give an amount.
 
