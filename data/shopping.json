@@ -2,9 +2,9 @@
   {
     "id": "shop",
     "title": "Shopping list",
-    "covers": "Mon 28 Dec to Sun 3 Jan",
-    "shops": "Sun 27 Dec (Mon 28 Dec to Sun 3 Jan)",
-    "estimate": "Everything this week's meals need is on this list, in its aisle. An asterisk (*) means it might be at home, so check the house before you buy. Dinners are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $120 to $165 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the chicken, salmon, pork and beef on Sunday, and keep the prawns frozen.",
+    "covers": "Mon 4 to Sun 10 Jan",
+    "shops": "Sun 3 Jan (Mon 4 to Sun 10 Jan)",
+    "estimate": "What this week's meals need, minus what's already at home. An asterisk (*) means it might be at home, so check the house before you buy. Dinners are sized for 2 adults, with a couple of spoonfuls for the baby. Roughly $90 to $125 (an estimate, not live prices). Clear ticked-off items first; anything unticked from last week may still show. Freeze the salmon and pork shoulder on Sunday. Buy the prawns fresh on Friday.",
     "items": [
       {
         "id": "w1-capsicum",
@@ -2006,6 +2006,151 @@
         "id": "d2803-76",
         "text": "Frozen berries*, 2 tbsp (Mon breakfast)",
         "section": "frozen"
+      },
+      {
+        "id": "d0401-02",
+        "text": "Garlic*, 15 cloves (Tue, Wed, Fri, Sat; one head at home, and Sunday uses 5)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-03",
+        "text": "Ginger, 50 g (Mon, Tue, Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-04",
+        "text": "Spring onions, 4 (Mon, Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-05",
+        "text": "Limes, 4 (3.25 needed after the one at home: Tue, Fri, Sat, Sat breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-06",
+        "text": "Lemons*, 1 (Wed)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-07",
+        "text": "Banana*, 1 (0.5 needed: Thu breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-08",
+        "text": "Avocados, 2 (1.5 needed after the one at home: Sat, Sat breakfast, Sun breakfast)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-09",
+        "text": "Red capsicums*, 2 (Fri, Sat)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-10",
+        "text": "Lebanese cucumbers, 1 (Tue)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-11",
+        "text": "Broccoli, 550 g (350 g Wed, 200 g Fri; the head at home is for Sunday)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-12",
+        "text": "Green beans, 150 g (Fri)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-13",
+        "text": "Carrots*, 6 (5.5 needed: Mon, Tue, Wed, Fri; part bag at home, and Sunday uses 3)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-15",
+        "text": "Baby spinach*, 40 g (Fri breakfast, Sun breakfast; skip if the bag at home is still in date)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-16",
+        "text": "Fennel bulb, 1 small (Wed)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-17",
+        "text": "Sweet potato*, 400 g (Tue breakfast, Sat; one at home, check its weight)",
+        "section": "fruit-grocer"
+      },
+      {
+        "id": "d0401-21",
+        "text": "Sourdough*, 4 slices (Tue breakfast, Fri breakfast, Sat breakfast, Sun breakfast)",
+        "section": "bakery"
+      },
+      {
+        "id": "d0401-22",
+        "text": "Eggs*, 5 (Mon, Tue breakfast, Fri breakfast, Sun breakfast; two cartons at home, check the count)",
+        "section": "deli"
+      },
+      {
+        "id": "d0401-25",
+        "text": "Skinless salmon fillets, 340 g (Tue; 2 fillets; freeze on Sunday, so buy fish not labelled previously frozen, or a frozen pack)",
+        "section": "meat"
+      },
+      {
+        "id": "d0401-26",
+        "text": "Boneless pork shoulder, 800 g (Wed; cut into 4 chunks and freeze flat on Sunday)",
+        "section": "meat"
+      },
+      {
+        "id": "d0401-30",
+        "text": "Tasty cheese*, 0.15 cup grated (Fri breakfast)",
+        "section": "dairy"
+      },
+      {
+        "id": "d0401-33",
+        "text": "Parmesan*, 4 tbsp grated (Wed, Thu; adults only)",
+        "section": "dairy"
+      },
+      {
+        "id": "d0401-37",
+        "text": "No-salt-added stock*, 4.8 cups (Mon, Tue, Wed, Fri, Sat)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0401-39",
+        "text": "Dried penne*, 320 g (240 g Wed, 80 g Thu; use the open maccheroni first)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0401-43",
+        "text": "Dried rice vermicelli, 120 g (Fri)",
+        "section": "aisle-8"
+      },
+      {
+        "id": "d0401-44",
+        "text": "Crushed tomatoes no added salt, 3 cans (Wed, Sat)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0401-45",
+        "text": "Red salmon no added salt*, 1 can (Sat breakfast; 105 g can; use the John West can if its label shows no added salt)",
+        "section": "aisle-9"
+      },
+      {
+        "id": "d0401-58",
+        "text": "Fennel seeds, 2 tsp (Wed; new spice)",
+        "section": "aisle-10"
+      },
+      {
+        "id": "d0401-61",
+        "text": "Frozen shelled edamame*, 1 cup (Tue)",
+        "section": "frozen"
+      },
+      {
+        "id": "d0401-24",
+        "text": "Raw peeled prawns, 350 g (Fri; buy fresh from the fishmonger on Friday, not on Sunday)",
+        "section": "meat"
       }
     ]
   }

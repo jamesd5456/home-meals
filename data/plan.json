@@ -1,5 +1,5 @@
 {
-  "note": "Plan runs to Sun 3 Jan. Each week is added once it is approved.",
+  "note": "Plan runs to Sun 10 Jan. Each week is added once it is approved.",
   "days": [
     {
       "date": "2026-11-18",
@@ -526,8 +526,96 @@
         {
           "when": "after-dinner",
           "text": "Pack tomorrow's beef, rice and broccoli and refrigerate."
+        },
+        {
+          "when": "evening",
+          "text": "Freeze the salmon and the pork shoulder (cut into 4 chunks)."
         }
       ]
+    },
+    {
+      "date": "2027-01-04",
+      "note": "Cauliflower and tempeh pancake, about 30 minutes. One adult serve plus the baby.",
+      "breakfast": "berry-kefir-peanut-almond-overnight-oats",
+      "dinner": "japanese-cauliflower-carrot-tempeh-pancake",
+      "jamesMeal": "Packed five-spice beef, rice and broccoli.",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Pack last night's five-spice beef, rice and broccoli."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "note": "Salmon rice bowls, about 30 minutes. Eat them fresh.",
+      "breakfast": "sweet-potato-egg-pancakes-yoghurt",
+      "dinner": "ginger-lime-salmon-rice-bowl-edamame",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Move the pork shoulder from the freezer to the fridge for tomorrow's slow cooker."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "note": "Slow cooker fennel pork ragu. Cook the full amount: it covers tonight, a packed portion and tomorrow night.",
+      "breakfast": "yoghurt-kiwi-tahini-cereal",
+      "dinner": "slow-cooker-fennel-pork-ragu-penne",
+      "prep": [
+        {
+          "when": "after-dinner",
+          "text": "Pack tomorrow's penne and ragu portion, and refrigerate the rest of the ragu."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "note": "Leftover ragu with fresh penne and cauliflower, about 20 minutes.",
+      "breakfast": "weetbix-banana-peanut-almond-cereal",
+      "dinner": "slow-cooker-fennel-pork-ragu-penne",
+      "jamesMeal": "Packed fennel pork ragu with penne and broccoli."
+    },
+    {
+      "date": "2027-01-08",
+      "note": "Saucy prawn noodles, about 30 minutes. Eat them fresh.",
+      "breakfast": "corn-spinach-cheese-fritters",
+      "dinner": "five-spice-prawn-greens-noodles",
+      "prep": [
+        {
+          "when": "morning",
+          "text": "Buy 350 g of fresh raw prawns from the fishmonger for tonight."
+        },
+        {
+          "when": "evening",
+          "text": "Move the chicken and cauliflower korma (16 Dec) from the freezer to the fridge for tomorrow night."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "note": "One-pot picadillo, about 50 minutes. Save half for tomorrow.",
+      "breakfast": "smoky-salmon-avocado-lime-toast",
+      "dinner": "cuban-beef-pork-sweet-potato-picadillo",
+      "jamesMeal": "Chicken and cauliflower korma from the freezer, thawed in the fridge.",
+      "prep": [
+        {
+          "when": "after-dinner",
+          "text": "Refrigerate the other half of the picadillo within 2 hours."
+        },
+        {
+          "when": "evening",
+          "text": "Move the Mexican beef chilli (18 Dec) from the freezer to the fridge for tomorrow night."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "note": "Leftover picadillo, reheated, about 10 minutes.",
+      "breakfast": "prawn-spinach-omelette-strips",
+      "dinner": "cuban-beef-pork-sweet-potato-picadillo",
+      "jamesMeal": "Mexican beef chilli from the freezer, thawed in the fridge."
     }
   ]
 }

@@ -1089,25 +1089,41 @@
   },
   {
     "id": "yoghurt-kiwi-tahini-cereal",
-    "title": "Yoghurt with kiwi, tahini and fortified cereal",
+    "title": "Yoghurt with kiwi, tahini and Weet-Bix",
     "type": "breakfast",
     "cuisine": "Baby breakfast",
     "time": "5 min",
     "serves": "1 baby serve",
     "allergens": [
       "dairy",
-      "sesame"
+      "sesame",
+      "wheat"
     ],
-    "iron": "Iron-fortified infant cereal stirred in.",
+    "iron": "Weet-Bix is iron-fortified; kiwi adds vitamin C.",
     "ingredients": [
-      "1/3 cup Greek yoghurt",
+      "0.33 cup Greek yoghurt",
       "1 kiwi fruit",
       "1 tsp tahini",
-      "1 tbsp iron-fortified infant cereal"
+      "1 Weet-Bix"
     ],
     "steps": [
-      "Peel and mash the kiwi.",
-      "Stir the tahini and cereal through the yoghurt and top with the kiwi."
+      {
+        "at": 5,
+        "title": "Mix the base",
+        "mins": 3,
+        "text": "Crush the Weet-Bix and stir it into the yoghurt with the tahini. Loosen with breast milk."
+      },
+      {
+        "at": 2,
+        "title": "Mash the kiwi",
+        "mins": 2,
+        "text": "Peel the kiwi, mash it well and swirl it through."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Serve soft and scoopable."
+      }
     ],
     "baby": "Smooth and soft. Mash the kiwi well.",
     "notes": "",
@@ -1429,7 +1445,7 @@
     "ingredients": [
       "105 g can red salmon",
       "1 tbsp Greek yoghurt",
-      "1 pinch smoked paprika",
+      "1 pinch paprika",
       "0.25 lime",
       "0.25 avocado",
       "1 slice sourdough"
@@ -1437,7 +1453,7 @@
     "steps": [
       {
         "at": 5,
-        "title": "Mash the salmon",
+        "title": "Toast the bread and mash the salmon",
         "mins": 4,
         "cook": "Toaster: 2 to 3 min",
         "text": "Put the sourdough on to toast. Drain the salmon, check for bones and mash with the yoghurt, paprika and a squeeze of lime."
@@ -1661,7 +1677,7 @@
     "title": "Smoky pork, charred corn and mango salsa bowls",
     "type": "dinner",
     "cuisine": "Mexican-style",
-    "time": "35 min",
+    "time": "36 min",
     "serves": "2 adult serves (tonight, and a packed portion tomorrow), plus a couple of spoonfuls for the baby",
     "allergens": [
       "dairy",
@@ -1688,30 +1704,30 @@
     ],
     "steps": [
       {
-        "at": 35,
+        "at": 36,
         "title": "Season the pork",
         "mins": 5,
-        "text": "Trim the pork. Rub it with the paprika, cumin, crushed garlic and oil, then leave it on the bench while you do the next step."
+        "text": "Trim the pork. Rub it with the paprika, cumin, crushed garlic and oil, then leave it on the bench while the corn cooks."
+      },
+      {
+        "at": 31,
+        "title": "Corn into the air fryer",
+        "mins": 14,
+        "cook": "Air fryer, 200 C: 12 to 14 min, turning once",
+        "text": "Cook the corn cobs on their own until charred in spots. The pork goes in after, because both won't fit in a small air fryer."
       },
       {
         "at": 30,
         "title": "Make the salsa and dressing",
         "mins": 10,
-        "text": "Dice the mango, tomatoes and red onion and mix with the juice of 1 lime. In another bowl, whisk the yoghurt, tahini, juice of the other half lime and 1 tbsp water."
+        "text": "While the corn cooks, dice the mango, tomatoes and red onion and mix with the juice of 1 lime. In another bowl, whisk the yoghurt, tahini, juice of the other half lime and 1 tbsp water."
       },
       {
-        "at": 20,
-        "title": "Corn into the air fryer",
-        "mins": 4,
-        "cook": "Air fryer, 200 C: 4 min alone (12 to 14 min in total)",
-        "text": "Put the corn cobs in on their own. They stay in when the pork goes in."
-      },
-      {
-        "at": 16,
-        "title": "Add the pork",
+        "at": 17,
+        "title": "Swap: pork in",
         "mins": 10,
-        "cook": "Air fryer, 200 C: 8 to 10 more min",
-        "text": "Turn the corn and put the pork beside it. Both come out together, when the pork has no pink in the middle."
+        "cook": "Air fryer, 200 C: 8 to 10 min, turning once",
+        "text": "Take the corn out and wrap it in foil to keep warm. Lay the pork flat in one layer and cook until there's no pink in the middle. If it doesn't fit flat, cook it in two batches and allow 10 more minutes."
       },
       {
         "at": 6,
@@ -2223,7 +2239,7 @@
   },
   {
     "id": "sweet-potato-egg-pancakes-yoghurt",
-    "title": "Sweet potato and egg pancakes with cereal yoghurt",
+    "title": "Sweet potato and egg pancakes with yoghurt",
     "type": "breakfast",
     "cuisine": "Baby breakfast",
     "time": "15 min",
@@ -2233,14 +2249,14 @@
       "dairy",
       "wheat"
     ],
-    "iron": "Egg and infant cereal add iron.",
+    "iron": "Egg adds some iron and the Weet-Bix is iron-fortified.",
     "ingredients": [
       "150 g sweet potato",
       "1 egg",
+      "1 Weet-Bix",
       "0.25 tsp ground cumin",
       "1 tsp oil",
       "3 tbsp Greek yoghurt",
-      "1 tbsp iron-fortified infant cereal",
       "1 slice sourdough"
     ],
     "steps": [
@@ -2256,19 +2272,19 @@
         "title": "Cook the pancakes",
         "mins": 6,
         "cook": "Pan, medium heat: 2 to 3 min each side",
-        "text": "Mix the mash with the egg and cumin. Cook small pancakes in the oil until set all the way through."
+        "text": "Crush the Weet-Bix finely and mix it with the mash, egg and cumin. Cook small pancakes in the oil until set all the way through."
       },
       {
         "at": 4,
-        "title": "Toast and yoghurt",
+        "title": "Make the toast",
         "mins": 3,
         "cook": "Toaster: 2 to 3 min",
-        "text": "While they cook, toast the sourdough and stir the infant cereal through the yoghurt."
+        "text": "While they cook, toast the sourdough."
       },
       {
         "at": 0,
         "title": "Serve",
-        "text": "Cut the pancakes into strips and the toast into fingers."
+        "text": "Cut the pancakes into strips and the toast into fingers. Serve with the yoghurt."
       }
     ],
     "baby": "Soft pancake strips and toast fingers.",
@@ -2329,7 +2345,7 @@
   },
   {
     "id": "weetbix-banana-peanut-almond-cereal",
-    "title": "Weet-Bix with banana, peanut butter, almond meal and infant cereal",
+    "title": "Weet-Bix with banana, peanut butter and almond meal",
     "type": "breakfast",
     "cuisine": "Baby breakfast",
     "time": "5 min",
@@ -2339,13 +2355,12 @@
       "tree-nut",
       "wheat"
     ],
-    "iron": "Weet-Bix and infant cereal are iron-fortified.",
+    "iron": "Weet-Bix is iron-fortified.",
     "ingredients": [
       "1 Weet-Bix",
       "0.5 banana",
       "1 tbsp smooth peanut butter",
-      "1 tsp almond meal",
-      "1 tbsp iron-fortified infant cereal"
+      "1 tsp almond meal"
     ],
     "steps": [
       {
@@ -2358,7 +2373,7 @@
         "at": 3,
         "title": "Mix",
         "mins": 2,
-        "text": "Mash the banana and stir it through with the peanut butter, almond meal and infant cereal."
+        "text": "Mash the banana and stir it through with the peanut butter and almond meal."
       },
       {
         "at": 0,
@@ -2385,7 +2400,7 @@
     "iron": "Egg and prawn add iron; spinach adds a little more.",
     "ingredients": [
       "1 egg",
-      "3 raw peeled prawns",
+      "40 g raw peeled prawns (about 3)",
       "20 g baby spinach",
       "1 tsp oil",
       "0.25 avocado",
@@ -2395,7 +2410,7 @@
       {
         "when": "The night before",
         "title": "Thaw the prawns",
-        "text": "Move the prawns from the freezer to the fridge."
+        "text": "Move 40 g of prawns (about 3) from the freezer to the fridge."
       },
       {
         "at": 10,
@@ -2407,7 +2422,7 @@
         "at": 6,
         "title": "Cook the omelette",
         "mins": 5,
-        "cook": "Pan, medium heat: 4 to 5 min, turning once",
+        "cook": "Pan, medium heat: 4 to 5 min, turning once. Toaster: 2 to 3 min",
         "text": "Cook the omelette in the oil until the egg is set and the prawn is pink all the way through. Toast the sourdough while it cooks."
       },
       {
@@ -2432,17 +2447,16 @@
       "dairy",
       "wheat"
     ],
-    "iron": "Egg and infant cereal add iron.",
+    "iron": "Egg adds some iron and the Weet-Bix is iron-fortified.",
     "ingredients": [
       "1 egg",
       "0.25 cup frozen corn",
       "20 g baby spinach",
       "2 tbsp grated tasty cheese",
-      "2 tbsp rolled oats",
+      "1 Weet-Bix",
       "1 tsp oil",
       "3 tbsp Greek yoghurt",
-      "1 pinch smoked paprika",
-      "1 tbsp iron-fortified infant cereal",
+      "1 pinch paprika",
       "1 slice sourdough"
     ],
     "steps": [
@@ -2450,7 +2464,8 @@
         "at": 12,
         "title": "Mix the batter",
         "mins": 5,
-        "text": "Cover the corn with boiling water for 2 minutes, drain and mash lightly. Chop the spinach finely. Mix both with the egg, cheese and oats."
+        "text": "Soak the corn, then drain and mash lightly. Chop the spinach finely. Crush the Weet-Bix finely and mix it all with the egg and cheese.",
+        "cook": "Corn, covered in boiling water: 2 min"
       },
       {
         "at": 7,
@@ -2464,7 +2479,7 @@
         "title": "Toast and dip",
         "mins": 3,
         "cook": "Toaster: 2 to 3 min",
-        "text": "While they cook, toast the sourdough and stir the paprika and infant cereal through the yoghurt."
+        "text": "While they cook, toast the sourdough and stir the paprika through the yoghurt."
       },
       {
         "at": 0,
@@ -2760,7 +2775,7 @@
     "type": "dinner",
     "cuisine": "Asian-inspired",
     "time": "30 min",
-    "serves": "1 adult (generous), plus a couple of spoonfuls for the baby",
+    "serves": "2 adults, plus a couple of spoonfuls for the baby",
     "allergens": [
       "fish",
       "soy",
@@ -2769,18 +2784,19 @@
     ],
     "iron": "Salmon and edamame add iron; lime and carrot add vitamin C.",
     "ingredients": [
-      "1 skinless salmon fillet (about 170 g)",
-      "10 g fresh ginger",
-      "1 garlic clove",
-      "1 lime",
-      "0.33 cup basmati rice",
-      "0.5 Lebanese cucumber",
-      "0.5 avocado",
-      "0.5 cup frozen shelled edamame",
-      "1 carrot",
-      "2 tbsp Greek yoghurt",
-      "1 tsp tahini",
-      "1 tsp low-salt soy sauce (adult bowl only)",
+      "340 g skinless salmon fillets (2 fillets)",
+      "20 g fresh ginger",
+      "2 garlic cloves",
+      "1.5 limes",
+      "0.67 cup basmati rice",
+      "1.33 cups no-salt-added stock",
+      "1 Lebanese cucumber",
+      "1 avocado",
+      "1 cup frozen shelled edamame",
+      "2 carrots",
+      "4 tbsp Greek yoghurt",
+      "2 tsp tahini",
+      "2 tsp low-salt soy sauce (adults only)",
       "black pepper"
     ],
     "steps": [
@@ -2793,42 +2809,43 @@
         "at": 30,
         "title": "Start the rice",
         "mins": 15,
-        "cook": "Small pot, low heat, lid on: 12 min once boiling",
-        "text": "Put the rice in with 0.66 cup water and bring it to the boil, then cover and turn it down. When the time is up, turn off the heat and leave the lid on until serving."
+        "cook": "Small pot: high heat until it boils (about 3 min), then low heat, lid on, 12 min",
+        "text": "Put the rice in with the stock and bring it to the boil, then cover and turn it down. When the time is up, turn off the heat and leave the lid on until serving."
       },
       {
         "at": 27,
         "title": "Glaze the salmon",
         "mins": 5,
-        "text": "While the rice cooks, grate the ginger, crush the garlic and mix with the juice of half the lime. Brush it over the salmon."
+        "text": "While the rice cooks, grate the ginger, crush the garlic and mix with the juice of 1 lime. Brush it over the salmon."
       },
       {
-        "at": 20,
-        "title": "Salmon into the air fryer",
-        "mins": 10,
-        "cook": "Air fryer, 190 C: 8 to 10 min",
-        "text": "Cook the salmon until it flakes easily."
-      },
-      {
-        "at": 18,
+        "at": 22,
         "title": "Prep the toppings",
         "mins": 8,
-        "text": "While the salmon cooks, cover the edamame with boiling water for 5 minutes, then drain. Slice the cucumber and avocado and grate the carrot."
+        "text": "While the rice cooks, soak the edamame, then drain. Slice the cucumber and avocado and grate the carrots.",
+        "cook": "Edamame, covered in boiling water: 5 min"
       },
       {
-        "at": 8,
+        "at": 14,
         "title": "Mix the dressing",
-        "mins": 3,
+        "mins": 2,
         "text": "Whisk the yoghurt, tahini, juice of the other half lime and black pepper with a splash of water."
       },
       {
+        "at": 12,
+        "title": "Salmon into the air fryer",
+        "mins": 10,
+        "cook": "Air fryer, 190 C: 8 to 10 min",
+        "text": "Lay the two fillets side by side and cook until they flake easily. They're the only thing in the air fryer."
+      },
+      {
         "at": 0,
-        "title": "Build the bowl",
-        "text": "Top the rice with the salmon, cucumber, avocado, edamame, carrot and dressing. Take the baby's portion out and check it for bones, then add the soy sauce to the adult bowl."
+        "title": "Build the bowls",
+        "text": "Top the rice with the salmon, cucumber, avocado, edamame, carrot and dressing. Take the baby's portion out and check it for bones, then add the soy sauce to the adults' bowls."
       }
     ],
     "baby": "Salmon flaked with bones checked, rice clumps, avocado, squashed edamame, soft carrot and dressing on the side. No soy sauce, no salt, no chilli.",
-    "notes": "One generous adult serve plus the baby. No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Sized for 2 adults, with stock for the rice.",
     "short": "Salmon rice bowl",
     "temp": "either"
   },
@@ -3254,24 +3271,24 @@
         "text": "Trim the pork. Rub it with the thyme, allspice, paprika, cinnamon, crushed garlic, oil and black pepper."
       },
       {
-        "at": 35,
+        "at": 33,
+        "title": "Corn into the air fryer",
+        "mins": 14,
+        "cook": "Air fryer, 200 C: 12 to 14 min, turning once",
+        "text": "Cook the corn cobs on their own until charred in spots. The pork goes in after, because both won't fit in a small air fryer."
+      },
+      {
+        "at": 32,
         "title": "Make the salsa and slaw",
         "mins": 14,
-        "text": "Dice the mango, tomato and red onion, chop the mint, and mix with the juice of 1 lime. Shred the cabbage finely and toss with the kefir and the juice of the other lime."
+        "text": "While the corn cooks, dice the mango, tomato and red onion, chop the mint, and mix with the juice of 1 lime. Shred the cabbage finely and toss with the kefir and the juice of the other lime."
       },
       {
-        "at": 20,
-        "title": "Corn into the air fryer",
-        "mins": 4,
-        "cook": "Air fryer, 200 C: 4 min alone (12 to 14 min in total)",
-        "text": "Put the corn cobs in on their own. They stay in when the pork goes in."
-      },
-      {
-        "at": 16,
-        "title": "Add the pork",
+        "at": 18,
+        "title": "Swap: pork in",
         "mins": 10,
-        "cook": "Air fryer, 200 C: 8 to 10 more min",
-        "text": "Turn the corn and put the pork beside it. Both come out together, when the pork has no pink in the middle."
+        "cook": "Air fryer, 200 C: 8 to 10 min, turning once",
+        "text": "Take the corn out and wrap it in foil to keep warm. Lay the pork flat in one layer and cook until there's no pink in the middle. If it doesn't fit flat, cook it in two batches and allow 10 more minutes."
       },
       {
         "at": 6,
@@ -3452,7 +3469,7 @@
         "at": 30,
         "title": "Start the rice",
         "mins": 18,
-        "cook": "Small pot, low heat, lid on: 12 min once boiling",
+        "cook": "Small pot: high heat until it boils (about 3 min), then low heat, lid on, 12 min",
         "text": "Put the rice in with the other 1.5 cups of stock and bring it to the boil, then cover and turn it down. When the time is up, turn off the heat and leave the lid on until serving."
       },
       {
@@ -3481,7 +3498,9 @@
       {
         "when": "The next day",
         "title": "Reheat",
-        "text": "Reheat once, until steaming hot all the way through."
+        "text": "Reheat once, until steaming hot all the way through.",
+        "mins": 5,
+        "cook": "Microwave, high: about 3 min, stir, then 1 to 2 min more"
       }
     ],
     "baby": "Beef shredded very soft, squashed carrot, broccoli florets and rice clumps with sauce. Out before the soy sauce.",
@@ -3502,12 +3521,11 @@
       "dairy",
       "wheat"
     ],
-    "iron": "Infant cereal and Weet-Bix are iron-fortified; berries add vitamin C.",
+    "iron": "Weet-Bix is iron-fortified; berries add vitamin C.",
     "ingredients": [
       "0.33 cup rolled oats",
       "1 Weet-Bix",
       "0.33 cup plain kefir",
-      "1 tbsp iron-fortified infant cereal",
       "1 tsp smooth peanut butter",
       "1 tsp almond meal",
       "2 tbsp frozen berries"
@@ -3522,7 +3540,7 @@
       {
         "when": "The night before",
         "title": "Chill",
-        "text": "Cover and leave in the fridge overnight."
+        "text": "Cover and leave in the fridge overnight, at least 6 hours."
       },
       {
         "at": 0,
@@ -3757,7 +3775,7 @@
       "dairy",
       "wheat"
     ],
-    "iron": "Egg, salmon and infant cereal add iron.",
+    "iron": "Egg and salmon add iron.",
     "ingredients": [
       "1 egg",
       "105 g can red salmon, no added salt",
@@ -3765,8 +3783,7 @@
       "1 tsp dill",
       "1 tsp oil",
       "1 slice sourdough",
-      "3 tbsp Greek yoghurt",
-      "1 tbsp iron-fortified infant cereal"
+      "3 tbsp Greek yoghurt"
     ],
     "steps": [
       {
@@ -3783,20 +3800,403 @@
         "text": "Cook the egg mix in the oil until set all the way through."
       },
       {
-        "at": 2,
-        "title": "Toast and yoghurt",
-        "mins": 2,
+        "at": 3,
+        "title": "Make the toast",
+        "mins": 3,
         "cook": "Toaster: 2 to 3 min",
-        "text": "Toast the sourdough. Stir the infant cereal through the yoghurt."
+        "text": "While the egg finishes, toast the sourdough."
       },
       {
         "at": 0,
         "title": "Serve",
-        "text": "Cut the egg and toast into strips, with the cereal yoghurt on the side."
+        "text": "Cut the egg and toast into strips, with the yoghurt on the side."
       }
     ],
     "baby": "Soft salmon egg strips and toast fingers.",
     "notes": "",
     "short": "Salmon dill egg strips"
+  },
+  {
+    "id": "japanese-cauliflower-carrot-tempeh-pancake",
+    "title": "Japanese-style cauliflower, carrot and tempeh pancake with lime tahini yoghurt",
+    "type": "dinner",
+    "cuisine": "Japanese-style",
+    "time": "30 min",
+    "serves": "1 adult (generous), plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "egg",
+      "soy",
+      "wheat",
+      "sesame",
+      "dairy"
+    ],
+    "iron": "Eggs and tempeh are the iron sources; cauliflower and lime add vitamin C.",
+    "ingredients": [
+      "2 eggs",
+      "100 g plain tempeh",
+      "150 g cauliflower",
+      "0.5 carrot",
+      "1 spring onion",
+      "10 g fresh ginger",
+      "4 tbsp plain flour",
+      "3 tbsp no-salt-added stock",
+      "1 tbsp oil",
+      "3 tbsp Greek yoghurt",
+      "1 tsp tahini",
+      "0.5 lime",
+      "2 tbsp sauerkraut (adult only)",
+      "1 tsp low-salt soy sauce (adult only)",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "at": 30,
+        "title": "Prep the filling",
+        "mins": 10,
+        "text": "Coarsely grate the cauliflower and carrot, grate the ginger, slice the spring onion and crumble the tempeh."
+      },
+      {
+        "at": 20,
+        "title": "Brown the tempeh",
+        "mins": 5,
+        "cook": "Non-stick pan, medium heat: 5 min",
+        "text": "Cook the tempeh in half the oil until golden."
+      },
+      {
+        "at": 15,
+        "title": "Mix the batter",
+        "mins": 2,
+        "text": "Whisk the eggs, flour, stock, ginger and black pepper. Fold in the cauliflower, carrot, spring onion and tempeh."
+      },
+      {
+        "at": 13,
+        "title": "Cook the pancake",
+        "mins": 11,
+        "cook": "Same pan, medium-low heat, lid on: 5 to 6 min on the first side, then 5 min on the second",
+        "text": "Add the rest of the oil and spread the batter into one thick pancake, or four small ones that are easier to turn. It's ready when it's golden and the egg is set all the way through."
+      },
+      {
+        "at": 11,
+        "title": "Mix the yoghurt",
+        "mins": 3,
+        "text": "While the pancake cooks, mix the yoghurt, tahini and the juice of the half lime. Rinse and drain the sauerkraut."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Cut the baby's piece into strips with a little yoghurt. Top the adult serve with the rest of the yoghurt, the sauerkraut and the soy sauce."
+      }
+    ],
+    "baby": "Soft pancake strips with tahini yoghurt to dip. Out before the soy sauce and sauerkraut.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. A use-it-up dinner for the open tempeh and sauerkraut, and some of the cauliflower. Check the tempeh pack for how long it keeps once opened.",
+    "short": "Cauliflower pancake",
+    "temp": "either"
+  },
+  {
+    "id": "slow-cooker-fennel-pork-ragu-penne",
+    "title": "Slow cooker fennel pork ragu with penne and broccoli",
+    "type": "dinner",
+    "cuisine": "Italian",
+    "time": "40 min hands-on, plus 8 h on low or 5 h on high",
+    "serves": "4 adult serves (2 tonight, a packed portion and 1 dinner tomorrow), plus a couple of spoonfuls for the baby each night",
+    "allergens": [
+      "wheat",
+      "dairy"
+    ],
+    "iron": "Pork shoulder is the iron source; tomato, broccoli and lemon add vitamin C.",
+    "ingredients": [
+      "800 g boneless pork shoulder",
+      "1 brown onion",
+      "1 small fennel bulb",
+      "2 carrots",
+      "200 g eggplant",
+      "5 garlic cloves",
+      "2 tsp fennel seeds",
+      "1.5 tsp dried mixed herbs",
+      "2 tbsp tomato paste",
+      "2 x 400 g cans crushed tomatoes, no added salt",
+      "0.5 cup no-salt-added stock",
+      "1 lemon",
+      "320 g dried penne (240 g tonight, 80 g tomorrow)",
+      "350 g broccoli (tonight)",
+      "150 g cauliflower (tomorrow)",
+      "8 basil leaves",
+      "4 tbsp grated parmesan (adults only)",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "when": "The morning before",
+        "title": "Thaw the pork",
+        "text": "Move the pork from the freezer to the fridge. It must be fully thawed before it goes in the slow cooker."
+      },
+      {
+        "at": {
+          "low": 535,
+          "high": 355
+        },
+        "title": "Load the slow cooker",
+        "mins": 20,
+        "text": "Dice the onion, fennel bulb, carrots and eggplant small, crush the garlic and crush the fennel seeds. Put them in the slow cooker with the pork, mixed herbs, tomato paste, tomatoes, stock and black pepper."
+      },
+      {
+        "at": {
+          "low": 515,
+          "high": 335
+        },
+        "title": "Switch it on",
+        "cook": {
+          "low": "LOW, lid on: 8 hours",
+          "high": "HIGH, lid on: 5 hours"
+        },
+        "text": "Leave the lid on the whole time.",
+        "on": true
+      },
+      {
+        "at": 35,
+        "title": "Boil the pasta water",
+        "mins": 10,
+        "cook": "Large pot, high heat: about 10 min",
+        "text": "Fill a large pot with water and bring it to the boil."
+      },
+      {
+        "at": 30,
+        "title": "Shred the pork",
+        "mins": 8,
+        "text": "While the water heats, turn the cooker off and shred the pork into the sauce with two forks. Tear in the basil and stir in the juice of the lemon. Cut the broccoli into florets."
+      },
+      {
+        "at": 20,
+        "title": "Penne in",
+        "mins": 7,
+        "cook": "Boiling water: 7 min alone (11 min in total)",
+        "text": "Add 240 g of the penne. It stays in for the next step."
+      },
+      {
+        "at": 13,
+        "title": "Add the broccoli",
+        "mins": 4,
+        "cook": "Same pot: 4 more min",
+        "text": "Add the broccoli. Both are ready when the penne is tender. Drain."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Serve half the ragu with about two thirds of the penne and broccoli. Take the baby's portion out, then add parmesan to the adults' bowls."
+      },
+      {
+        "when": "After dinner",
+        "title": "Pack and refrigerate the rest",
+        "text": "Put the other penne and broccoli in a container with a quarter of the ragu: that's the packed portion. Put the last quarter of the ragu in another container. Refrigerate both within 2 hours."
+      },
+      {
+        "when": "The next day",
+        "title": "Reheat for dinner",
+        "mins": 20,
+        "cook": "Ragu: pot, medium heat, 6 to 8 min. Penne: boiling water, 11 min, with the cauliflower in for the final 6 min",
+        "text": "Cut the cauliflower into small florets and cook it with the other 80 g of penne. Reheat the ragu once, until steaming hot all the way through."
+      },
+      {
+        "when": "The next day",
+        "title": "Reheat the packed portion",
+        "mins": 5,
+        "cook": "Microwave, high: about 3 min, stir, then 1 to 2 min more",
+        "text": "Reheat once, until steaming hot all the way through."
+      }
+    ],
+    "baby": "Soft shredded pork and sauce with penne she can grip and soft broccoli florets. Out before the parmesan.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Cook the full amount: it covers two nights. Any short pasta works. If the packet says 13 min, start it 2 min earlier.",
+    "short": "Fennel pork ragu",
+    "temp": "cold"
+  },
+  {
+    "id": "five-spice-prawn-greens-noodles",
+    "title": "Saucy five-spice prawn and greens noodles",
+    "type": "dinner",
+    "cuisine": "Chinese-style",
+    "time": "30 min",
+    "serves": "2 adults, plus a couple of spoonfuls for the baby",
+    "allergens": [
+      "shellfish",
+      "wheat",
+      "soy"
+    ],
+    "iron": "Prawns and broccoli add a little iron; capsicum, broccoli and lime add vitamin C.",
+    "ingredients": [
+      "350 g raw peeled prawns",
+      "120 g dried rice vermicelli",
+      "200 g broccoli",
+      "150 g green beans",
+      "1 red capsicum",
+      "1 carrot",
+      "3 spring onions",
+      "4 garlic cloves",
+      "20 g fresh ginger",
+      "1 tsp Chinese five spice",
+      "1.25 cups no-salt-added stock",
+      "1 tbsp cornflour",
+      "1.5 tbsp oil",
+      "1 lime",
+      "1 tbsp low-salt soy sauce (adults only)",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "when": "Earlier today",
+        "title": "Buy the prawns",
+        "text": "Buy 350 g of fresh raw prawns (peeled weight) from the fishmonger and keep them in the fridge until you cook."
+      },
+      {
+        "at": 30,
+        "title": "Prep the veg",
+        "mins": 12,
+        "text": "Cut the broccoli into small florets, trim and halve the beans, and slice the capsicum, carrot and spring onions. Crush the garlic and grate the ginger."
+      },
+      {
+        "at": 18,
+        "title": "Mix the sauce",
+        "mins": 2,
+        "text": "Whisk the stock, cornflour, five spice, the juice of half the lime and black pepper."
+      },
+      {
+        "at": 16,
+        "title": "Soak the noodles",
+        "mins": 5,
+        "text": "Cover the vermicelli with boiling water until soft, then drain and snip into shorter lengths.",
+        "cook": "Boiling water, off the heat: 5 min"
+      },
+      {
+        "at": 15,
+        "title": "Cook the prawns",
+        "mins": 4,
+        "cook": "Wok, high heat: 3 to 4 min",
+        "text": "While the noodles soak, cook the prawns in half the oil until pink all the way through. Lift them out."
+      },
+      {
+        "at": 11,
+        "title": "Stir-fry the veg",
+        "mins": 6,
+        "cook": "Same wok, medium-high heat: 6 min",
+        "text": "Add the rest of the oil, then the broccoli, beans, carrot and capsicum with a splash of the sauce. When they're nearly tender, stir through the garlic and ginger for 30 seconds."
+      },
+      {
+        "at": 5,
+        "title": "Make it saucy",
+        "mins": 4,
+        "cook": "Same wok, medium heat: 2 to 3 min",
+        "text": "Whisk the sauce again, pour it in and bubble until glossy. Toss through the noodles, prawns and spring onions."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out, then add the soy sauce and the rest of the lime to the adults' bowls."
+      }
+    ],
+    "baby": "Prawns finely chopped, soft broccoli and beans she can hold, noodles cut short with plenty of sauce. Out before the soy sauce.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Eat it fresh: it doesn't reheat well.",
+    "short": "Prawn noodles",
+    "temp": "hot"
+  },
+  {
+    "id": "cuban-beef-pork-sweet-potato-picadillo",
+    "title": "One-pot Cuban-style beef, pork and sweet potato picadillo",
+    "type": "dinner",
+    "cuisine": "Cuban-style",
+    "time": "50 min",
+    "serves": "2 adult serves (one tonight, one tomorrow night), plus a couple of spoonfuls for the baby each night",
+    "allergens": [
+      "dairy"
+    ],
+    "iron": "Beef, pork and red lentils are the iron sources; capsicum, tomato and lime add vitamin C.",
+    "ingredients": [
+      "200 g beef mince",
+      "150 g pork neck",
+      "0.33 cup red lentils",
+      "250 g sweet potato",
+      "200 g cauliflower",
+      "1 brown onion",
+      "1 red capsicum",
+      "4 garlic cloves",
+      "1 tsp dried oregano",
+      "1 tsp ground cumin",
+      "0.5 tsp ground cinnamon",
+      "0.5 tsp ground allspice",
+      "1 x 400 g can crushed tomatoes, no added salt",
+      "1.5 cups no-salt-added stock",
+      "0.5 cup frozen peas",
+      "1 tbsp oil",
+      "1 lime",
+      "1 avocado (half each night)",
+      "4 tbsp Greek yoghurt (half each night)",
+      "black pepper"
+    ],
+    "steps": [
+      {
+        "when": "The night before",
+        "title": "Thaw the meat",
+        "text": "Move the mince and pork neck from the freezer to the fridge."
+      },
+      {
+        "at": 50,
+        "title": "Prep",
+        "mins": 10,
+        "text": "Dice the onion, capsicum, sweet potato and cauliflower into 1 cm pieces and crush the garlic. Rinse the lentils. Chop the pork as finely as you can, almost to mince."
+      },
+      {
+        "at": 40,
+        "title": "Brown the meat",
+        "mins": 6,
+        "cook": "Large pot, medium-high heat: 6 min",
+        "text": "Cook the mince and pork in the oil, breaking the mince up, until browned all over."
+      },
+      {
+        "at": 34,
+        "title": "Soften the veg",
+        "mins": 5,
+        "cook": "Same pot, medium heat: 5 min",
+        "text": "Add the onion and capsicum. When they soften, stir in the garlic, oregano, cumin, cinnamon and allspice."
+      },
+      {
+        "at": 29,
+        "title": "Simmer",
+        "mins": 20,
+        "cook": "Bring to a bubble, then low heat, lid on: 20 min (23 to 25 min in total)",
+        "text": "Add the tomatoes, stock, sweet potato, cauliflower and lentils. Stir now and then. It's ready for the next step when the sweet potato and lentils are soft and the pork is tender."
+      },
+      {
+        "at": 7,
+        "title": "Add the peas",
+        "mins": 4,
+        "cook": "Low heat, lid off: 3 to 4 more min",
+        "text": "Stir in the peas, then the juice of the lime and black pepper."
+      },
+      {
+        "at": 2,
+        "title": "Slice the avocado",
+        "mins": 2,
+        "text": "Slice half the avocado. Wrap the other half with its stone in for tomorrow."
+      },
+      {
+        "at": 0,
+        "title": "Serve",
+        "text": "Take the baby's portion out. Top the adult serve with the avocado and half the yoghurt."
+      },
+      {
+        "when": "After dinner",
+        "title": "Save tomorrow's dinner",
+        "text": "Put half in a shallow container and refrigerate within 2 hours, with the yoghurt kept separate."
+      },
+      {
+        "when": "The next day",
+        "title": "Reheat",
+        "mins": 8,
+        "cook": "Pot, medium heat: 6 to 8 min",
+        "text": "Loosen it with a splash of its own sauce if it's thick, and reheat once until steaming hot all the way through."
+      }
+    ],
+    "baby": "Soft mince, pork chopped very fine, squashed sweet potato and lentils, peas flattened, avocado and yoghurt on the side.",
+    "notes": "No chilli in the pot or the baby's portion: adults add chilli at the table. Black pepper is fine. Makes two nights: cook once, reheat once.",
+    "short": "Cuban beef picadillo",
+    "temp": "either"
   }
 ]
